@@ -24,6 +24,30 @@
   ]
  },
  {
+  "id": "fa011e64f8",
+  "name": "파이브가이즈 국내 사업",
+  "type": "deal",
+  "status": "딜클로징",
+  "asset": "리테일",
+  "amt": 0,
+  "buyer": "",
+  "seller": "한화갤러리아",
+  "lat": 37.501177,
+  "lng": 127.025561,
+  "addr": "서울 서초구 강남대로 435",
+  "place": "파이브가이즈 강남",
+  "date": "2026-12-12",
+  "first": "2026-12-12",
+  "precise": true,
+  "links": [
+   {
+    "title": "한화갤러리아, 3년 만에 파이브가이즈 국내 경영권 매각",
+    "url": "https://news.google.com/articles/CBMibEFVX3lxTE1xWmdBX3lrNHg1YS1BM1FFWlEwa3FZOFExVGw3cTh4djFvYTVVYVdfRnRjMFJwWGRqNGpnNE13ZGM2ekRHQ1dUbkZrRWpMWWwyXzFJbVBITEx3Qi01M0w2YTVfcVFEUWZWcmhJQw?oc=5",
+    "date": "2026-12-12"
+   }
+  ]
+ },
+ {
   "id": "7787337b33",
   "name": "푸르미르 호텔",
   "type": "dev",
@@ -227,6 +251,54 @@
   ]
  },
  {
+  "id": "0367e733d5",
+  "name": "타워432",
+  "type": "deal",
+  "status": "매각 추진",
+  "asset": "오피스",
+  "amt": 650,
+  "buyer": "",
+  "seller": "박중훈",
+  "lat": 37.502054,
+  "lng": 127.043365,
+  "addr": "서울 강남구 언주로 432",
+  "place": "타워432",
+  "date": "2026-12-11",
+  "first": "2026-12-11",
+  "precise": true,
+  "links": [
+   {
+    "title": "23년 만에 10배 껑충… 박중훈, 테헤란로 ‘타워432’ 600억~700억에 매물로",
+    "url": "https://news.google.com/articles/CBMiV0FVX3lxTFBJekNwcHljLXpGcjM1X2Uwd0NCa1UyUl9CSHlzTUx4SG8yRGFUZGliUHRuSzN3SjMzWG8zNGktNzBjdDdIRE9QR3JGSGlBVGREQjdCd3pYVQ?oc=5",
+    "date": "2026-12-11"
+   }
+  ]
+ },
+ {
+  "id": "e0f4634b0a",
+  "name": "카디프생명",
+  "type": "deal",
+  "status": "딜클로징",
+  "asset": "기타",
+  "amt": 0,
+  "buyer": "한국투자금융지주",
+  "seller": "",
+  "lat": 37.525795,
+  "lng": 126.902054,
+  "addr": "서울 영등포구 국회대로 612",
+  "place": "BNP파리바 카디프생명 본사",
+  "date": "2026-12-11",
+  "first": "2026-12-11",
+  "precise": true,
+  "links": [
+   {
+    "title": "한국투자금융지주, 카디프생명 인수…보험업 진출 본격화",
+    "url": "https://news.google.com/articles/CBMia0FVX3lxTE11bHpxM2hNbFhDNHRQMTM2cTQ5bm5BelV6TlBiaXQ1QzJHZVBVZ1dpM1IyakxfRE9ubnVSSzhSZlczNTgtTFBWWGtCWUxPbkRIY2tHcHJZZmFVVkVQYTk3LVBOellER1cxclJn?oc=5",
+    "date": "2026-12-11"
+   }
+  ]
+ },
+ {
   "id": "02bc3a5d57",
   "name": "울산 미포산단 AI 데이터센터",
   "type": "dev",
@@ -353,6 +425,35 @@
    {
     "title": "친일재산 처분대금 환수법 시행…스위스그랜드호텔 1300가구 개발 ‘촉각’",
     "url": "https://news.google.com/articles/CBMiWkFVX3lxTFA4Z20ybXlpbXlqc3M4d3pTYU1hNl9WdmFDdTFhb1IzUWw5ejM2b0FCQllMZEo4blIyclhCeHN0T0RuODQzTDNLMjZWTlczZm1mMHlNcWcxaXVIZw?oc=5",
+    "date": "2026-12-10"
+   }
+  ]
+ },
+ {
+  "id": "85eaa24f80",
+  "name": "코오롱인더 반도체 소재 사업부",
+  "type": "deal",
+  "status": "매각 추진",
+  "asset": "기타",
+  "amt": 2208,
+  "buyer": "IMM PE",
+  "seller": "코오롱인더스트리",
+  "lat": 37.508376,
+  "lng": 127.056233,
+  "addr": "서울 강남구 삼성로 518",
+  "place": "코오롱 인더스트리",
+  "date": "2026-12-10",
+  "first": "2026-12-10",
+  "precise": true,
+  "links": [
+   {
+    "title": "[분석] 코오롱인더 사업재편 '방점'…전자재료 2208억 매각, mPPO·CPI 집중",
+    "url": "https://news.google.com/articles/CBMidEFVX3lxTE42Q08yVjBBTHd2eWlVNVFOTDhjWjV2SnRyaEZHM2wzRU1tRDZnTkxOYzdTclVYYkp0Wlk5SnJjVjhLak91VDQ1YTVBWEdpMXNDSzN2M25uRE5VdE9kQjdvQ2tPWDVnRFJVNzlVbzJ3VndhNEFp?oc=5",
+    "date": "2026-12-10"
+   },
+   {
+    "title": "[단독] 코오롱인더, 반도체 소재 사업부 매각…IMM PE 품으로",
+    "url": "https://news.google.com/articles/CBMiVkFVX3lxTE9vb0ZCQkMyNi16T0M0SXBxUFFRX1FXNDVidUhZSlpSdTBHRmlhSjdoNnlQcUxwc242enNIZlF6OUd1MWUwVHJBeXBHUHZ4eXd6TGRTbWt3?oc=5",
     "date": "2026-12-10"
    }
   ]
