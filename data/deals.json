@@ -1,5 +1,53 @@
 [
  {
+  "id": "f44c340b1e",
+  "name": "종로플레이스",
+  "type": "deal",
+  "status": "매각 추진",
+  "asset": "오피스",
+  "amt": 0,
+  "buyer": "",
+  "seller": "",
+  "lat": 37.573052,
+  "lng": 126.998121,
+  "addr": "서울 종로구 창경궁로 120",
+  "place": "종로플레이스",
+  "date": "2026-12-13",
+  "first": "2026-12-13",
+  "precise": true,
+  "links": [
+   {
+    "title": "[단독] 종로플레이스 매각자문에 젠스타·NAI…내년 1분기 입찰",
+    "url": "https://news.google.com/articles/CBMiVEFVX3lxTE16b1Bxa3g5RkxJUXgyak9SbjRVaTZWR3Nydzl6V1RQMlg5eTJsU29heXVSRHV0WTUxaUZRQllOUkI4SjRZVzlkZ0s5U29iNDF3UklVbQ?oc=5",
+    "date": "2026-12-13"
+   }
+  ]
+ },
+ {
+  "id": "17d944d7cb",
+  "name": "KTX 오송역 환승센터",
+  "type": "dev",
+  "status": "개발 추진",
+  "asset": "복합",
+  "amt": 0,
+  "buyer": "",
+  "seller": "",
+  "lat": 36.619193,
+  "lng": 127.326923,
+  "addr": "충북 청주시 흥덕구 오송읍 오송가락로 123",
+  "place": "KTX오송역 버스환승센터",
+  "date": "2026-12-13",
+  "first": "2026-12-13",
+  "precise": true,
+  "links": [
+   {
+    "title": "KTX 오송역 환승센터 복합개발사업 '차질'…민간사업자 2차 공모 지연",
+    "url": "https://news.google.com/articles/CBMiYkFVX3lxTE9kcjJidkZKSW9qSlNDdVNOempJM2l1UzJJMExqdm01ZE94aTRZeHVEaTQ1ZFE4NEdLeGlUUWZTeEVtYlNvaGNfQm4tSDNPZkxSdWRRWnZTU0JVWXo5YkRsaWtn?oc=5",
+    "date": "2026-12-13"
+   }
+  ]
+ },
+ {
   "id": "ad5b353595",
   "name": "제주 헬스케어타운",
   "type": "dev",
@@ -43,6 +91,30 @@
    {
     "title": "한화갤러리아, 3년 만에 파이브가이즈 국내 경영권 매각",
     "url": "https://news.google.com/articles/CBMibEFVX3lxTE1xWmdBX3lrNHg1YS1BM1FFWlEwa3FZOFExVGw3cTh4djFvYTVVYVdfRnRjMFJwWGRqNGpnNE13ZGM2ekRHQ1dUbkZrRWpMWWwyXzFJbVBITEx3Qi01M0w2YTVfcVFEUWZWcmhJQw?oc=5",
+    "date": "2026-12-12"
+   }
+  ]
+ },
+ {
+  "id": "03bfb94796",
+  "name": "구리 수택A",
+  "type": "dev",
+  "status": "인허가",
+  "asset": "복합",
+  "amt": 0,
+  "buyer": "",
+  "seller": "",
+  "lat": 37.598307,
+  "lng": 127.144247,
+  "addr": "경기 구리시 수택천로 7",
+  "place": "수택A구역재개발정비산업사무소",
+  "date": "2026-12-12",
+  "first": "2026-12-12",
+  "precise": true,
+  "links": [
+   {
+    "title": "구리 수택A, 전국 첫 민간 도심복합개발 입안제안 수용⋯ 3,923세대 조성 추진",
+    "url": "https://news.google.com/articles/CBMiWkFVX3lxTE1sMmJPMUM0cEpkNmM5WnlkcnNaNnc1d0VxVG91czdxWXRQdlJaQjdaVUN2RTV0SWhYdzVFejNpS2JJYklGUGlTX0VIV2J4aHJuSE5ydzJxZjFEdw?oc=5",
     "date": "2026-12-12"
    }
   ]
@@ -299,6 +371,40 @@
   ]
  },
  {
+  "id": "957c7f5406",
+  "name": "글래드 여의도",
+  "type": "deal",
+  "status": "매입",
+  "asset": "호텔",
+  "amt": 2305,
+  "buyer": "계열사",
+  "seller": "DL이앤씨",
+  "lat": 37.527409,
+  "lng": 126.917265,
+  "addr": "서울 영등포구 의사당대로 16",
+  "place": "글래드 여의도",
+  "date": "2026-12-11",
+  "first": "2026-12-07",
+  "precise": true,
+  "links": [
+   {
+    "title": "DL이앤씨, ‘글래드 여의도’ 계열사에 2305억 매각…처분이익 1600억 전망",
+    "url": "https://news.google.com/articles/CBMicEFVX3lxTFB3emVBWi03bS1ZRWcwSE5iMVlVdWxBM0x0emFYbWRkVkR2aXNRZU0ycmM2aWg3bVh4eTJVNTdEX1p6LU9WX25yYmxaSHRwVV9FeFFXdVF5dWFGRWV6c2ptY2RfS09GTmF6clMtcXNlYmU?oc=5",
+    "date": "2026-12-11"
+   },
+   {
+    "title": "DL이앤씨, 여의도 글래드 호텔 2305억에 계열사 매각…재무 개선",
+    "url": "https://news.google.com/articles/CBMiRkFVX3lxTE1Fa2xGT1R3N2g4RXFwMXJCUm5OSS14OTBtR2ZQS2NSTnVXUDFnZ0stVFF2b3BNcm1NYXc3amgweDk5SUpYc1E?oc=5",
+    "date": "2026-12-10"
+   },
+   {
+    "title": "빚 4590억 줄이고도···DL, 알짜 호텔·화학 자산 매각 '속도'",
+    "url": "https://news.google.com/articles/CBMidkFVX3lxTFBwTFZwb3ZxY1ktUHVDdlJuVmVnbXZ1a2hZdTRtOUlESWRZNm0xWFRPZW5YRWhXTkJHSC1nc2FSbTRVeWhGd2lGemc5OGRjd2hYZ3hFamxma0FSRmxpTzAwekozaFhTNk1lc2V0Rk1YcHluUk5jSEHSAXZBVV95cUxQcExWcG92cWNZLVB1Q3ZSblZlZ212dWtoWXU0bTlJRElkWTZtMVhUT2VuWEVoV05CR0gtZ3NhUm00VXloRndpRnpnOThkY3doWGd4RWpsZmtBUkZsaU8wMHpKM2hYUzZNZXNldEZNWHB5blJOY0hB?oc=5",
+    "date": "2026-12-07"
+   }
+  ]
+ },
+ {
   "id": "02bc3a5d57",
   "name": "울산 미포산단 AI 데이터센터",
   "type": "dev",
@@ -373,35 +479,6 @@
     "title": "쿠시먼, 수서 로즈데일빌딩 2700억원 매각자문 완료",
     "url": "https://news.google.com/articles/CBMiWkFVX3lxTE1SZlVmYWViTjhrNHR1T2FYaE1PVm84eVlNZEV5UlQ4aDJ0a1dsU3hQbm5mek1aU2FnVEFlTW9YTGNycUVSUnFqc1hobjRJSElKaHdVcHVXUUg4dw?oc=5",
     "date": "2026-12-09"
-   }
-  ]
- },
- {
-  "id": "b9218b3b26",
-  "name": "여의도 글래드 호텔",
-  "type": "deal",
-  "status": "딜클로징",
-  "asset": "호텔",
-  "amt": 2305,
-  "buyer": "계열사",
-  "seller": "DL이앤씨",
-  "lat": 37.527409,
-  "lng": 126.917265,
-  "addr": "서울 영등포구 의사당대로 16",
-  "place": "글래드 여의도",
-  "date": "2026-12-10",
-  "first": "2026-12-07",
-  "precise": true,
-  "links": [
-   {
-    "title": "DL이앤씨, 여의도 글래드 호텔 2305억에 계열사 매각…재무 개선",
-    "url": "https://news.google.com/articles/CBMiRkFVX3lxTE1Fa2xGT1R3N2g4RXFwMXJCUm5OSS14OTBtR2ZQS2NSTnVXUDFnZ0stVFF2b3BNcm1NYXc3amgweDk5SUpYc1E?oc=5",
-    "date": "2026-12-10"
-   },
-   {
-    "title": "빚 4590억 줄이고도···DL, 알짜 호텔·화학 자산 매각 '속도'",
-    "url": "https://news.google.com/articles/CBMidkFVX3lxTFBwTFZwb3ZxY1ktUHVDdlJuVmVnbXZ1a2hZdTRtOUlESWRZNm0xWFRPZW5YRWhXTkJHSC1nc2FSbTRVeWhGd2lGemc5OGRjd2hYZ3hFamxma0FSRmxpTzAwekozaFhTNk1lc2V0Rk1YcHluUk5jSEHSAXZBVV95cUxQcExWcG92cWNZLVB1Q3ZSblZlZ212dWtoWXU0bTlJRElkWTZtMVhUT2VuWEVoV05CR0gtZ3NhUm00VXloRndpRnpnOThkY3doWGd4RWpsZmtBUkZsaU8wMHpKM2hYUzZNZXNldEZNWHB5blJOY0hB?oc=5",
-    "date": "2026-12-07"
    }
   ]
  },
