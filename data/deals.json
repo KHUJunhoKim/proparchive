@@ -1,5 +1,97 @@
 [
  {
+  "id": "20132434e3",
+  "name": "메종글래드 호텔",
+  "type": "deal",
+  "status": "딜클로징",
+  "asset": "호텔",
+  "amt": 2200,
+  "buyer": "코람코자산운용",
+  "seller": "파라다이스",
+  "lat": 33.485211,
+  "lng": 126.488535,
+  "addr": "제주특별자치도 제주시 노연로 80",
+  "place": "메종 글래드 제주",
+  "date": "2026-12-14",
+  "first": "2026-12-06",
+  "precise": true,
+  "links": [
+   {
+    "title": "제주 메종글래드 호텔 2200억원에 매각",
+    "url": "https://news.google.com/articles/CBMiZ0FVX3lxTFBpazdfVk53dGlMY3VybVdTc0x6Nk4zM3NvSENKdHJNamNXSjFBUEhWSTdIc01jN3VXWWNrdzVhY3RpejhEMGRoT2tudUNlc282LWNwOVMwWDNQWEltWGlvV1VQbmR5Vms?oc=5",
+    "date": "2026-12-14"
+   },
+   {
+    "title": "코람코운용, 제주 메종글래드 호텔 2200억원에 인수",
+    "url": "https://news.google.com/articles/CBMiVkFVX3lxTFBxWFZoUkxaT0VLeFZxM0pzNDRWYVVtRUg2S2hZcXlLeXNtV1FYczd1RWxERk91Z2ZYenVYSUF2dVB2RWhUMkp6WWpYWnF5dUhobUk1Ri1R?oc=5",
+    "date": "2026-12-14"
+   },
+   {
+    "title": "코람코, 제주 메종글래드 2200억원에 인수…호텔 5조 비전 속도",
+    "url": "https://news.google.com/articles/CBMib0FVX3lxTE54bG42NExQbmMyR3NyVnZtSHlIRGVZY3A4TVV4Z2FIMHhHN3VlLXNNX3VIQjl3cVdLdjdNSFdaVUJMNFhRdUc3YjhhSmsyQjktdWRBSzhoMFd4NDhhZEVCZHVKSTNRWVR5SjRqanh2VdIBb0FVX3lxTE54bG42NExQbmMyR3NyVnZtSHlIRGVZY3A4TVV4Z2FIMHhHN3VlLXNNX3VIQjl3cVdLdjdNSFdaVUJMNFhRdUc3YjhhSmsyQjktdWRBSzhoMFd4NDhhZEVCZHVKSTNRWVR5SjRqanh2VQ?oc=5",
+    "date": "2026-12-14"
+   },
+   {
+    "title": "코람코, 제주 메종글래드 2200억원에 인수…호텔 투자 확대",
+    "url": "https://news.google.com/articles/CBMifEFVX3lxTE1TaHh2d25OZWYzOXhTZkM1RnE3WXhUNUFBNFVsSnQ5LVp4eTAtaG8yS2FrQkVoYTJ2SXFxb2tGU3BrYlpMRDFDUkZ5YXFJNFBGQWlLVWQwWnBsZnJnODJPaW1sc2JUY3NacXdvV3N4eG5TNmthYVZ5MjVSeWc?oc=5",
+    "date": "2026-12-14"
+   },
+   {
+    "title": "코람코운용, 제주 메종글래드호텔 2200억에 인수",
+    "url": "https://news.google.com/articles/CBMiYEFVX3lxTE9EV1psR0cwa2Rqb1hxV3pHS2EwanNXejZSeTVzdnVOR2ZTM3JSS2c1NVdMLXh5U2NYYW1BV3VjbnZFZVJDREdFekFzMGk3eFJMRlNtTWxJMlZDWlgzN1U2eg?oc=5",
+    "date": "2026-12-14"
+   }
+  ]
+ },
+ {
+  "id": "a7bc36fd57",
+  "name": "신월7동 1구역",
+  "type": "dev",
+  "status": "착공",
+  "asset": "복합",
+  "amt": 9375,
+  "buyer": "IPARK현대산업개발",
+  "seller": "",
+  "lat": 37.529868,
+  "lng": 126.83772,
+  "addr": "서울 양천구 신월동 827",
+  "place": "신월1동저지1구역 공영주차장",
+  "date": "2026-12-14",
+  "first": "2026-12-14",
+  "precise": true,
+  "links": [
+   {
+    "title": "IPARK현대산업개발, 도시정비 첫 6조 기록…신월7동 1구역 9375억 수주",
+    "url": "https://news.google.com/articles/CBMib0FVX3lxTE5NV0o1UXp0NmZUUDgtZjNibDV2QVU2NkJ5SlNNQUtPbldtWk9PM2NWR080LVFPak11ejR6VlRZRnQ2akVXa283MFNBal94cUxlRHY4Qm9wa1FmQkIwQXFYRktvb2ZubHdfc19reHZTY9IBc0FVX3lxTE1hb25VcTd4c1RVS2ZlTDYyVlByQlJWZkZxNDBLOVl3T05nUmdtZ3lXY0NycDYwSlFtcE1tQlc2SG1kSWktdHYzWDk4M09tQ29TMWl0RFNNRk5LRDNOMVFTWXVmTFFsU0w3dVBJR0xXT25SWTg?oc=5",
+    "date": "2026-12-14"
+   }
+  ]
+ },
+ {
+  "id": "89d7c198ef",
+  "name": "대조동 도심복합개발",
+  "type": "dev",
+  "status": "개발 추진",
+  "asset": "복합",
+  "amt": 0,
+  "buyer": "교보자산신탁",
+  "seller": "",
+  "lat": 37.613292,
+  "lng": 126.92695,
+  "addr": "서울 은평구 대조동 2-61",
+  "place": "은평구 대조동 2-9 역세권 청년주택(공공지원민간임대주택) 공급촉진지구",
+  "date": "2026-12-14",
+  "first": "2026-12-14",
+  "precise": true,
+  "links": [
+   {
+    "title": "대조동 29·77번지 도심복합개발, 교보자산신탁과 업무협약 체결",
+    "url": "https://news.google.com/articles/CBMiaEFVX3lxTE5wS3hJdWJZRVZkTVlaSFU1a2ZQRWpxcTlFWE9BVmV3SGVZdmdzcE10bEVIRFdDODF3UHdsNkVxdWE2OW1GWUZVTnpBaGNZVmk1VXM0WWVfVmVIcFRvRXZSWGNJSDloRC1H?oc=5",
+    "date": "2026-12-14"
+   }
+  ]
+ },
+ {
   "id": "f44c340b1e",
   "name": "종로플레이스",
   "type": "deal",
@@ -109,12 +201,46 @@
   "addr": "경기 구리시 수택천로 7",
   "place": "수택A구역재개발정비산업사무소",
   "date": "2026-12-12",
-  "first": "2026-12-12",
+  "first": "2026-12-11",
   "precise": true,
   "links": [
    {
     "title": "구리 수택A, 전국 첫 민간 도심복합개발 입안제안 수용⋯ 3,923세대 조성 추진",
     "url": "https://news.google.com/articles/CBMiWkFVX3lxTE1sMmJPMUM0cEpkNmM5WnlkcnNaNnc1d0VxVG91czdxWXRQdlJaQjdaVUN2RTV0SWhYdzVFejNpS2JJYklGUGlTX0VIV2J4aHJuSE5ydzJxZjFEdw?oc=5",
+    "date": "2026-12-12"
+   },
+   {
+    "title": "구리 수택A구역, 전국 최초 민간 도심복합개발 입안제안 수용… 사업 본격화",
+    "url": "https://news.google.com/articles/CBMiZkFVX3lxTE00b3RIMUtvcXhyMzBQQXp4QmtFbFAydHNxRnhIWVlKazBTWlFCbmYzRGh4MHFhVnRpWEdCUjlHelhjR1V0WEp2aThya25ZMnZsclZhWGVjdVZQdnNxbnNWcDF0RjQzUQ?oc=5",
+    "date": "2026-12-12"
+   },
+   {
+    "title": "구리시 수택A구역, 최고 49층·3923세대·실 복합개발 추진… 민간 도심복합개발 첫 입안제안 수용",
+    "url": "https://news.google.com/articles/CBMiekFVX3lxTFBCUzhrRk5tYUJ1bVdETVlRRWFLYXU4ZUVKOU5IQlhoYW9MYnZZVmUtZXhSOHBqemRzTjE4TjduM09DOHNvMmQ2WWN5ejlqdmxuY0VvaVNkZjdFUUNTMmlLUkVQYzExQlFPejdkS2gzV3lRM2p1U2lxMUh3?oc=5",
+    "date": "2026-12-11"
+   }
+  ]
+ },
+ {
+  "id": "170a3b0783",
+  "name": "파이브가이즈 운영사",
+  "type": "deal",
+  "status": "딜클로징",
+  "asset": "리테일",
+  "amt": 350,
+  "buyer": "H&Q코리아",
+  "seller": "한화갤러리아",
+  "lat": 37.501177,
+  "lng": 127.025561,
+  "addr": "서울 서초구 강남대로 435",
+  "place": "파이브가이즈 강남",
+  "date": "2026-12-12",
+  "first": "2026-12-12",
+  "precise": true,
+  "links": [
+   {
+    "title": "한화갤러리아, ‘파이브가이즈’ 운영사 경영권 약 350억 원에 H&Q코리아 매각",
+    "url": "https://news.google.com/articles/CBMiZEFVX3lxTFBzRlFTMkl2VkxFOTFINTE4Z3RBbDdGVWpLdVgtMGJNRG1WZ0VPTVpwWTcxb1dKZUE0dVp6Smx5YnllbUh5dmFOZ29ycGh6LW91T0pTbEJvMXdIZXBZN0hBcTNaelo?oc=5",
     "date": "2026-12-12"
    }
   ]
@@ -299,30 +425,6 @@
   ]
  },
  {
-  "id": "2cdb5ab110",
-  "name": "수택A구역",
-  "type": "dev",
-  "status": "인허가",
-  "asset": "복합",
-  "amt": 0,
-  "buyer": "",
-  "seller": "",
-  "lat": 37.598307,
-  "lng": 127.144247,
-  "addr": "경기 구리시 수택천로 7",
-  "place": "수택A구역재개발정비산업사무소",
-  "date": "2026-12-11",
-  "first": "2026-12-11",
-  "precise": true,
-  "links": [
-   {
-    "title": "구리시 수택A구역, 최고 49층·3923세대·실 복합개발 추진… 민간 도심복합개발 첫 입안제안 수용",
-    "url": "https://news.google.com/articles/CBMiekFVX3lxTFBCUzhrRk5tYUJ1bVdETVlRRWFLYXU4ZUVKOU5IQlhoYW9MYnZZVmUtZXhSOHBqemRzTjE4TjduM09DOHNvMmQ2WWN5ejlqdmxuY0VvaVNkZjdFUUNTMmlLUkVQYzExQlFPejdkS2gzV3lRM2p1U2lxMUh3?oc=5",
-    "date": "2026-12-11"
-   }
-  ]
- },
- {
   "id": "0367e733d5",
   "name": "타워432",
   "type": "deal",
@@ -384,7 +486,7 @@
   "addr": "서울 영등포구 의사당대로 16",
   "place": "글래드 여의도",
   "date": "2026-12-11",
-  "first": "2026-12-07",
+  "first": "2026-12-10",
   "precise": true,
   "links": [
    {
@@ -396,11 +498,6 @@
     "title": "DL이앤씨, 여의도 글래드 호텔 2305억에 계열사 매각…재무 개선",
     "url": "https://news.google.com/articles/CBMiRkFVX3lxTE1Fa2xGT1R3N2g4RXFwMXJCUm5OSS14OTBtR2ZQS2NSTnVXUDFnZ0stVFF2b3BNcm1NYXc3amgweDk5SUpYc1E?oc=5",
     "date": "2026-12-10"
-   },
-   {
-    "title": "빚 4590억 줄이고도···DL, 알짜 호텔·화학 자산 매각 '속도'",
-    "url": "https://news.google.com/articles/CBMidkFVX3lxTFBwTFZwb3ZxY1ktUHVDdlJuVmVnbXZ1a2hZdTRtOUlESWRZNm0xWFRPZW5YRWhXTkJHSC1nc2FSbTRVeWhGd2lGemc5OGRjd2hYZ3hFamxma0FSRmxpTzAwekozaFhTNk1lc2V0Rk1YcHluUk5jSEHSAXZBVV95cUxQcExWcG92cWNZLVB1Q3ZSblZlZ212dWtoWXU0bTlJRElkWTZtMVhUT2VuWEVoV05CR0gtZ3NhUm00VXloRndpRnpnOThkY3doWGd4RWpsZmtBUkZsaU8wMHpKM2hYUzZNZXNldEZNWHB5blJOY0hB?oc=5",
-    "date": "2026-12-07"
    }
   ]
  },
@@ -614,50 +711,6 @@
     "title": "백화점 이어 호텔까지 매각 추진…동구 상권, ‘산업도시’ 넘어설 시험대",
     "url": "https://news.google.com/articles/CBMiZkFVX3lxTE80NnVSUElOeE1VRnRhX1JtMVh1X0V3Zmg5ZWhBMjlKWV9KN1AzWENaNGZvZTl5LTNZczN0aGVRdjVYR2Z6MnNDVHZMRHVpSy1LQnNiRFZjalBXellUWlEtZTViOUVqZw?oc=5",
     "date": "2026-12-08"
-   }
-  ]
- },
- {
-  "id": "644ad5914a",
-  "name": "메종글래드 제주호텔",
-  "type": "deal",
-  "status": "딜클로징",
-  "asset": "호텔",
-  "amt": 2200,
-  "buyer": "코람코자산신탁",
-  "seller": "DL그룹",
-  "lat": 33.485211,
-  "lng": 126.488535,
-  "addr": "제주특별자치도 제주시 노연로 80",
-  "place": "메종 글래드 제주",
-  "date": "2026-12-09",
-  "first": "2026-12-06",
-  "precise": true,
-  "links": [
-   {
-    "title": "45년 전통 메종글래드 제주호텔 2200억 매각",
-    "url": "https://news.google.com/articles/CBMia0FVX3lxTFB0V0dYbVBQVmpXSmZNZUxhWWRGU1F4SjRObEJLY0puTk9VQW1XdXJseTE1bHUySmtiMUUxS3ZwLUlfMkJqLWJ1SEZMdWdtUGRjNVctMlpodm1CRm9zZGhLQ2ZwNVZYbFNwZEZV?oc=5",
-    "date": "2026-12-09"
-   },
-   {
-    "title": "메종글래드제주호텔 매각‥부동산 펀드가 인수",
-    "url": "https://news.google.com/articles/CBMiT0FVX3lxTE5XQzdHMl9Bcm92aTljZlcybmNxbC1xUFRsVnFpRmhZVkJwclRBOXI2T3RidVpWdmJjRjg5QjJKMDJhUVkyN0M3Qzh0aWRlU3M?oc=5",
-    "date": "2026-12-09"
-   },
-   {
-    "title": "DL그룹, 메종글래드 제주 2200억에 매각",
-    "url": "https://news.google.com/articles/CBMia0FVX3lxTFBNclV3QzRtZGxIMzVoeWNUcjhVMlpvSWxfU1dvTGVTUGdudDdka2pyV0dVZlhsdmJYb01IN203N01MWmZnaFBBWnUxOE9wWEROS0drLVNqaHFnZXdLUFg0cHBvbXdtdlk3Zmx30gFvQVVfeXFMTl9LU3hQU1BHcGRyVlhYMF9TTHpDbmx2MGhYdW5tdGsyNzRHMndwck9sRzZCRjJxTUx2eXB4M2dnV2NPVnRYVmhweWowZlZ3MU1xbF8zbWNPbXRjXy1UeW1rVE5SNG5jSGJPQ2VjZGYw?oc=5",
-    "date": "2026-12-09"
-   },
-   {
-    "title": "파라다이스, 메종글래드 제주 인수...제주서 카지노 이어 호텔도 운영",
-    "url": "https://news.google.com/articles/CBMibEFVX3lxTFA1R005S0dQdnkyN1k2TExyYloxN3Fid0FZa29ZT2ZibVZ1X3lNNWlNLVhoeTF2dGFtYTFWaTdxeW90cGwzRkk2OGhZUnVkbk5yTUpISVpJX1oyVlM4aXVzLVJhbEdMZmgxQ180WQ?oc=5",
-    "date": "2026-12-09"
-   },
-   {
-    "title": "파라다이스, 메종글래드 인수에 500억 출자…펀드 활용",
-    "url": "https://news.google.com/articles/CBMiakFVX3lxTE5aVEQ4akU5aUtZQl94Yk9LODNEOU9YZjFiM3c1S3lXVWg3UTZKMG1CUklWWVRxTHNMSXBOT3NqcGdRQWlteWpTSjdEM25uNWRtb09sMDdYSGV2Vjc3NVFDUnN2NDF0cVQ1Y2c?oc=5",
-    "date": "2026-12-07"
    }
   ]
  },
