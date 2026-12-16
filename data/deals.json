@@ -24,6 +24,175 @@
   ]
  },
  {
+  "id": "61c686fc45",
+  "name": "안녕 인사동",
+  "type": "deal",
+  "status": "매각 추진",
+  "asset": "복합",
+  "amt": 0,
+  "buyer": "블루코브, 퍼시픽",
+  "seller": "대주단",
+  "lat": 37.574522,
+  "lng": 126.983512,
+  "addr": "서울 종로구 인사동길 49",
+  "place": "안녕인사동",
+  "date": "2026-12-16",
+  "first": "2026-12-16",
+  "precise": true,
+  "links": [
+   {
+    "title": "우선매각권 쥔 대주단 주도로 매수자 찾는 ‘안녕 인사동’, 블루코브·퍼시픽 등 인수 타진 - SPI",
+    "url": "https://news.google.com/articles/CBMiW0FVX3lxTE45dlliZkVoZDRjRnlqNlhJbjVvUXE1U1lPNWczRUtWUmptTHBZTnhTZC1oRGpHeE8wdTlCRWRvSUxFT0tsMU5SY2pCcmw1ekhLWFg5NWwxVUJGRWc?oc=5",
+    "date": "2026-12-16"
+   }
+  ]
+ },
+ {
+  "id": "e3f497594d",
+  "name": "압구정 AI 데이터센터 부지",
+  "type": "deal",
+  "status": "매입",
+  "asset": "데이터센터",
+  "amt": 1600,
+  "buyer": "DB하이텍",
+  "seller": "",
+  "lat": 37.531826,
+  "lng": 127.029113,
+  "addr": "서울 강남구 압구정로29길 68",
+  "place": "압구정지",
+  "date": "2026-12-16",
+  "first": "2026-12-16",
+  "precise": true,
+  "links": [
+   {
+    "title": "DB하이텍, 압구정 AI 데이터센터 부지 펀드 통해 매입",
+    "url": "https://news.google.com/articles/CBMiXEFVX3lxTE9HSDVnS2h3RzJ5ZGRWTFpBRnZVRjdVUjhabkY5VW5CYVVUbkE5VXRfQnd5RVJET0U4UXJsbGctUXA5UzRFZTFYZV9QVXYyNHV0czQtY1pHLWF3am9Z?oc=5",
+    "date": "2026-12-16"
+   },
+   {
+    "title": "DB하이텍, AIDC 부지 직접 매입서 펀드 투자로 변경…1600억원 출자",
+    "url": "https://news.google.com/articles/CBMiZEFVX3lxTFBKT1JVb1AyZGdjSWZPY1ZReEY0NHhkMy1TOFBBcm8wMnFRVi1rWDdNX2xmeGlGT2F3N1ctSzhhZE5rdWFtZmIySUxhMTZBWUF4bGIwUHRtQVFWeXE5TDFHSnBiVTk?oc=5",
+    "date": "2026-12-16"
+   }
+  ]
+ },
+ {
+  "id": "cd95eb94b3",
+  "name": "GS서초타워",
+  "type": "deal",
+  "status": "매각 추진",
+  "asset": "오피스",
+  "amt": 0,
+  "buyer": "한화갤러리아",
+  "seller": "",
+  "lat": 37.483164,
+  "lng": 127.021236,
+  "addr": "서울 서초구 남부순환로 2477",
+  "place": "GS건설 서초타워",
+  "date": "2026-12-16",
+  "first": "2026-12-16",
+  "precise": true,
+  "links": [
+   {
+    "title": "GS서초타워 인수전에서 발 빼는 한화갤러리아, H스퀘어 매각 전까지 투자 숨고르기 - SPI",
+    "url": "https://news.google.com/articles/CBMiW0FVX3lxTE05eWU1ZG9MTXdYUlBVUTExUGRKdFhaZGJQM1NHakJJd1E5dmlzVUtlcUpRYmxrYlcyUWV2T1U1TjVPTEszYm9WM0dFRDdNSmR6Z1dYTFc0cGM3c1k?oc=5",
+    "date": "2026-12-16"
+   }
+  ]
+ },
+ {
+  "id": "42b29661a5",
+  "name": "달성 아레나",
+  "type": "dev",
+  "status": "착공",
+  "asset": "복합",
+  "amt": 0,
+  "buyer": "",
+  "seller": "",
+  "lat": 35.692961,
+  "lng": 128.463379,
+  "addr": "대구 달성군 유가읍 테크노상업로 120",
+  "place": "바이크아레나",
+  "date": "2026-12-16",
+  "first": "2026-12-16",
+  "precise": true,
+  "links": [
+   {
+    "title": "대구교도소 후적지 10만㎡ 개발 본격화…2031년 '달성 아레나' 착공 목표",
+    "url": "https://news.google.com/articles/CBMibkFVX3lxTE9LNXU0RUtNaUVNbGhkR1NndndhTkIzUF8yaG1GTTJ4YThUYmRxaGJWQXlYOGQ5LVZiZTNOWlloSGRoQmtrclRpcnJ0RTE3ZlN2d0lEWWhFejNMVjhxV3N0SFJ4SjlaV3BNTVhPOTdB?oc=5",
+    "date": "2026-12-16"
+   }
+  ]
+ },
+ {
+  "id": "d9df18bdcc",
+  "name": "클럽디보은CC",
+  "type": "deal",
+  "status": "매각 추진",
+  "asset": "기타",
+  "amt": 900,
+  "buyer": "",
+  "seller": "한강에셋",
+  "lat": 36.509345,
+  "lng": 127.690072,
+  "addr": "충북 보은군 보은읍 중초리 산 8",
+  "place": "클럽디 보은CC",
+  "date": "2026-12-16",
+  "first": "2026-12-16",
+  "precise": true,
+  "links": [
+   {
+    "title": "[단독] 한강에셋, ‘클럽디보은CC’ 매각 추진… 몸값 900억원 전망",
+    "url": "https://news.google.com/articles/CBMihwFBVV95cUxQVHNBQU94ZG5PQ2dzaktXY180dGlxalVFRGhZU2c1a0RMWWVNeWdwUURYT1FZc0U3WlE5cVh2c2tPOWZWdTU4NTViUXliRXNLQUxjVGtsaDZDTUFtay10eWRIUU1JRTVKYzlHRHF2ZjZfd3RucGlSb2I1MHgwVDdld2lqdUU3bnPSAZsBQVVfeXFMTTdDSzE4bUVGb3c2ODJpLUZnZVNZc3RyTzQ2aEFieVk4U0ZQNEFESmFUNFVwdEE2elB0a2FBcW1Za044R3huOFppaW5TQjhoQjc4Y0lSc1oyQmxlVnhodHBxVmVCZjNEalgxcUNidUFSVmEwUDlQTFNlZEpVWUpyeXRMRHVYSHlYUTUxSFlrSC1BMF84NWd5Tjg2c00?oc=5",
+    "date": "2026-12-16"
+   }
+  ]
+ },
+ {
+  "id": "6de3ef0388",
+  "name": "구리 수택A구역",
+  "type": "dev",
+  "status": "개발 추진",
+  "asset": "복합",
+  "amt": 0,
+  "buyer": "우리자산신탁",
+  "seller": "",
+  "lat": 37.598307,
+  "lng": 127.144247,
+  "addr": "경기 구리시 수택천로 7",
+  "place": "수택A구역재개발정비산업사무소",
+  "date": "2026-12-16",
+  "first": "2026-12-11",
+  "precise": true,
+  "links": [
+   {
+    "title": "[심층 분석] 우리자산신탁, 구리 수택A구역 도심복합개발 첫 민간 제안 수용…3,923세대 복합개발 추진",
+    "url": "https://news.google.com/articles/CBMiakFVX3lxTE11eWIzRUwxM2xpejgtLXNUQ3I5RGZmbjBZVlZUZjE5UHJnZF9WMEZCbkpCOHYzWEhrcWtQTjRna3Azb1RvM0Vlbjh0bERnVm1rTzk2OUk0Wm5lN0FFMFdFbFMwbmRvR2ZpVmc?oc=5",
+    "date": "2026-12-16"
+   },
+   {
+    "title": "우리자산신탁, 전국 첫 민간 도심복합개발 입안제안 수용…구리 수택A구역 추진",
+    "url": "https://news.google.com/articles/CBMiakFVX3lxTE1fYm8tc3laRng3Mk83R1VyWGgzb3R5dVZWUmhYMlJDZ1N1bjBFNzZSU1B3X2J5TnhHaGRkVk5GSnN5Sk5JRmNVMWxQYmt3RmFlT3hENHU5NmE3RjI3dHk1d1NUQmhmRmp2Ymc?oc=5",
+    "date": "2026-12-16"
+   },
+   {
+    "title": "우리자산신탁, 구리 수택A구역 도심복합개발 추진…공동주택 3647세대 조성",
+    "url": "https://news.google.com/articles/CBMibkFVX3lxTE9NcHZ0Y1UwVmI5RWE1WEp1WGx4ZjdhNTVDZGdReF94TUR6Sl81YndnRThCU0xFb2ItVkhPLVFIbGJTSEg0ckNLOFFteVh0YlpQeE9ISUpVRktZRnRFbkh2OE43ZGkxZ3Z4WmNvdnp3?oc=5",
+    "date": "2026-12-16"
+   },
+   {
+    "title": "구리 수택A, 전국 첫 민간 도심복합개발 입안제안 수용⋯ 3,923세대 조성 추진",
+    "url": "https://news.google.com/articles/CBMiWkFVX3lxTE1sMmJPMUM0cEpkNmM5WnlkcnNaNnc1d0VxVG91czdxWXRQdlJaQjdaVUN2RTV0SWhYdzVFejNpS2JJYklGUGlTX0VIV2J4aHJuSE5ydzJxZjFEdw?oc=5",
+    "date": "2026-12-12"
+   },
+   {
+    "title": "구리 수택A구역, 전국 최초 민간 도심복합개발 입안제안 수용… 사업 본격화",
+    "url": "https://news.google.com/articles/CBMiZkFVX3lxTE00b3RIMUtvcXhyMzBQQXp4QmtFbFAydHNxRnhIWVlKazBTWlFCbmYzRGh4MHFhVnRpWEdCUjlHelhjR1V0WEp2aThya25ZMnZsclZhWGVjdVZQdnNxbnNWcDF0RjQzUQ?oc=5",
+    "date": "2026-12-12"
+   }
+  ]
+ },
+ {
   "id": "69aba8af7d",
   "name": "목동 삼성화재서비스빌딩",
   "type": "dev",
@@ -150,6 +319,30 @@
    {
     "title": "'동서울터미널 개발' 해법 찾나…'테크노마트 활용안'에 사업 급물살 기대",
     "url": "https://news.google.com/articles/CBMickFVX3lxTE1PV2wxN3Y0eU9MVXFRUUNQRU40OUNnWEN0U0JkdzdRd2daaDhGTE9JOEUwd09XNklaZnRwOFhUbkFVUVFOaFNUSU94MkFXc3VYdzc2azN2VDZwRm05Qk5CWDExTVpQaUROVmR0ZUhjbFZTdw?oc=5",
+    "date": "2026-12-15"
+   }
+  ]
+ },
+ {
+  "id": "f5d60de315",
+  "name": "한화손보 사옥",
+  "type": "deal",
+  "status": "매각 추진",
+  "asset": "오피스",
+  "amt": 815,
+  "buyer": "한화리츠",
+  "seller": "한화손해보험",
+  "lat": 37.524049,
+  "lng": 126.922871,
+  "addr": "서울 영등포구 여의대로 56",
+  "place": "한화손해보험 본사",
+  "date": "2026-12-15",
+  "first": "2026-12-15",
+  "precise": true,
+  "links": [
+   {
+    "title": "한화손보 사옥 한화리츠에 815억 매각 추진... 계열 내부거래 점검 필요",
+    "url": "https://news.google.com/articles/CBMiakFVX3lxTFBTU01UeE9lU3hHLWszY1JPdlZMQ2NubndGY0EwbXBpZ0ZlQV9Kd2ZPa3pnSS1YTE1EWF9zLW92LWxOdEEyejNKQkRaaHdWS0x5eF9UT3Fycm1pM1ZxQ3NuZm5ZNmhYc3k2NGc?oc=5",
     "date": "2026-12-15"
    }
   ]
@@ -339,40 +532,6 @@
     "title": "한화갤러리아, 3년 만에 파이브가이즈 국내 경영권 매각",
     "url": "https://news.google.com/articles/CBMibEFVX3lxTE1xWmdBX3lrNHg1YS1BM1FFWlEwa3FZOFExVGw3cTh4djFvYTVVYVdfRnRjMFJwWGRqNGpnNE13ZGM2ekRHQ1dUbkZrRWpMWWwyXzFJbVBITEx3Qi01M0w2YTVfcVFEUWZWcmhJQw?oc=5",
     "date": "2026-12-12"
-   }
-  ]
- },
- {
-  "id": "03bfb94796",
-  "name": "구리 수택A",
-  "type": "dev",
-  "status": "인허가",
-  "asset": "복합",
-  "amt": 0,
-  "buyer": "",
-  "seller": "",
-  "lat": 37.598307,
-  "lng": 127.144247,
-  "addr": "경기 구리시 수택천로 7",
-  "place": "수택A구역재개발정비산업사무소",
-  "date": "2026-12-12",
-  "first": "2026-12-11",
-  "precise": true,
-  "links": [
-   {
-    "title": "구리 수택A, 전국 첫 민간 도심복합개발 입안제안 수용⋯ 3,923세대 조성 추진",
-    "url": "https://news.google.com/articles/CBMiWkFVX3lxTE1sMmJPMUM0cEpkNmM5WnlkcnNaNnc1d0VxVG91czdxWXRQdlJaQjdaVUN2RTV0SWhYdzVFejNpS2JJYklGUGlTX0VIV2J4aHJuSE5ydzJxZjFEdw?oc=5",
-    "date": "2026-12-12"
-   },
-   {
-    "title": "구리 수택A구역, 전국 최초 민간 도심복합개발 입안제안 수용… 사업 본격화",
-    "url": "https://news.google.com/articles/CBMiZkFVX3lxTE00b3RIMUtvcXhyMzBQQXp4QmtFbFAydHNxRnhIWVlKazBTWlFCbmYzRGh4MHFhVnRpWEdCUjlHelhjR1V0WEp2aThya25ZMnZsclZhWGVjdVZQdnNxbnNWcDF0RjQzUQ?oc=5",
-    "date": "2026-12-12"
-   },
-   {
-    "title": "구리시 수택A구역, 최고 49층·3923세대·실 복합개발 추진… 민간 도심복합개발 첫 입안제안 수용",
-    "url": "https://news.google.com/articles/CBMiekFVX3lxTFBCUzhrRk5tYUJ1bVdETVlRRWFLYXU4ZUVKOU5IQlhoYW9MYnZZVmUtZXhSOHBqemRzTjE4TjduM09DOHNvMmQ2WWN5ejlqdmxuY0VvaVNkZjdFUUNTMmlLUkVQYzExQlFPejdkS2gzV3lRM2p1U2lxMUh3?oc=5",
-    "date": "2026-12-11"
    }
   ]
  },
