@@ -1,5 +1,304 @@
 [
  {
+  "id": "8dcb9ac0fd",
+  "name": "가덕도신공항",
+  "type": "dev",
+  "status": "착공",
+  "asset": "기타",
+  "amt": 0,
+  "buyer": "",
+  "seller": "",
+  "lat": 35.031505,
+  "lng": 128.812384,
+  "addr": "부산 강서구 가덕해안로 735",
+  "place": "신공항식당",
+  "date": "2026-12-18",
+  "first": "2026-12-18",
+  "precise": true,
+  "links": [
+   {
+    "title": "가덕도신공항 내년 본공사 착공 추진…정부, 협력체계 개편 나선다",
+    "url": "https://news.google.com/articles/CBMiVkFVX3lxTE9RcmV0cVg2UFJ6bFZnRVNURzlDWlhTUjY2VGxxVTVXSXVXa1U3UlpDRVM3T0U5QWRJS1hkNDhfZjZxMUx6bkxKN3NLQmVhbTliMnpaYlBR?oc=5",
+    "date": "2026-12-18"
+   }
+  ]
+ },
+ {
+  "id": "422bf7173c",
+  "name": "타임스퀘어 오피스",
+  "type": "deal",
+  "status": "매각 추진",
+  "asset": "오피스",
+  "amt": 0,
+  "buyer": "",
+  "seller": "",
+  "lat": 37.522169,
+  "lng": 126.904852,
+  "addr": "서울 영등포구 영중로 65",
+  "place": "탑오피스 영등포소호사무실",
+  "date": "2026-12-17",
+  "first": "2026-12-17",
+  "precise": true,
+  "links": [
+   {
+    "title": "[단독] 타임스퀘어 오피스 재매각도 불발…자금조달에 발목",
+    "url": "https://news.google.com/articles/CBMiVEFVX3lxTE9sMEE1TzN2MHNWZ3JpdVplUXZRcHRiYjlubmREMXdBRk1SeGhQRG9GMkNDanh4MDVFZVZLajdLUU02OUhqakxLRnJZYUp1QzdPdWpHbQ?oc=5",
+    "date": "2026-12-17"
+   }
+  ]
+ },
+ {
+  "id": "b6c727989b",
+  "name": "한국펀드파트너스",
+  "type": "deal",
+  "status": "딜클로징",
+  "asset": "기타",
+  "amt": 0,
+  "buyer": "",
+  "seller": "PTA",
+  "lat": 37.526673,
+  "lng": 126.927195,
+  "addr": "서울 영등포구 여의대로 108",
+  "place": "한국펀드파트너스",
+  "date": "2026-12-17",
+  "first": "2026-12-17",
+  "precise": true,
+  "links": [
+   {
+    "title": "[단독]한국펀드파트너스 매각 18일 종결…PTA, 첫 엑시트",
+    "url": "https://news.google.com/articles/CBMigAFBVV95cUxQVUJKanpkNmo4a242VExfaEo3OEgwaGN3dTJ6dWU5SlpheklXMVAzcDBQMmNzZmRKWE96elMyZUJMSTRGUjEwTmlwVDRDRjJOVkJsNF9HLUYtSnA2Q0VqcWZ1cnBJellTVWZVUXJZU3ZjeE1KZ0FHY1BqcWUzQ0k0SA?oc=5",
+    "date": "2026-12-17"
+   }
+  ]
+ },
+ {
+  "id": "a102372428",
+  "name": "평택 물류센터",
+  "type": "deal",
+  "status": "매각 추진",
+  "asset": "물류",
+  "amt": 0,
+  "buyer": "",
+  "seller": "포스코이앤씨",
+  "lat": 37.051695,
+  "lng": 126.933986,
+  "addr": "경기 평택시 청북읍 고렴산단로 66",
+  "place": "컬리 평택물류센터",
+  "date": "2026-12-17",
+  "first": "2026-12-17",
+  "precise": true,
+  "links": [
+   {
+    "title": "평택 물류센터에 발목 잡힌 포스코이앤씨, 복수 희망자와 매각 협의",
+    "url": "https://news.google.com/articles/CBMieEFVX3lxTFBjbHZPbk9oSlNjVXNoc3NBRXh3TERlV2lDeEI3bFFzcmZmMm5mcnFaNGFULVRiR25uQkw1RUh6Y2M4SXZYSTVYeUVCTHV6VEFIOWpZR2NaYldfbE56cFNXcnZzN3RKSXRBZ0wybElmSmp2LWhaRDgzXw?oc=5",
+    "date": "2026-12-17"
+   }
+  ]
+ },
+ {
+  "id": "4934e86b2b",
+  "name": "덕절리 물류센터",
+  "type": "dev",
+  "status": "착공",
+  "asset": "물류",
+  "amt": 0,
+  "buyer": "",
+  "seller": "",
+  "lat": 37.140189,
+  "lng": 127.021394,
+  "addr": "경기 화성시 효행구 정남면 정남동로 169",
+  "place": "OB맥주 오산물류센터",
+  "date": "2026-12-17",
+  "first": "2026-12-17",
+  "precise": true,
+  "links": [
+   {
+    "title": "덕절리 물류센터 결국 착공했지만…연계 도로 지연에 오산 교통대란 우려 가중",
+    "url": "https://news.google.com/articles/CBMiZEFVX3lxTE14b3N5SDRjY3YtU1AtNDVSRnpQZ1laa2VFZ3dkTkJfcXdZOTFVQ3Zld041SmJkRlp2WDJBUVFOX1JLNnk5bEVIbWNBQmU2ZGxOYTlhZG9RMjZMZkpSUzVSU3hqQVPSAWhBVV95cUxNd3dubUJvU0RXaC1iM19iNDUyUUw3eDM1Z0p3eWRxUVVTX1dVejRxNTF1MG81NVRLU0ZxR2VuOWF2SmtkSDdRYVFYcVZCRXNmRWNrLUtCdTVZTEhQQXB4NzlCOEIyVF85OQ?oc=5",
+    "date": "2026-12-17"
+   },
+   {
+    "title": "전예슬 경기도의원 “국지도 82호선 늦어지는데 물류센터만 착공… 오산 교통 대란 막아야”",
+    "url": "https://news.google.com/articles/CBMiXkFVX3lxTFBIT1F3cTcxX1dsNUZKS2tULWo1TWJhLTRKRGFLM1E2UGtSY0tkLWpKTE1BU21hMFRjMkV0SWtIY0pOWGVMeXV5Nl9HY0pEWVlnTEtkaXdaSWlWVjJIeHc?oc=5",
+    "date": "2026-12-17"
+   }
+  ]
+ },
+ {
+  "id": "5682586702",
+  "name": "로봇실증센터",
+  "type": "dev",
+  "status": "착공",
+  "asset": "기타",
+  "amt": 0,
+  "buyer": "",
+  "seller": "",
+  "lat": 35.715082,
+  "lng": 129.458576,
+  "addr": "경북 경주시 양남면 나산3길 39",
+  "place": "한국원자력환경복원연구원 중수로해체연구소 분원",
+  "date": "2026-12-17",
+  "first": "2026-12-15",
+  "precise": true,
+  "links": [
+   {
+    "title": "국내 유일 중수로해체연구소 경주서 개소…로봇실증센터 착공",
+    "url": "https://news.google.com/articles/CBMibkFVX3lxTFBIVXdxbGlqYkpqQUlkYlBMd0JwRDRaTUwwNVpEZXZhVXpXZnpodXBwRVo5Z1NEY0ktdGY2b2REdnhUTDRfMVVZVDdfSGNOeURjNzBOYklJSnoyQmd3UmQyT0NSaGxJM1VyTW0tYmJB?oc=5",
+    "date": "2026-12-17"
+   },
+   {
+    "title": "경주 중수로해체연구소 개소…원전 해체 로봇실증센터도 착공",
+    "url": "https://news.google.com/articles/CBMibkFVX3lxTE1IUnFtLWJVc3lQR3hPandzU1NqNlRicVlhLVBsdThscnNlQVM0N1dqSEFyRUJONEF5RnJOS3BWb3lDWmJ0Z3I3V1hDUGV0ZDQ1Z21iS0hJdTZaSVh4Sjh4QzVYcGQ4TVdEb3Uzdmxn?oc=5",
+    "date": "2026-12-17"
+   },
+   {
+    "title": "경주시, 국내 유일 중수로해체연구소 개소와 원전해체 로봇실증센터 착공",
+    "url": "https://news.google.com/articles/CBMiZEFVX3lxTE9EeGFCdHJ6M2duYTVzNVdwZTlLSDZ2RXJrb1ZUd0Eta29UcGRBeVhleUtSZkFDdTJCbUZxaXZ1SjlyTDN5UWlIS0llTjJLSXRMdkpMckdUUDdBTW0xZ2F3Mm5OZzc?oc=5",
+    "date": "2026-12-15"
+   }
+  ]
+ },
+ {
+  "id": "916a3edfd8",
+  "name": "인천석유화학",
+  "type": "deal",
+  "status": "매입",
+  "asset": "기타",
+  "amt": 9200,
+  "buyer": "비톨",
+  "seller": "SK이노베이션",
+  "lat": 37.513247,
+  "lng": 126.660735,
+  "addr": "인천 서해구 봉수대로 415",
+  "place": "SK인천석유화학",
+  "date": "2026-12-17",
+  "first": "2026-12-09",
+  "precise": true,
+  "links": [
+   {
+    "title": "SK이노, 비톨에 인천석화 지분 절반 9200억원 매각",
+    "url": "https://news.google.com/articles/CBMiXkFVX3lxTFBGdE5ldEVCajNHaG9jTjliMmg4TU1ZRXd4TXh3TTFMZDV5QnU0TVIzZ2RKeFJqM252cGt1ZFA0bUVEbkV1NW1Kb0Y5S2xfODZpOTZFYTZzWFN0UDhXOWc?oc=5",
+    "date": "2026-12-17"
+   },
+   {
+    "title": "SK이노베이션, SK인천석유화학 지분 절반 비톨에 매각…공동경영 추진",
+    "url": "https://news.google.com/articles/CBMiaEFVX3lxTFBVX2RuWlJKLTF5Q0ZCVVM2WElrdnB6c05yZnduWXhsT0ZUTFREMFlNS0lsM196SVplVk93cHY2eTlaOHpIakxyVDFRM1dJb3Q0aUFISjhEWlNyeEdaSmg1c0xqNDRlWDdW?oc=5",
+    "date": "2026-12-17"
+   },
+   {
+    "title": "SK이노베이션, SK인천석유화학 지분 50% 9185억에 매각 추진…비톨과 공동경영",
+    "url": "https://news.google.com/articles/CBMib0FVX3lxTE5uWnNRU3gxY0dEVkZzOWIwdC1yYWtUMExMWFlaMFFIODNKNllvaWdxRzVaajI4RGVYRU5qQkFMeUVOM0x5RktMZHB4WUIwV0M4eFZTZWlob0lSanpmeGNxUmlOdEtIX3RZSFhfYmF1VdIBckFVX3lxTE1UQzZrcmxjai1ldmtaYWFsQlBsc25teGh2S1NYc2VMcjNLV3hDNFJ3UE1xZ1FqZUYzWjJtbFBMOXZVZFo4QVEtdGcwQ3FuWlBrU1VrTkZ1WkZ1cl9aYXJ6LVNkNVVfU1FaWnRVNG1FZ3NhQQ?oc=5",
+    "date": "2026-12-17"
+   },
+   {
+    "title": "SK이노베이션, 비톨에 SK인천석유화학 지분 절반 매각…공동경영 추진",
+    "url": "https://news.google.com/articles/CBMiaEFVX3lxTE1lTm5CWVZ5M3h2WEZJRklJeEU0MGs0SHpXV3BoWmVuWDlnWVZJUFVydmpkLWgyU0laaXdFSFdIaVJfV2x0N0FVa1d0LU9hc2RuRlB0MWZTUVBuaVk1RnRuYzhJM0hJQjl30gFsQVVfeXFMTU5IV3lIQXY1N3FzSXc4NzZxVWVITnF5dWZuM1UxdHQ0b0YyR1M4RFhTQjNiVjZOUUI4ZDJvS1lnVnBldGdJblJld3ppamhBdVBoZ3BSM2RLeTluQlVRdzhfN09hMVdSZHFrenFh?oc=5",
+    "date": "2026-12-17"
+   },
+   {
+    "title": "SK이노, 인천석화 지분 50% 비톨에 매각…9185억원 규모",
+    "url": "https://news.google.com/articles/CBMia0FVX3lxTE4yM1d1cDloSTIwWGFHcWR2Mlhqb0pqU3Zwdld1Snh1aFdRNGd2czYzdnBMcHI2U2ZWOFQwMHMtV1IxanFPZlJxNmtOd3ZYYmlCc3k1b3BNNWQ5OGRoR0tvc3ZEcWVSVUZnbEFj0gFvQVVfeXFMT0g5dk9ydFVrWjlfbFczWm15dGJQR2pwRG9XRTZpQl9PMXlFbjNoVHU0X2c4cVNQc1E3SkxRQWc3ZUQ5OV9TeV82VmdfeVpLSkFZRXVnbWtNS0xGdE5fbDM0MDVCcnF4eEQxVzVLWU53?oc=5",
+    "date": "2026-12-17"
+   }
+  ]
+ },
+ {
+  "id": "2d8d715250",
+  "name": "서울혁신파크",
+  "type": "dev",
+  "status": "개발 추진",
+  "asset": "복합",
+  "amt": 0,
+  "buyer": "",
+  "seller": "서울시",
+  "lat": 37.608819,
+  "lng": 126.931341,
+  "addr": "서울 은평구 대조동",
+  "place": "서울혁신파크교차로",
+  "date": "2026-12-17",
+  "first": "2026-12-17",
+  "precise": true,
+  "links": [
+   {
+    "title": "서울혁신파크 매각 변경 등 서울시 3개 사업, 공유재산 계획서 제외",
+    "url": "https://news.google.com/articles/CBMia0FVX3lxTE1ZSWlJcDlRLURwQURFLWFMZURsRmdYcnI2UVViRlkxM0FmQVlSd3pobDZEaDNhRnMwQno5Z0puRW51ZU5yVkotU1BHZHZPOGwzZXcwUkNwVjRLb1FtLUIwT0RsaE82VTFiSkZv?oc=5",
+    "date": "2026-12-17"
+   }
+  ]
+ },
+ {
+  "id": "679b97ea97",
+  "name": "기장 수출용신형연구로 원자로 건물",
+  "type": "dev",
+  "status": "준공",
+  "asset": "기타",
+  "amt": 0,
+  "buyer": "",
+  "seller": "",
+  "lat": 35.324792,
+  "lng": 129.246312,
+  "addr": "부산 기장군 장안읍 기장대로 1464-23",
+  "place": "수출용신형연구로 건설사무소",
+  "date": "2026-12-17",
+  "first": "2026-12-17",
+  "precise": true,
+  "links": [
+   {
+    "title": "대우건설, 기장 수출용신형연구로 원자로 건물 골조 마무리…내년 12월 준공",
+    "url": "https://news.google.com/articles/CBMib0FVX3lxTFBaZkRMeVBLMmFISzJ1dVh2M0dheUhNcDM4cElUdHhmek9pZE1CTnVvUVdTa29sMkdSUFJkLWQ4UW4wR1NoYmI0dVF6QnRyV3E1OGlialNGTjJPbkI0VUQ4S0RwdEJ3ejBmU3g3RVRfa9IBc0FVX3lxTFBPTV9iMzk1LVFjQU1EdWQtTjl6ZU41NEZGNUpNXzZXVG5xbERydmNLc2xvME44WlJGdldPTF9QZERHRnlKWHI2Zy02clNWMEZSRHM2WE9VME9DZlNMa0lfYnU3YkZZS2w0X3B5NjRCQWNLanc?oc=5",
+    "date": "2026-12-17"
+   }
+  ]
+ },
+ {
+  "id": "2d3486d3ca",
+  "name": "더플레이어스CC",
+  "type": "deal",
+  "status": "딜클로징",
+  "asset": "레저",
+  "amt": 2040,
+  "buyer": "",
+  "seller": "",
+  "lat": 37.777435,
+  "lng": 127.750701,
+  "addr": "강원특별자치도 춘천시 동산면 새술막길 438",
+  "place": "클럽디 더플레이어스",
+  "date": "2026-12-17",
+  "first": "2026-12-17",
+  "precise": true,
+  "links": [
+   {
+    "title": "춘천 ‘더플레이어스CC’ 2040억원에 매각… 홀당 75억원대",
+    "url": "https://news.google.com/articles/CBMihwFBVV95cUxNeVdtMTB2ZFhQWnB1WDVnbzZuZ25yT3R6N0h5YTZvLUZxQmZNVGItTmdrZVdsU0FBSGl3OWE5THVMUmpTbEFPUXMyVUEydHJXZExENlNnUlBzYXJYY3NoM2lTeHpOZDdWbmpnSkFiaFlCTVd2TXhvdG1Vd2p2WU5Lb09BWlFibGfSAZsBQVVfeXFMUEpCelNTdjZpNlBfTzlnQURBM0JqNkRxUFp6SUZxOHNONm1KZXJFb2JYNUc1eEFBYWtGd3l6LWRDTnNNbThkS2dHcDZIaUxFZXU0ZUVoYVNxdlh0NG5sTmF2QklmVTMzTllYZGVoOExkcnQxT0wtdl9Td3hvVUZkT2UxZVpCNHUxVzR0cFM0c0ZEb1lhVi1lbkZyaE0?oc=5",
+    "date": "2026-12-17"
+   }
+  ]
+ },
+ {
+  "id": "2c086f6692",
+  "name": "울산 자동차 일반산업단지",
+  "type": "dev",
+  "status": "착공",
+  "asset": "복합",
+  "amt": 2660,
+  "buyer": "",
+  "seller": "",
+  "lat": 35.534138,
+  "lng": 129.413259,
+  "addr": "울산 동구 서부동 781-1",
+  "place": "자동차일반산업단지",
+  "date": "2026-12-17",
+  "first": "2026-12-17",
+  "precise": true,
+  "links": [
+   {
+    "title": "울산 ‘자동차 일반산업단지’ 착공… 2,660억 원 투입해 미래차 거점 조성",
+    "url": "https://news.google.com/articles/CBMiZkFVX3lxTE5xeENRRjRndk5CY3VfZlBPMlUtbEQ1R1VKVnBYM1dUQ181eC1ocVVMcGFZb2J0RDRqRlBGeVEtU19qN1lqWkNmOXlVdTBMQmlEakdndnVxZFhOTVpsTWI5ajFNeWJydw?oc=5",
+    "date": "2026-12-17"
+   }
+  ]
+ },
+ {
   "id": "a4692a0843",
   "name": "AK타워",
   "type": "deal",
@@ -1082,30 +1381,6 @@
    {
     "title": "상속세 삼성 12조·한진 2700억…청호나이스는 매각",
     "url": "https://news.google.com/articles/CBMiZ0FVX3lxTE93WVdudTlZeTVXaDF5V3lJd1JzMzN4WDhtTVJadC1iUFBuRkk1NENucHdITldTREZDSHN4WjhjenJuVW0tX2oyb2UtMERUYmhPMzlqcWRRR1RWa3NVRmFld3ZJbk1tU2s?oc=5",
-    "date": "2026-12-09"
-   }
-  ]
- },
- {
-  "id": "945156ddce",
-  "name": "SK인천석유화학",
-  "type": "deal",
-  "status": "매각 추진",
-  "asset": "기타",
-  "amt": 0,
-  "buyer": "비톨",
-  "seller": "SK이노베이션",
-  "lat": 37.513247,
-  "lng": 126.660735,
-  "addr": "인천 서해구 봉수대로 415",
-  "place": "SK인천석유화학",
-  "date": "2026-12-09",
-  "first": "2026-12-09",
-  "precise": true,
-  "links": [
-   {
-    "title": "SK이노베이션, SK인천석유화학 지분 50% 매각 추진…비톨과 공동경영",
-    "url": "https://news.google.com/articles/CBMia0FVX3lxTE1hM01OaE9IaFd4RVVTX3Etb3dRN0s3Um5ZZmFHNmE0X2VUdUh1S0FSYlVPbjl0cnhoS001YjFXbTYwamdpcS1TTXQ1YjhNYlV1MHZJNExaMjJMZXlxR0tPWFQ4Qk01SmFycldz?oc=5",
     "date": "2026-12-09"
    }
   ]
