@@ -24,6 +24,310 @@
   ]
  },
  {
+  "id": "9efeb6f7d3",
+  "name": "FSK L&S",
+  "type": "deal",
+  "status": "딜클로징",
+  "asset": "물류",
+  "amt": 1280,
+  "buyer": "SK네트웍스",
+  "seller": "SK스퀘어",
+  "lat": 37.366363,
+  "lng": 127.106594,
+  "addr": "경기 성남시 분당구 성남대로343번길 9",
+  "place": "FSK L&S",
+  "date": "2026-12-18",
+  "first": "2026-12-18",
+  "precise": true,
+  "links": [
+   {
+    "title": "[심층분석]SK네트웍스, FSK L&S 1,280억원에 인수…AI·반도체 공급망 물류로 사업구조 재편",
+    "url": "https://news.google.com/articles/CBMiakFVX3lxTE55LURLdVVVeGRlczN0V016TmdVdG5aVWliOWVHVE9pczc3aXV0YU50YW0zOUtwdHVtaEFyc0lRQXg5VlNiWk43SmlodzlJS1F2NnJBNnRjVWNEX2RDNW9pOUNlWGNoMDU2N0E?oc=5",
+    "date": "2026-12-18"
+   },
+   {
+    "title": "SK네트웍스, FSK L&S 1280억원에 인수…AI 물류사업 키운다",
+    "url": "https://news.google.com/articles/CBMiVEFVX3lxTE5PZ1lRTDJKaTJ6UWxHak1KRzRwTUNkeFRSYV9hUzYwdHR1OHlRX0xXZ0NUS2FkNUd5QUNQdE95TmJzc1R2SDhkeXRJZlNrNDRDSV9jWg?oc=5",
+    "date": "2026-12-18"
+   },
+   {
+    "title": "SK네트웍스, 1280억에 FSK L&S 인수… AI 밸류체인 물류 정조준",
+    "url": "https://news.google.com/articles/CBMiZEFVX3lxTE1OdXBCcjJUSWxrOVFtdWxkM082QmtvWDVFaW1QZVpYdm9JUWs0d1NvWmc3RlNlR2hmbTlzWDFYNVdwZ3pORlI4VU5NZDVYY1NINkNXNjhEQ3Z3WlpGWjd5amhFSTg?oc=5",
+    "date": "2026-12-18"
+   },
+   {
+    "title": "SK스퀘어, FSK L&S 지분 768억원에 SK네트웍스에 매각",
+    "url": "https://news.google.com/articles/CBMiaEFVX3lxTE5YWWxMbFBuaWF4MkNTejg0ZlhpUVh5VmpCSTFJNktJOGFUclFWRTloXzBvb0syaDNlcWRZNGI1dmdEdVMxWHpnN25XM0JfTHBMTUxkVnVWTFBoQUVPN250SHZIYktWYmdL?oc=5",
+    "date": "2026-12-18"
+   }
+  ]
+ },
+ {
+  "id": "becdde0db7",
+  "name": "인천항 지능형 공동물류센터",
+  "type": "dev",
+  "status": "착공",
+  "asset": "물류",
+  "amt": 0,
+  "buyer": "",
+  "seller": "",
+  "lat": 37.432972,
+  "lng": 126.61973,
+  "addr": "인천 제물포구 서해대로30번길 35",
+  "place": "인천항공동물류",
+  "date": "2026-12-18",
+  "first": "2026-12-18",
+  "precise": true,
+  "links": [
+   {
+    "title": "인천항 지능형(스마트) 공동물류센터 착공",
+    "url": "https://news.google.com/articles/CBMie0FVX3lxTE9CelJtUElKc182NnNiMkswSjJmVTMzUEhHSUtDZ2pqUURUZnpibDVLYnZHNHdpXzZ2NEhmV0N0a0pZbC1RZGFBRkI0ZjN3OWNEWFRBTm0tRXhlZlp2MGl4Umo4WjQ1ZmRNUG1EZ0tMWFZ0cEVGUktXb1d6OA?oc=5",
+    "date": "2026-12-18"
+   }
+  ]
+ },
+ {
+  "id": "6172292c9d",
+  "name": "평택 포승지구 삼성 물류센터",
+  "type": "dev",
+  "status": "준공",
+  "asset": "물류",
+  "amt": 5000,
+  "buyer": "삼성",
+  "seller": "",
+  "lat": 36.974912,
+  "lng": 126.838478,
+  "addr": "경기 평택시 포승읍 평택항만길 305",
+  "place": "돌코리아 평택물류센터",
+  "date": "2026-12-18",
+  "first": "2026-12-18",
+  "precise": true,
+  "links": [
+   {
+    "title": "평택 포승지구에 5천억 규모 삼성 물류센터…내년 6월 준공",
+    "url": "https://news.google.com/articles/CBMiUkFVX3lxTFBiekxyYlh2N1I5TTJEc0kxM2ZUclNodG4zNjJfTzcxaXRFaVN5dDFka0lZWGZkUXNtc0E4VDBMY2pDQThDZGdfNDFJbUlJZXp1T2c?oc=5",
+    "date": "2026-12-18"
+   }
+  ]
+ },
+ {
+  "id": "4772e04911",
+  "name": "신라스테이 천안",
+  "type": "deal",
+  "status": "매각 추진",
+  "asset": "호텔",
+  "amt": 0,
+  "buyer": "",
+  "seller": "신한리츠",
+  "lat": 36.825745,
+  "lng": 127.143188,
+  "addr": "충남 천안시 서북구 동서대로 177",
+  "place": "신라스테이 천안",
+  "date": "2026-12-18",
+  "first": "2026-12-18",
+  "precise": true,
+  "links": [
+   {
+    "title": "‘신라스테이 천안’ 매물로… 신한리츠, 인수 7년 만 매각 추진",
+    "url": "https://news.google.com/articles/CBMihwFBVV95cUxPMHlUUjN5M3d3eHF3S0Z4U2N1WDBtdGhtWmtQTmZTenJwenV4Q0xQS3dHdjlEVERJQm84ZEdJN1UxMWpaYW1xd2RGbGF2OVJsRkxjaVpDSFpEZjJLc1pmaDB6VnBTcU0wYU40NDg0N3JIazZMTTB1X0R1Z2tLdmg4QktvNUpWT0nSAZsBQVVfeXFMTkhvaEJOMlEzQndqb2lmQ1dqZUdyOVFmdWJIUDQ0aV80UHJzSTUxWDg5N1UxUGF5dDhVMEFLSWFQd1pRY3FnRms5bkU1VzYxTWpLTS00Y1FtSHgtcjZWWkU3bVlyVE0xbllQcXI3dE9TYWFnUGlfSUdlZGRBRnlDYTREN2tKWlFxc2E2R0IzNkRuRXN6NEdjQ1hlS2c?oc=5",
+    "date": "2026-12-18"
+   }
+  ]
+ },
+ {
+  "id": "945156ddce",
+  "name": "SK인천석유화학",
+  "type": "deal",
+  "status": "딜클로징",
+  "asset": "기타",
+  "amt": 9185,
+  "buyer": "비톨",
+  "seller": "SK이노베이션",
+  "lat": 37.513247,
+  "lng": 126.660735,
+  "addr": "인천 서해구 봉수대로 415",
+  "place": "SK인천석유화학",
+  "date": "2026-12-18",
+  "first": "2026-12-09",
+  "precise": true,
+  "links": [
+   {
+    "title": "SK이노베이션, SK인천석유화학 50% 지분 매각 9185억원 확보",
+    "url": "https://news.google.com/articles/CBMiZkFVX3lxTE54R0RwUHp0ZHpiaVNKQ2ZzSzZlMFRuUlF0NVVjWDJ0b3hHLWJ1dkdiTGRIRkVTZEVieDBBMVl6SGJXZmtMcU1hc3dycEVCR1JvQzVkak1RYWU0NGRwdE1yWlhLUlFyUQ?oc=5",
+    "date": "2026-12-18"
+   },
+   {
+    "title": "SK이노베이션, 인천석화 지분 50% 매각…9000억 확보",
+    "url": "https://news.google.com/articles/CBMia0FVX3lxTE5kTVRUUFh3TXV3clFIMDZyS2R2NDFMV2FZUXl6WV9PQzZLa1h5RU5wTmlFSzJNeVRCUFNCamdjSmt2d0lkaHZyakNKT3BxSFY2QW5mVk1GZWZ1d1BBdGR4Q1pXUFR0NmEzUThv?oc=5",
+    "date": "2026-12-18"
+   },
+   {
+    "title": "[SK이노 리밸런싱] 인천석화 지분 50% 비톨에 매각…반등한 정유 자산도 절반 내줬다",
+    "url": "https://news.google.com/articles/CBMiWEFVX3lxTE5rR1R3b01DRlprb2NTOXU2c29XcXhOYWY0TEZfUmV6YW9wV1kyVjNaRnl0dnp4QmJhY3B0UWJfeE1YMDdPQjhHb3NpSjBMc0o4RkJZa3BjUHY?oc=5",
+    "date": "2026-12-18"
+   },
+   {
+    "title": "SK이노, 비톨에 인천석화 지분 절반 9200억원 매각",
+    "url": "https://news.google.com/articles/CBMiXkFVX3lxTFBGdE5ldEVCajNHaG9jTjliMmg4TU1ZRXd4TXh3TTFMZDV5QnU0TVIzZ2RKeFJqM252cGt1ZFA0bUVEbkV1NW1Kb0Y5S2xfODZpOTZFYTZzWFN0UDhXOWc?oc=5",
+    "date": "2026-12-17"
+   },
+   {
+    "title": "SK이노베이션, SK인천석유화학 지분 절반 비톨에 매각…공동경영 추진",
+    "url": "https://news.google.com/articles/CBMiaEFVX3lxTFBVX2RuWlJKLTF5Q0ZCVVM2WElrdnB6c05yZnduWXhsT0ZUTFREMFlNS0lsM196SVplVk93cHY2eTlaOHpIakxyVDFRM1dJb3Q0aUFISjhEWlNyeEdaSmg1c0xqNDRlWDdW?oc=5",
+    "date": "2026-12-17"
+   }
+  ]
+ },
+ {
+  "id": "b237657e5c",
+  "name": "홈플러스",
+  "type": "deal",
+  "status": "매각 추진",
+  "asset": "리테일",
+  "amt": 0,
+  "buyer": "",
+  "seller": "",
+  "lat": 37.468678,
+  "lng": 126.896973,
+  "addr": "서울 금천구 시흥대로 391",
+  "place": "홈플러스 메가푸드마켓 금천점",
+  "date": "2026-12-18",
+  "first": "2026-12-18",
+  "precise": true,
+  "links": [
+   {
+    "title": "홈플러스 매각 논의에 개인이 산 전단채 1777억 회수 빨라질까",
+    "url": "https://news.google.com/articles/CBMiXEFVX3lxTE1qSkJBazRuVmdkM01CSXpxaVhJZFkzcVV1WkRETXA2ZC1ETFRqSEJidzd1UzdtNXRCeXNQYWNYaHU1bXROeVhhTEx2d2ZyVnJ1ejRsbGhJOTBvRzF0?oc=5",
+    "date": "2026-12-18"
+   }
+  ]
+ },
+ {
+  "id": "80a2688f38",
+  "name": "송산2일반산업단지 AI 데이터센터",
+  "type": "dev",
+  "status": "착공",
+  "asset": "데이터센터",
+  "amt": 0,
+  "buyer": "",
+  "seller": "",
+  "lat": 36.973256,
+  "lng": 126.694884,
+  "addr": "충남 당진시 송산면 동곡리 470",
+  "place": "송산2일반산업단지",
+  "date": "2026-12-18",
+  "first": "2026-12-18",
+  "precise": true,
+  "links": [
+   {
+    "title": "당진시, 송산2일반산업단지에 첫 AI 데이터센터 착공",
+    "url": "https://news.google.com/articles/CBMiaEFVX3lxTE41M2JpU0ZXeEpxd0tDQ0ZySkkzQ1Znc3d4SzNJakNJOWVaNjg3UFVpQmFmbGxWcmRNSWp5M01ETm05SjNYNHFyU3hPRnBWZjF4cFpyaHA0ZW1IQTJTSlRNQ092R3RLbzZC?oc=5",
+    "date": "2026-12-18"
+   }
+  ]
+ },
+ {
+  "id": "b2b0820e56",
+  "name": "송산2산단 AI 데이터센터",
+  "type": "dev",
+  "status": "착공",
+  "asset": "데이터센터",
+  "amt": 0,
+  "buyer": "",
+  "seller": "",
+  "lat": 36.973256,
+  "lng": 126.694884,
+  "addr": "충남 당진시 송산면 동곡리 470",
+  "place": "송산2일반산업단지",
+  "date": "2026-12-18",
+  "first": "2026-12-16",
+  "precise": true,
+  "links": [
+   {
+    "title": "당진시, 송산2산단 첫 AI 데이터센터 착공…100MW급 우선 조성",
+    "url": "https://news.google.com/articles/CBMicEFVX3lxTE5XYkJJcEtwZjRoTkR4Yld6MFFLR05Od3ozTmF1LW1CY2U3SlVVNXYyVlZCSlZOdUx2MUxNWFMxQWZkaEZramlHLXVGU3J2U3k0dUU5NjJxQzI1eXY4S09BUUNGRFVTcTZvSER6dHlwMWjSAXRBVV95cUxNZElWUklUaTRiWXRDZndkTFJtNnBlMXZhZE0yd1ZLdW95aFhQMkpwamc4RE83bmxYY1RVZFBNRk0yaE5iRHBvUXhtZU5GV2NjWTd6ajhEQnJHTkpoTkt6MFA4eVAyMFBPendQWDRUZ29FVzNpMA?oc=5",
+    "date": "2026-12-18"
+   },
+   {
+    "title": "당진환경운동연합 “송산2산단 AI 데이터센터 착공 반대한다”",
+    "url": "https://news.google.com/articles/CBMib0FVX3lxTE5mdFRmX1JwaUpka015akZ1OU9nc3JnUGc5RW9INkdwaTZuVEJnUW1mUmtnUV9HRmlfRUphQ0gyYTVxZVBGeDFmMDB6c0I3dnFnNFpOVG1lcE9LRmZUV09rRmE2amtrS245OEs5SWY3c9IBc0FVX3lxTE10RVlCSDB5Zjc3YWEyWWFXOVUxMlpheENoY1BrNm5JSGNHVUhZYWljQWg1VThsTHlZSXhhaHdFUk1KZEd2d3piT3JKNmlUcFIyZURhTldiUmRST3oxOVVGWHFUbmhwa2NFUUgxVWRvblJ6Z1U?oc=5",
+    "date": "2026-12-16"
+   }
+  ]
+ },
+ {
+  "id": "d153af4598",
+  "name": "두타몰",
+  "type": "deal",
+  "status": "매각 추진",
+  "asset": "리테일",
+  "amt": 7000,
+  "buyer": "",
+  "seller": "두산",
+  "lat": 37.569015,
+  "lng": 127.008739,
+  "addr": "서울 중구 장충단로 275",
+  "place": "두타몰",
+  "date": "2026-12-18",
+  "first": "2026-12-18",
+  "precise": true,
+  "links": [
+   {
+    "title": "두산, '두타몰' 7000억에 매각 추진",
+    "url": "https://news.google.com/articles/CBMidkFVX3lxTE5GekcwYzV5YnJNMV9ZV0FmZ1M2T3A4VjRkb0kyZVpNUWJGakNWeEtWMllfdFJtSjU4V24xZXVnUzkyU0swRWFMazAyQ3RHMHd4cWk1REtubXV4UW9YSmwyUkM4WGtTWDBWS2QtSFBUSnpiaFN6RHc?oc=5",
+    "date": "2026-12-18"
+   }
+  ]
+ },
+ {
+  "id": "309c1f49d8",
+  "name": "테일러메이드",
+  "type": "deal",
+  "status": "딜클로징",
+  "asset": "기타",
+  "amt": 5537,
+  "buyer": "",
+  "seller": "F&F",
+  "lat": 37.200235,
+  "lng": 126.941637,
+  "addr": "경기 화성시 효행구 봉담읍 삼천병마로 1038",
+  "place": "테일러메이드",
+  "date": "2026-12-18",
+  "first": "2026-12-18",
+  "precise": true,
+  "links": [
+   {
+    "title": "F&F, 테일러메이드 인수 접고 회수 택했다…5537억 투자 5년 만에 엑시트",
+    "url": "https://news.google.com/articles/CBMiXEFVX3lxTE1ScW9hWDFzakdoRUtmWG5FNTlsMThnbWl2Nnlzd3EwYTMtMk10M0pURVNpbm4zd19oSkVQNjNLdFhQQzZqTnpCNjRlOEdsSUV4S3laYm5VN0VrZ3do?oc=5",
+    "date": "2026-12-18"
+   }
+  ]
+ },
+ {
+  "id": "80ed99f69f",
+  "name": "부천 중동역 서측 복합시설",
+  "type": "dev",
+  "status": "우선협상자 선정",
+  "asset": "복합",
+  "amt": 7595,
+  "buyer": "DL이앤씨",
+  "seller": "",
+  "lat": 37.486682,
+  "lng": 126.764534,
+  "addr": "경기 부천시 소사구 중동로 73",
+  "place": "중동역 1호선",
+  "date": "2026-12-18",
+  "first": "2026-12-18",
+  "precise": true,
+  "links": [
+   {
+    "title": "DL이앤씨, 부천 중동역 서측 복합사업 우선협상대상자 선정…예상 공사비 7,595억원",
+    "url": "https://news.google.com/articles/CBMibEFVX3lxTFBIeXpueVRBMHo0aG5ZOVFyUGdqclJxUWJGMVFHbXNfcUM3MU8zVnRvYURIU21lLWFjWGdRTDN3OVBnSTNkRWppalZWRzhfb0FvM0taaDgyLTlNODBBT0ljS1lDeHlnTFZfQzE3MQ?oc=5",
+    "date": "2026-12-18"
+   }
+  ]
+ },
+ {
   "id": "422bf7173c",
   "name": "타임스퀘어 오피스",
   "type": "deal",
@@ -155,50 +459,6 @@
     "title": "경주시, 국내 유일 중수로해체연구소 개소와 원전해체 로봇실증센터 착공",
     "url": "https://news.google.com/articles/CBMiZEFVX3lxTE9EeGFCdHJ6M2duYTVzNVdwZTlLSDZ2RXJrb1ZUd0Eta29UcGRBeVhleUtSZkFDdTJCbUZxaXZ1SjlyTDN5UWlIS0llTjJLSXRMdkpMckdUUDdBTW0xZ2F3Mm5OZzc?oc=5",
     "date": "2026-12-15"
-   }
-  ]
- },
- {
-  "id": "916a3edfd8",
-  "name": "인천석유화학",
-  "type": "deal",
-  "status": "매입",
-  "asset": "기타",
-  "amt": 9200,
-  "buyer": "비톨",
-  "seller": "SK이노베이션",
-  "lat": 37.513247,
-  "lng": 126.660735,
-  "addr": "인천 서해구 봉수대로 415",
-  "place": "SK인천석유화학",
-  "date": "2026-12-17",
-  "first": "2026-12-09",
-  "precise": true,
-  "links": [
-   {
-    "title": "SK이노, 비톨에 인천석화 지분 절반 9200억원 매각",
-    "url": "https://news.google.com/articles/CBMiXkFVX3lxTFBGdE5ldEVCajNHaG9jTjliMmg4TU1ZRXd4TXh3TTFMZDV5QnU0TVIzZ2RKeFJqM252cGt1ZFA0bUVEbkV1NW1Kb0Y5S2xfODZpOTZFYTZzWFN0UDhXOWc?oc=5",
-    "date": "2026-12-17"
-   },
-   {
-    "title": "SK이노베이션, SK인천석유화학 지분 절반 비톨에 매각…공동경영 추진",
-    "url": "https://news.google.com/articles/CBMiaEFVX3lxTFBVX2RuWlJKLTF5Q0ZCVVM2WElrdnB6c05yZnduWXhsT0ZUTFREMFlNS0lsM196SVplVk93cHY2eTlaOHpIakxyVDFRM1dJb3Q0aUFISjhEWlNyeEdaSmg1c0xqNDRlWDdW?oc=5",
-    "date": "2026-12-17"
-   },
-   {
-    "title": "SK이노베이션, SK인천석유화학 지분 50% 9185억에 매각 추진…비톨과 공동경영",
-    "url": "https://news.google.com/articles/CBMib0FVX3lxTE5uWnNRU3gxY0dEVkZzOWIwdC1yYWtUMExMWFlaMFFIODNKNllvaWdxRzVaajI4RGVYRU5qQkFMeUVOM0x5RktMZHB4WUIwV0M4eFZTZWlob0lSanpmeGNxUmlOdEtIX3RZSFhfYmF1VdIBckFVX3lxTE1UQzZrcmxjai1ldmtaYWFsQlBsc25teGh2S1NYc2VMcjNLV3hDNFJ3UE1xZ1FqZUYzWjJtbFBMOXZVZFo4QVEtdGcwQ3FuWlBrU1VrTkZ1WkZ1cl9aYXJ6LVNkNVVfU1FaWnRVNG1FZ3NhQQ?oc=5",
-    "date": "2026-12-17"
-   },
-   {
-    "title": "SK이노베이션, 비톨에 SK인천석유화학 지분 절반 매각…공동경영 추진",
-    "url": "https://news.google.com/articles/CBMiaEFVX3lxTE1lTm5CWVZ5M3h2WEZJRklJeEU0MGs0SHpXV3BoWmVuWDlnWVZJUFVydmpkLWgyU0laaXdFSFdIaVJfV2x0N0FVa1d0LU9hc2RuRlB0MWZTUVBuaVk1RnRuYzhJM0hJQjl30gFsQVVfeXFMTU5IV3lIQXY1N3FzSXc4NzZxVWVITnF5dWZuM1UxdHQ0b0YyR1M4RFhTQjNiVjZOUUI4ZDJvS1lnVnBldGdJblJld3ppamhBdVBoZ3BSM2RLeTluQlVRdzhfN09hMVdSZHFrenFh?oc=5",
-    "date": "2026-12-17"
-   },
-   {
-    "title": "SK이노, 인천석화 지분 50% 비톨에 매각…9185억원 규모",
-    "url": "https://news.google.com/articles/CBMia0FVX3lxTE4yM1d1cDloSTIwWGFHcWR2Mlhqb0pqU3Zwdld1Snh1aFdRNGd2czYzdnBMcHI2U2ZWOFQwMHMtV1IxanFPZlJxNmtOd3ZYYmlCc3k1b3BNNWQ5OGRoR0tvc3ZEcWVSVUZnbEFj0gFvQVVfeXFMT0g5dk9ydFVrWjlfbFczWm15dGJQR2pwRG9XRTZpQl9PMXlFbjNoVHU0X2c4cVNQc1E3SkxRQWc3ZUQ5OV9TeV82VmdfeVpLSkFZRXVnbWtNS0xGdE5fbDM0MDVCcnF4eEQxVzVLWU53?oc=5",
-    "date": "2026-12-17"
    }
   ]
  },
