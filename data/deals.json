@@ -1,5 +1,102 @@
 [
  {
+  "id": "9efeb6f7d3",
+  "name": "FSK L&S",
+  "type": "deal",
+  "status": "딜클로징",
+  "asset": "물류",
+  "amt": 1280,
+  "buyer": "SK네트웍스",
+  "seller": "SK스퀘어",
+  "lat": 37.366363,
+  "lng": 127.106594,
+  "addr": "경기 성남시 분당구 성남대로343번길 9",
+  "place": "FSK L&S",
+  "date": "2026-12-19",
+  "first": "2026-12-18",
+  "precise": true,
+  "links": [
+   {
+    "title": "SK네트웍스, FSK L&S 1280억원에 인수 … AI 물류사업 확대",
+    "url": "https://news.google.com/articles/CBMibEFVX3lxTE9qRDdPNEs5MTNzaklwR09KUlU3UDctU1ZtWFpkU0I2S3pZWkZfWVh1LVNnNkVVZ0pLSnJmTDFPTm9DTkxzeDMyckhXMFQyMXctZkxkZldFYURXS0VKTFFWYTUydzNGU0tSRENVVQ?oc=5",
+    "date": "2026-12-19"
+   },
+   {
+    "title": "[심층분석]SK네트웍스, FSK L&S 1,280억원에 인수…AI·반도체 공급망 물류로 사업구조 재편",
+    "url": "https://news.google.com/articles/CBMiakFVX3lxTE55LURLdVVVeGRlczN0V016TmdVdG5aVWliOWVHVE9pczc3aXV0YU50YW0zOUtwdHVtaEFyc0lRQXg5VlNiWk43SmlodzlJS1F2NnJBNnRjVWNEX2RDNW9pOUNlWGNoMDU2N0E?oc=5",
+    "date": "2026-12-18"
+   },
+   {
+    "title": "SK네트웍스, FSK L&S 1280억원에 인수…AI 물류사업 키운다",
+    "url": "https://news.google.com/articles/CBMiVEFVX3lxTE5PZ1lRTDJKaTJ6UWxHak1KRzRwTUNkeFRSYV9hUzYwdHR1OHlRX0xXZ0NUS2FkNUd5QUNQdE95TmJzc1R2SDhkeXRJZlNrNDRDSV9jWg?oc=5",
+    "date": "2026-12-18"
+   },
+   {
+    "title": "SK네트웍스, 1280억에 FSK L&S 인수… AI 밸류체인 물류 정조준",
+    "url": "https://news.google.com/articles/CBMiZEFVX3lxTE1OdXBCcjJUSWxrOVFtdWxkM082QmtvWDVFaW1QZVpYdm9JUWs0d1NvWmc3RlNlR2hmbTlzWDFYNVdwZ3pORlI4VU5NZDVYY1NINkNXNjhEQ3Z3WlpGWjd5amhFSTg?oc=5",
+    "date": "2026-12-18"
+   },
+   {
+    "title": "SK스퀘어, FSK L&S 지분 768억원에 SK네트웍스에 매각",
+    "url": "https://news.google.com/articles/CBMiaEFVX3lxTE5YWWxMbFBuaWF4MkNTejg0ZlhpUVh5VmpCSTFJNktJOGFUclFWRTloXzBvb0syaDNlcWRZNGI1dmdEdVMxWHpnN25XM0JfTHBMTUxkVnVWTFBoQUVPN250SHZIYktWYmdL?oc=5",
+    "date": "2026-12-18"
+   }
+  ]
+ },
+ {
+  "id": "0bca83a725",
+  "name": "서울혁신파크 부지",
+  "type": "dev",
+  "status": "개발 추진",
+  "asset": "복합",
+  "amt": 0,
+  "buyer": "",
+  "seller": "서울시",
+  "lat": 37.608819,
+  "lng": 126.931341,
+  "addr": "서울 은평구 대조동",
+  "place": "서울혁신파크교차로",
+  "date": "2026-12-19",
+  "first": "2026-12-17",
+  "precise": true,
+  "links": [
+   {
+    "title": "서울혁신파크 부지 매각 변경 등 주요 3개 사업 공유재산관리계획안에서 제외... 서울시의회 본회의 의결",
+    "url": "https://news.google.com/articles/CBMia0FVX3lxTE9WQU16bF9mOGFLbmEzcEc4VktzWXJ1ZXVDTU01M3FoVUNfSWRzQjROODlleGFlWnZkNVNMTlUwM3RjM29UQmY3Nm1QbVo3Z1hiOW1ranNQZFQ3dFVQU01URjdPb1EyS0syRUtN?oc=5",
+    "date": "2026-12-19"
+   },
+   {
+    "title": "서울혁신파크 매각 변경 등 서울시 3개 사업, 공유재산 계획서 제외",
+    "url": "https://news.google.com/articles/CBMia0FVX3lxTE1ZSWlJcDlRLURwQURFLWFMZURsRmdYcnI2UVViRlkxM0FmQVlSd3pobDZEaDNhRnMwQno5Z0puRW51ZU5yVkotU1BHZHZPOGwzZXcwUkNwVjRLb1FtLUIwT0RsaE82VTFiSkZv?oc=5",
+    "date": "2026-12-17"
+   }
+  ]
+ },
+ {
+  "id": "419cfa992e",
+  "name": "포니링크 사옥",
+  "type": "deal",
+  "status": "매입",
+  "asset": "호텔",
+  "amt": 0,
+  "buyer": "포스트운용-UHC",
+  "seller": "포니링크",
+  "lat": 37.518343,
+  "lng": 126.911393,
+  "addr": "서울 영등포구 영등포로 272",
+  "place": "포니링크",
+  "date": "2026-12-19",
+  "first": "2026-12-19",
+  "precise": true,
+  "links": [
+   {
+    "title": "포스트운용-UHC의 다섯 번째 프로젝트, 영등포 포니링크 사옥 인수해 호텔로 컨버전 - SPI",
+    "url": "https://news.google.com/articles/CBMiW0FVX3lxTE5GT3BOS3I1RVBSQ0otM25DbXFuRWNLMHk4ZkZreFJURWx1cy1nVUdZTHNWbmFpb1ZUUG8wdzZpel81SDVGSldjNnhxTGwxY19hOHJ0SG5fQTFOVzA?oc=5",
+    "date": "2026-12-19"
+   }
+  ]
+ },
+ {
   "id": "8dcb9ac0fd",
   "name": "가덕도신공항",
   "type": "dev",
@@ -19,45 +116,6 @@
    {
     "title": "가덕도신공항 내년 본공사 착공 추진…정부, 협력체계 개편 나선다",
     "url": "https://news.google.com/articles/CBMiVkFVX3lxTE9RcmV0cVg2UFJ6bFZnRVNURzlDWlhTUjY2VGxxVTVXSXVXa1U3UlpDRVM3T0U5QWRJS1hkNDhfZjZxMUx6bkxKN3NLQmVhbTliMnpaYlBR?oc=5",
-    "date": "2026-12-18"
-   }
-  ]
- },
- {
-  "id": "9efeb6f7d3",
-  "name": "FSK L&S",
-  "type": "deal",
-  "status": "딜클로징",
-  "asset": "물류",
-  "amt": 1280,
-  "buyer": "SK네트웍스",
-  "seller": "SK스퀘어",
-  "lat": 37.366363,
-  "lng": 127.106594,
-  "addr": "경기 성남시 분당구 성남대로343번길 9",
-  "place": "FSK L&S",
-  "date": "2026-12-18",
-  "first": "2026-12-18",
-  "precise": true,
-  "links": [
-   {
-    "title": "[심층분석]SK네트웍스, FSK L&S 1,280억원에 인수…AI·반도체 공급망 물류로 사업구조 재편",
-    "url": "https://news.google.com/articles/CBMiakFVX3lxTE55LURLdVVVeGRlczN0V016TmdVdG5aVWliOWVHVE9pczc3aXV0YU50YW0zOUtwdHVtaEFyc0lRQXg5VlNiWk43SmlodzlJS1F2NnJBNnRjVWNEX2RDNW9pOUNlWGNoMDU2N0E?oc=5",
-    "date": "2026-12-18"
-   },
-   {
-    "title": "SK네트웍스, FSK L&S 1280억원에 인수…AI 물류사업 키운다",
-    "url": "https://news.google.com/articles/CBMiVEFVX3lxTE5PZ1lRTDJKaTJ6UWxHak1KRzRwTUNkeFRSYV9hUzYwdHR1OHlRX0xXZ0NUS2FkNUd5QUNQdE95TmJzc1R2SDhkeXRJZlNrNDRDSV9jWg?oc=5",
-    "date": "2026-12-18"
-   },
-   {
-    "title": "SK네트웍스, 1280억에 FSK L&S 인수… AI 밸류체인 물류 정조준",
-    "url": "https://news.google.com/articles/CBMiZEFVX3lxTE1OdXBCcjJUSWxrOVFtdWxkM082QmtvWDVFaW1QZVpYdm9JUWs0d1NvWmc3RlNlR2hmbTlzWDFYNVdwZ3pORlI4VU5NZDVYY1NINkNXNjhEQ3Z3WlpGWjd5amhFSTg?oc=5",
-    "date": "2026-12-18"
-   },
-   {
-    "title": "SK스퀘어, FSK L&S 지분 768억원에 SK네트웍스에 매각",
-    "url": "https://news.google.com/articles/CBMiaEFVX3lxTE5YWWxMbFBuaWF4MkNTejg0ZlhpUVh5VmpCSTFJNktJOGFUclFWRTloXzBvb0syaDNlcWRZNGI1dmdEdVMxWHpnN25XM0JfTHBMTUxkVnVWTFBoQUVPN250SHZIYktWYmdL?oc=5",
     "date": "2026-12-18"
    }
   ]
@@ -459,30 +517,6 @@
     "title": "경주시, 국내 유일 중수로해체연구소 개소와 원전해체 로봇실증센터 착공",
     "url": "https://news.google.com/articles/CBMiZEFVX3lxTE9EeGFCdHJ6M2duYTVzNVdwZTlLSDZ2RXJrb1ZUd0Eta29UcGRBeVhleUtSZkFDdTJCbUZxaXZ1SjlyTDN5UWlIS0llTjJLSXRMdkpMckdUUDdBTW0xZ2F3Mm5OZzc?oc=5",
     "date": "2026-12-15"
-   }
-  ]
- },
- {
-  "id": "2d8d715250",
-  "name": "서울혁신파크",
-  "type": "dev",
-  "status": "개발 추진",
-  "asset": "복합",
-  "amt": 0,
-  "buyer": "",
-  "seller": "서울시",
-  "lat": 37.608819,
-  "lng": 126.931341,
-  "addr": "서울 은평구 대조동",
-  "place": "서울혁신파크교차로",
-  "date": "2026-12-17",
-  "first": "2026-12-17",
-  "precise": true,
-  "links": [
-   {
-    "title": "서울혁신파크 매각 변경 등 서울시 3개 사업, 공유재산 계획서 제외",
-    "url": "https://news.google.com/articles/CBMia0FVX3lxTE1ZSWlJcDlRLURwQURFLWFMZURsRmdYcnI2UVViRlkxM0FmQVlSd3pobDZEaDNhRnMwQno5Z0puRW51ZU5yVkotU1BHZHZPOGwzZXcwUkNwVjRLb1FtLUIwT0RsaE82VTFiSkZv?oc=5",
-    "date": "2026-12-17"
    }
   ]
  },
