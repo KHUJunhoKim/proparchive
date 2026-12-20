@@ -1,5 +1,44 @@
 [
  {
+  "id": "d4bb5f102f",
+  "name": "애플 강남 빌딩",
+  "type": "deal",
+  "status": "매입",
+  "asset": "오피스",
+  "amt": 2550,
+  "buyer": "넥슨 창업주 자녀",
+  "seller": "",
+  "lat": 37.50369,
+  "lng": 127.025311,
+  "addr": "서울 강남구 강남대로 464",
+  "place": "Apple 강남",
+  "date": "2026-12-21",
+  "first": "2026-12-04",
+  "precise": true,
+  "links": [
+   {
+    "title": "넥슨 창업주 20대 두 딸, '애플 강남' 빌딩 2550억 전액 현금 매입",
+    "url": "https://news.google.com/articles/CBMiYEFVX3lxTFBnSkcyWGhHNU0ybTlZNzZIb0Q4Skw2V0tRc1ZOYm1ISklwMEtlSzFKWjJOQjVaZEgxa1ZmYTBQTTdhTUFHM20tM01MNW9CWVdrX3otc08yUllUZ1JDa2xRU9IBeEFVX3lxTE5fc2YzMXNpTnF4OXEzR0dmREJfWVJKbDRWQ0hlMzd3V3FOcmFjRDVHRWZqRWs0VGcyVWJYUldialgzVTN1R0laWlJjYkY4X0RwVEwwdWc3Uy1lS013Qk5Gd1BuSWhBUFJEeDBGRTZfdFdJeHdabHlvag?oc=5",
+    "date": "2026-12-21"
+   },
+   {
+    "title": "넥슨 유정현 오너일가 NXC 지분 팔아 1조 현금화, 오너2세 회사는 2550억 서울 강남 빌딩 매입",
+    "url": "https://news.google.com/articles/CBMic0FVX3lxTE5kVXkzOFZFcjJ2dEtGTVplcVM5ODAxMW1veFdFQkU3b2c1OEpDdEdXSW9MQlJHYTBBT1k3T1pja0pvNDBnRjAtZUpRWGZFd1pnSVpSOXBCcVMyM1NqaTFQZjZNVXRIaFpQTjQ5SmM4cVFQRTA?oc=5",
+    "date": "2026-12-08"
+   },
+   {
+    "title": "넥슨 오너 2세, 개인회사 활용 강남대로 빌딩 2500억에 매입",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWlh6X2xwYU50NVRzYTM0QmVTczhtYmxxME9hNWtBeU9SODR4ejFyVi1uT09wNkN4TllmNUh0UEpSMEV0anVZRUtSQlVKdjA4ZDhXUjV4N1hMVkRITzM3dGc1ajduSFFrWDBNMXVMdlZHLXlaTDg3enRxR1Z1OVdRdA?oc=5",
+    "date": "2026-12-07"
+   },
+   {
+    "title": "유정현 넥슨 총수 두 딸 김정민·김정윤 소유 회사, ‘애플 강남’ 빌딩 2550억 전액 현금 매입 : 알파경제TV",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBZcUVRaFZaWU81c2hWOVhfX2dRbUk1RHJVQTI5dXdDMGRhU1pMMFp3SkJJcWE5ek5Bbk04VnNjOGpuVVZjengxLU5GQW42b21vT2RCYXpJU2FsdmlmUld4MFFIYXFybnlsbDZsX0F3?oc=5",
+    "date": "2026-12-04"
+   }
+  ]
+ },
+ {
   "id": "9efeb6f7d3",
   "name": "FSK L&S",
   "type": "deal",
@@ -854,45 +893,6 @@
   ]
  },
  {
-  "id": "afe0b4857f",
-  "name": "센터필드",
-  "type": "deal",
-  "status": "매각 추진",
-  "asset": "복합",
-  "amt": 10000,
-  "buyer": "이마트",
-  "seller": "신세계프라퍼티",
-  "lat": 37.503582,
-  "lng": 127.041647,
-  "addr": "서울 강남구 테헤란로 231",
-  "place": "센터필드",
-  "date": "2026-12-15",
-  "first": "2026-12-10",
-  "precise": true,
-  "links": [
-   {
-    "title": "산업은행, KDB생명에 1조원 유상증자 추진…매각 여건 조성 나서",
-    "url": "https://news.google.com/articles/CBMiZEFVX3lxTE13N3VremlxblhMMDlIcElVc1Fxd3dTVk1yS1F1eFctbUN0NDE4NHFheVBzMHUyeDhLM1FfQkN4TGlFalVhRURfVzlkVkwwMWx4LVl2TlpTMHpSXzN2WHJHYXR1SnQ?oc=5",
-    "date": "2026-12-15"
-   },
-   {
-    "title": "이마트, 1조원 규모 부동산 지분 인수…신세계그룹 자산 재편",
-    "url": "https://news.google.com/articles/CBMiZEFVX3lxTE9VSU1QU1lMaXplbWlkTms4aGRpNnRxTERCTmstdlZwdWNkU2xraHVNeE85R1J0VzFuMXRuZ191aWp5dFh3U29lQ0Q1YXdmYWIwNGhKMXlqTmJJQjdGQm1GU3RycHE?oc=5",
-    "date": "2026-12-10"
-   },
-   {
-    "title": "이마트, 동서울터미널·센터필드 지분 1조500억원에 인수… 부동산 자산 재편",
-    "url": "https://news.google.com/articles/CBMiWkFVX3lxTE5IN2h1enVJUk1LNmJIY1RIZnZSaGhjVzZSNHk2eU1WNzlGN1NHdWtmTEJzVlJLVlA1VmowNnFwWTZJVjN0dnJTbGwxWHltYjRiXy0xMGZDNjdhUQ?oc=5",
-    "date": "2026-12-10"
-   },
-   {
-    "title": "이마트, 신세계프라퍼티 동서울터미널·센터필드 지분 인수",
-    "url": "https://news.google.com/articles/CBMiYEFVX3lxTE9aM3dkdzY2UnpGMVNRaDhGbTMydXlvT1J6LXBYdVlKMjY2bjk1c1B6ZnpFUkZYSnNNb3ZEOTBxN1RpVms3OWlZdmYyamtONDE1Z2E5YW1rM3hhUV9LaFNsTdIBeEFVX3lxTE5Uc1lEb2NFeUk1VVI3dU14cTBBTC1NWDNtY0NqSGREaVpXa2ZlM1R2cHlfdG5QUVl5NTQzT1Iwa0JqX2hRdW50SVJ4cERpRkFrT3YxLV9tcFpIY1gxYkxYcUpKUmZqSUFGMEhwQ1hPbDI5TzRQQm5lVg?oc=5",
-    "date": "2026-12-10"
-   }
-  ]
- },
- {
   "id": "df6f020bfd",
   "name": "동서울터미널",
   "type": "dev",
@@ -1212,50 +1212,6 @@
     "title": "비제바노 강남 빌딩, 넥슨 2세에 매각",
     "url": "https://news.google.com/articles/CBMidkFVX3lxTFBKUG5FcG9rNUxSTTNtMVM5M0JIYVBWMl9MTmJRNEtZV1VQQ003VFBVZ0xCWER6NzQxalN3SmlVU2F2WGJxaXlwd3dKXzRGbU50NzRna0FEcnRFRm5POEg0TS1pN3drbE0wRFRuZDAwNFNGRlNQQ3c?oc=5",
     "date": "2026-12-11"
-   }
-  ]
- },
- {
-  "id": "e2c5735d0f",
-  "name": "동서울터미널",
-  "type": "deal",
-  "status": "매입",
-  "asset": "복합",
-  "amt": 7500,
-  "buyer": "이마트",
-  "seller": "신세계프라퍼티",
-  "lat": 37.534608,
-  "lng": 127.094188,
-  "addr": "서울 광진구 강변역로 50",
-  "place": "동서울종합터미널",
-  "date": "2026-12-11",
-  "first": "2026-12-10",
-  "precise": true,
-  "links": [
-   {
-    "title": "이마트, 1조500억원 들여 동서울터미널·센터필드 지분 인수…“본사 이전·배당수익 두 마리 토끼 노린다”",
-    "url": "https://news.google.com/articles/CBMia0FVX3lxTFBRRUhDeUo4WXh5M21QZENEcVhMTTRvVkdLazZaVDROV05Lb19BMFp4dkJhQXdCd1ZtY2RUSnNZX0pQXzF1ZzF1TXFFbVBvdjg4MXI0eGY4Vk5kdVBFOVYtbmNlYUo3WWQ5WDZz0gFvQVVfeXFMUGFxNE5fcmtVYVd3OHJYYmkwaHZZcjNYVlpuenp5OVhRRzk0OUN4NDhQM3JyeXhwUHFpM2g0U2MwNEJFeFpiVlhpTWl3RmNnQ05yUHZ5V2ZWRGtFSHU4Tkt5c1YxeC1pVkhneDlYUWt3?oc=5",
-    "date": "2026-12-11"
-   },
-   {
-    "title": "이마트, 1조 영구채로 자회사 자산 매입… 한신평 \"재무개선 제한적\"",
-    "url": "https://news.google.com/articles/CBMia0FVX3lxTE9ocVB4TGpsbmFTYVhobjVrLW1FaVBpQlMtb0NDcUk3a1pZRlIwaWxPRTNqMkgyWGluRUZwR2tCeE9GRWNFYlhmLWJnNFNhbTNUWkpCaGc5MmxMRnJQdHFDZzJfUTJ4RktXcFQw?oc=5",
-    "date": "2026-12-11"
-   },
-   {
-    "title": "이마트, 본사 이전 동서울터미널 개발지 지분 7500억원에 샀다",
-    "url": "https://news.google.com/articles/CBMiakFVX3lxTE0yNUdYcXZyaWdVT0dGbmdtMHE5ZVZ2TUROelpETTZJWTBCZW92a1RicXhIQktYSkxMSkh4cGYwenNVVWNTSVZUd0lJNFVQaGcyRzhOOFJLZUIyUlgtUWJ3djc1cC1tbXhFMnfSAW9BVV95cUxOd1c2ZWx2ZE1qT1oyLWpmOHdoeUNMMnNEMVdnaVBJOFhkaGFDOEs4UXJIQU16MHM3SXpNU3B0VnNPWGhRRlZKUTRoTTdMNkdXYnpWQmJlY3FKZkQ2QndKMlgyZ216Q1N0WnBQaTNVb0k?oc=5",
-    "date": "2026-12-11"
-   },
-   {
-    "title": "센터필드 매각 대신 계열사 이전…신세계, 1조원대 자산 재배치",
-    "url": "https://news.google.com/articles/CBMibEFVX3lxTE9ZWnhhREJlbmdSYnREdzI4QVJvNkFOcHFPa0ItcUh0Z1JlbzJOZlRTVVdXSGVLbUxpQWRDZGU5T0haY0t3ejdvdjZQdU02WGJyUFFidkJ5SS15MkI5ZEFmQ0hlSVlNdmVCOWFDVQ?oc=5",
-    "date": "2026-12-10"
-   },
-   {
-    "title": "이마트, 동서울터미널·센터필드 지분 인수에 1조500억원 투입",
-    "url": "https://news.google.com/articles/CBMiZEFVX3lxTE5hVUtsSTVKaEgxekt2dkJIOWEya3A0UUdxWnViWHFVXzU5RXFJZ3NZTXdqV1BxNHlLR2NaLUcwNkxLWjYyZXVlX3MxQWlQR3RZWFFCRWYxV1NVSl9xQ254X1BTZlY?oc=5",
-    "date": "2026-12-10"
    }
   ]
  },
@@ -1753,40 +1709,6 @@
     "title": "\"대백 본점 매각 현실화되나\"…매수인 측, 미납 2차 중도금 15억 납입",
     "url": "https://news.google.com/articles/CBMiX0FVX3lxTFB4a1dPancxaGo5YmdmSXJSZUtzRW5YZTIxUXZYTmtkT1k3eGFULUw5UVpxc0d2ajVaN1Yxc3RFSmo1QkV2N0VIX3VPOFEyYmdKbENmMTdHM2hURDdkRF9R?oc=5",
     "date": "2026-12-08"
-   }
-  ]
- },
- {
-  "id": "26c9669cca",
-  "name": "강남대로 빌딩",
-  "type": "deal",
-  "status": "매입",
-  "asset": "오피스",
-  "amt": 2500,
-  "buyer": "넥슨 오너 2세 개인회사",
-  "seller": "",
-  "lat": 37.495029,
-  "lng": 127.029021,
-  "addr": "서울 강남구 역삼동 858",
-  "place": "강남대로",
-  "date": "2026-12-08",
-  "first": "2026-12-04",
-  "precise": true,
-  "links": [
-   {
-    "title": "넥슨 유정현 오너일가 NXC 지분 팔아 1조 현금화, 오너2세 회사는 2550억 서울 강남 빌딩 매입",
-    "url": "https://news.google.com/articles/CBMic0FVX3lxTE5kVXkzOFZFcjJ2dEtGTVplcVM5ODAxMW1veFdFQkU3b2c1OEpDdEdXSW9MQlJHYTBBT1k3T1pja0pvNDBnRjAtZUpRWGZFd1pnSVpSOXBCcVMyM1NqaTFQZjZNVXRIaFpQTjQ5SmM4cVFQRTA?oc=5",
-    "date": "2026-12-08"
-   },
-   {
-    "title": "넥슨 오너 2세, 개인회사 활용 강남대로 빌딩 2500억에 매입",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWlh6X2xwYU50NVRzYTM0QmVTczhtYmxxME9hNWtBeU9SODR4ejFyVi1uT09wNkN4TllmNUh0UEpSMEV0anVZRUtSQlVKdjA4ZDhXUjV4N1hMVkRITzM3dGc1ajduSFFrWDBNMXVMdlZHLXlaTDg3enRxR1Z1OVdRdA?oc=5",
-    "date": "2026-12-07"
-   },
-   {
-    "title": "유정현 넥슨 총수 두 딸 김정민·김정윤 소유 회사, ‘애플 강남’ 빌딩 2550억 전액 현금 매입 : 알파경제TV",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBZcUVRaFZaWU81c2hWOVhfX2dRbUk1RHJVQTI5dXdDMGRhU1pMMFp3SkJJcWE5ek5Bbk04VnNjOGpuVVZjengxLU5GQW42b21vT2RCYXpJU2FsdmlmUld4MFFIYXFybnlsbDZsX0F3?oc=5",
-    "date": "2026-12-04"
    }
   ]
  },
