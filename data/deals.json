@@ -44,6 +44,239 @@
   ]
  },
  {
+  "id": "a90ecfd41d",
+  "name": "울산항 용연부두",
+  "type": "deal",
+  "status": "우선협상자 선정",
+  "asset": "물류",
+  "amt": 0,
+  "buyer": "세방",
+  "seller": "",
+  "lat": 35.46024,
+  "lng": 129.371453,
+  "addr": "울산 남구 신항로852번길 109",
+  "place": "용연부두",
+  "date": "2026-12-22",
+  "first": "2026-12-22",
+  "precise": true,
+  "links": [
+   {
+    "title": "세방, 울산항 용연부두 우선협상대상자 선정…항만물류 거점 확대",
+    "url": "https://news.google.com/articles/CBMia0FVX3lxTFB5c0lwbll1RmNzTjFtMWJKbEUyRzltWVFTWTg5dVh4d1hacnZaUVRxMG1EUGdnYjlCX0dKbHQ5a2M3OFhYbHNXUkVPUGM0Nk9sbjN3bGJHU0dlVWJha2ZNYUh6OVZtS0w5aHdN?oc=5",
+    "date": "2026-12-22"
+   },
+   {
+    "title": "세방, 울산항 용연부두 부지사용자 우선협상대상자 선정",
+    "url": "https://news.google.com/articles/CBMiYEFVX3lxTE5oajhtWi1VaXZON0o4TEl3ekZXdkVfSDlkd1hjSWd6OUdQRldBNFRwc1hsSmNXX2hUdllfS0Z1ZUh2cXE0MVFRdENzbW5GdUZkZlIwV1NVV1RhM0xmLUFDSg?oc=5",
+    "date": "2026-12-22"
+   }
+  ]
+ },
+ {
+  "id": "9d6d8a9354",
+  "name": "뉴블랑 센트럴 명동",
+  "type": "deal",
+  "status": "매각 추진",
+  "asset": "호텔",
+  "amt": 1000,
+  "buyer": "",
+  "seller": "",
+  "lat": 37.564156,
+  "lng": 126.998662,
+  "addr": "서울 중구 창경궁로 20",
+  "place": "뉴블랑 센트럴 명동",
+  "date": "2026-12-22",
+  "first": "2026-12-22",
+  "precise": true,
+  "links": [
+   {
+    "title": "1000억 몸값 ‘뉴블랑 센트럴 명동’ 매물로…주관사에 CBRE·딜로이트 [시그널]",
+    "url": "https://news.google.com/articles/CBMiUkFVX3lxTFBqMVprSHhSTVV1SFFCLUV1SnFsNUpsOGRpOUc0WFlhejNEVW1XWGVFclF0ZGZuYTlselo0UjF3QjM2cnRfRHNub0RzRG81ZFQzV0HSAVNBVV95cUxQblNGNHV3Z1hiM2lmV1BJenhDMmpsSllpc3NEdWJMTWZmeWdSWkZvak9JNFZ2dUtfcXN6c0xTRnF4LXkxWXd3RGl5MTRkREYyVzhGcw?oc=5",
+    "date": "2026-12-22"
+   }
+  ]
+ },
+ {
+  "id": "d1f33b4d1d",
+  "name": "광천터미널",
+  "type": "dev",
+  "status": "착공",
+  "asset": "복합",
+  "amt": 30000,
+  "buyer": "광주신세계",
+  "seller": "",
+  "lat": 35.160408,
+  "lng": 126.879313,
+  "addr": "전남광주통합특별시 서구 무진대로 904",
+  "place": "유스퀘어광주종합버스터미널",
+  "date": "2026-12-22",
+  "first": "2026-12-06",
+  "precise": true,
+  "links": [
+   {
+    "title": "3조원 광천터미널 복합개발 계획 확정…내년 상반기 착공 목표",
+    "url": "https://news.google.com/articles/CBMib0FVX3lxTFBObFJwV1VTV3dfY3FYdXJpYTV5c2VKMW0za3lOa056MV84dE1DUnFka01tbjNISFJSQmxvR2V6QS1jdXo5amppZmNjWmU3S2p3d0FtZ0Q5dWh5YXdHb0t4VHQ1eVFsMnc2ZVZxM0ZNdw?oc=5",
+    "date": "2026-12-22"
+   },
+   {
+    "title": "3조 규모 광천터미널 복합개발 도시계획 확정",
+    "url": "https://news.google.com/articles/CBMiVkFVX3lxTE4xVko0R3RSTEF1dGhuZDREWWNhR0tKeWREUUZHVV82cldkR3pxbGtKTGtCY3VHd2ZaenNsNWhrc0QxTVVtT3lBalFlSzVPcXVJclV6akhB?oc=5",
+    "date": "2026-12-22"
+   },
+   {
+    "title": "광주 광천터미널 복합개발 도시계획 확정…3조원 사업 본격화",
+    "url": "https://news.google.com/articles/CBMiW0FVX3lxTFBpUXoxUTZyVTIwY0xEOThkUGhFcVQtdFZFWnFZcDNnUUg2OWVsanpKWk10OFhKckhtZGVEN190QXJrYk9zVVZlQUpha1IyZU04QzFCVkpsZURBOG_SAWBBVV95cUxPVVVYY05iVGhXekhNWUd6aG5tMEdJTUZwYWNjYVNSOTh3VVFHZ0d5UHZLODdkUDRESi0yRzlkTk83Mll6MkhPQ2c4akx0M3hjQUVNc3RybFhtcWVkckpnbGY?oc=5",
+    "date": "2026-12-22"
+   },
+   {
+    "title": "광주 광천터미널 복합개발 3조원 사업 본격화",
+    "url": "https://news.google.com/articles/CBMiU0FVX3lxTE52T0R3QnFxMzZVdWRmeGJXUkVHR2o0Y2pkX01iRHhxT3JNNFFfQjlTVFBaQWZSemozejF1bGxQWGxxbkZtT3Bjb244VXl4MW9PcFFn0gFYQVVfeXFMT0I3ZHRnb3RKRlljMEpNU1U5STVKQzhscnhlX3ptZTA4eEh3di01SkljSVkxQmlBdWpxWmdYdVI5SGdrV3lQS2RLT29NM2dqRC02emQ1VmFGbw?oc=5",
+    "date": "2026-12-22"
+   },
+   {
+    "title": "'광천터미널 복합화' 지구계획 고시…착공 전 인허가 초읽기",
+    "url": "https://news.google.com/articles/CBMiYEFVX3lxTE1FcjZabEN5eEJ4Y1BXYzNxUUhzbjUyNTdjdWdLNjFTZk0yRUhpU0NrT3JYQzNhMnBzeVM1cDd6Q2FWX01fZDJDSm1VM2VmRVY3TmpMbE11R204Z2dYYnhqTtIBeEFVX3lxTE0zRlp3MnRwQ3A0bXZPekZrLWVCUFhfb2xSZUNOU0RjMTl1M041YzZnSGVrVlNEQWVvSHFWVVJsek1KUEtVcGhyQ2twYUZ6Q2lTZFIyWVVjTks2Y3UwczE0YW02NW9McFFzY3RpNU5vQ1BVbEhPZFJKaw?oc=5",
+    "date": "2026-12-22"
+   }
+  ]
+ },
+ {
+  "id": "331213032e",
+  "name": "앰코 송도사업장",
+  "type": "dev",
+  "status": "준공",
+  "asset": "기타",
+  "amt": 1903,
+  "buyer": "앰코테크놀로지",
+  "seller": "동부건설",
+  "lat": 37.360066,
+  "lng": 126.656391,
+  "addr": "인천 연수구 송도미래로 150",
+  "place": "앰코테크놀로지코리아 K5송도사업장",
+  "date": "2026-12-22",
+  "first": "2026-12-22",
+  "precise": true,
+  "links": [
+   {
+    "title": "동부건설, 1903억원 규모 앰코 송도사업장 준공",
+    "url": "https://news.google.com/articles/CBMibEFVX3lxTFBCT3pxTkphSUFfQmVJVmpvOGdZRERVZHVzdTBzTXRGRTN4elJLd2phdUZuQWI3ZW9IWHh0TFNNOERUaFY1UWJuY2Nsc0M2Yi04X0lkTUp6dUdvR0ZJSXRCSi1ZNElGaHVoQmhJStIBcEFVX3lxTE1seTNOaVpVeG4tQktvY1hzbjZtTEZNQ1dSWXJYT2NZS0xGc1ZSRlVNbXRaajdCUnRVaEVSQlU0SWRlZkpHMld4VFc3VDRKU2lqemJlQkgwT2VBOHE2Tk55dmFxNWRCbk5heTBlMWdwMFE?oc=5",
+    "date": "2026-12-22"
+   }
+  ]
+ },
+ {
+  "id": "5bf04ff633",
+  "name": "비제바노 빌딩",
+  "type": "deal",
+  "status": "매입",
+  "asset": "오피스",
+  "amt": 2550,
+  "buyer": "김정주 창업주 두 딸",
+  "seller": "비제바노",
+  "lat": 37.503705,
+  "lng": 127.02532,
+  "addr": "서울 강남구 강남대로 464",
+  "place": "비제바노빌딩",
+  "date": "2026-12-22",
+  "first": "2026-12-04",
+  "precise": true,
+  "links": [
+   {
+    "title": "고 김정주 창업주 두 딸, 비제바노 빌딩 2550억 매입",
+    "url": "https://news.google.com/articles/CBMiV0FVX3lxTFBQLWltTnhZUmhISm1sTVJ0WTRxX25ILUNaS0hHcDZJSGZYMnBEWE1QM0NMRWF2UmN2eHJwYU1WV1o1aU9iWVhRUjVfWlFoZ1BWWGVtQzVZTdIBXEFVX3lxTE9lOHhHSlI2WjA2cHhQazU5TktxdWc4aHI4MEFYcXNvaDdIM0RRS2c0UzY2ZnpnM1NlNWNvZ0laUlFUYTRIVWZ1M1kzMkxxMzVoR3FoSWlqTHdLWGZE?oc=5",
+    "date": "2026-12-22"
+   },
+   {
+    "title": "넥슨 김정주 두 딸, 강남 2550억원 빌딩 전액 현금 매입",
+    "url": "https://news.google.com/articles/CBMilgFBVV95cUxQMkF6WUlfM3c0TVFER0RrM1I5bFhEeUQxa1Jka2x1OXpid09mQXZFRWtkVy1xMS1EUU4zdmViWGNrcTRPc3B5cFJtWHRPQWV2Z09BQ3NBa0M0ck4wUTNuM19CU2lIMDM3MHE2ZklqLVBwRXRQNE5TbVlHRTZadm82VXliSC0zck5VWWQ3d1hXWXdtdWRIT2fSAZYBQVVfeXFMUDJBellJXzN3NE1RREdEazNSOWxYRHlEMWtSZGtsdTl6YndPZkF2RUVrZFctcTEtRFFOM3ZlYlhja3E0T3NweXBSbVh0T0FldmdPQUNzQWtDNHJOMFEzbjNfQlNpSDAzNzBxNmZJai1QcEV0UDROU21ZR0U2WnZvNlV5YkgtM3JOVVlkN3dYV1l3bXVkSE9n?oc=5",
+    "date": "2026-12-22"
+   },
+   {
+    "title": "김정주 넥슨 창업주 20대 두 딸, 2550억 강남 빌딩 매입",
+    "url": "https://news.google.com/articles/CBMiS0FVX3lxTE83eDYwMGlSZzhCeDZ5anl0UEI3VWtIdjRFbWJ1eDJtTmxuZEFpYmw1dHNqa09uazh3SzFHWUFVNmg5MkVrc0ROUGE4NA?oc=5",
+    "date": "2026-12-22"
+   },
+   {
+    "title": "와이즈키즈, 강남 비제바노 빌딩 2550억원에 매입 추진",
+    "url": "https://news.google.com/articles/CBMiowFBVV95cUxNdjk3MUVkeVIwNV82aVlNN0RwbVNncmZpbGhrdk1aYnRqeTFyWGloUEZIYUUzcDB3Wml0MnVvSFNkT01Ed1hnYkpNdEJCQVp0RkxxQUc0eGhteFJIUTJaaU5TbVFwbURsalNqZGtzQTV6Z1pXVXBMYTlwanRIVENlU3VLc3hMTkgtRjB4d3VjSnVMeXpTcHpXV3pDdkxqSUNYZzgw?oc=5",
+    "date": "2026-12-22"
+   },
+   {
+    "title": "넥슨 창업주 20대 두 딸, 대출 없이 2550억 강남 빌딩 매입",
+    "url": "https://news.google.com/articles/CBMia0FVX3lxTE1Vc1BuaFctZWdLdkdLazZiek1ISEZmWk80OF9xOXpZdzRSU05oNTd0MnNlMXZJTE95TmtaZXJqUzZJTC1pbTZXSkV3OGVwS01VcTNzZGZySTF0T05DTjRVOEp6akZxS2xsa3JB?oc=5",
+    "date": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "id": "3cc0bcc364",
+  "name": "부산역 주차빌딩",
+  "type": "dev",
+  "status": "개발 추진",
+  "asset": "복합",
+  "amt": 0,
+  "buyer": "",
+  "seller": "코레일",
+  "lat": 35.115203,
+  "lng": 129.04155,
+  "addr": "부산 동구 중앙대로 206",
+  "place": "부산역",
+  "date": "2026-12-22",
+  "first": "2026-12-22",
+  "precise": true,
+  "links": [
+   {
+    "title": "코레일·국가철도공단, 철도부지 공동개발 첫발…부산역 주차빌딩 민간사업자 공모",
+    "url": "https://news.google.com/articles/CBMifEFVX3lxTE9ydE5RQi1wTE5PRXloYy0yZHVGb2pnNzJaMlVtZG5BMklSM3FfVERqSjlZMmRYYmRjeWRyWk43bVBjZEtyQUlXMWZGTy1tQVBKRGpNTkg2d1hBSWhkVU9IQlREWkNRTHVrdEtSdzd4djFmcmxjLV9tenkyTEM?oc=5",
+    "date": "2026-12-22"
+   },
+   {
+    "title": "코레일, 부산역 주차빌딩 개발 민간사업자 공모",
+    "url": "https://news.google.com/articles/CBMia0FVX3lxTE9lVm1uNjB4N2tBQTRET0d5QXdXUGlKZEdBY250VEcycmZ1TlNDdmdDTl9HVmlGQV85R1hCdVRPaXA1UGluZnJCLUdMaUUyTmRJMWxmNnRZX21SZ0N2OVZrU05zMzRlMTJEd1U0?oc=5",
+    "date": "2026-12-22"
+   },
+   {
+    "title": "코레일, '부산역 주차빌딩' 개발사업 민간사업자 공모",
+    "url": "https://news.google.com/articles/CBMiowJBVV95cUxPdVpBZ3B5UmNGeUdVaGJUVXp1N0l2UU9uemQ5em5Zc1lCak9RZnQyY2VqMDhsS1hZMzBPTjEyWlFDZFRKSmxKWlhETzA0bnBmZ0JYU3BhSl95MUFaZkNKMDdiWnlZRGh6TUpVdFVlMDd0VExmVGNnUDhvYzA3eFFvNm9lb2xXMmZ5V0d4MXJHZWpiVDdzeGRDdlRoOXA2LURPQlgtLVFQODZESDlJNTRXa1pJSkxYbWZ6azU5VDNYRTktSHNNYmZlMkxJNGlYU0xpYmNyNGw4MWlqVUpUbEVsVmd5Q244TGE4OWdKajM5VXRwVmplY1BOODVzMXNYdXdaNk9uX00yVzVuUHJHZmVMdmNRLUFOQ3dFc2pzY0ZOajQtQzQ?oc=5",
+    "date": "2026-12-22"
+   },
+   {
+    "title": "코레일, 부산역 주차빌딩 개발 민간사업자 공모…주차면 550면 이상 확보",
+    "url": "https://news.google.com/articles/CBMiakFVX3lxTE4tV0ZoTkMxSWVXZm43TFhlb2ZwWXk1OENYM0ZBdDQxR1JFTV8xc1hhclRhRFRUV3NyWnJNUi1nYUJlNF9SM08ydXlYeHhraUlaRk91bHFpalJjX2Rhc2RISDRDZzJZRmszcWc?oc=5",
+    "date": "2026-12-22"
+   },
+   {
+    "title": "코레일, 부산역 인근 주차빌딩·승무원 숙사 개발…민간사업자 공모",
+    "url": "https://news.google.com/articles/CBMiXEFVX3lxTE1xVXNvY0NsdHF6a3NXcWdYN3F1YlZRcnNCeHc5SDZiZHgtczk5dUpNWEVPSU9TVkJYYTBKWjUwOTFrak1xVEpDc3lnZXVLcUZCMVhUOS1BejJJay1a?oc=5",
+    "date": "2026-12-22"
+   }
+  ]
+ },
+ {
+  "id": "57cdb3c395",
+  "name": "앰코테크놀로지 송도사업장",
+  "type": "dev",
+  "status": "준공",
+  "asset": "기타",
+  "amt": 0,
+  "buyer": "",
+  "seller": "",
+  "lat": 37.360066,
+  "lng": 126.656391,
+  "addr": "인천 연수구 송도미래로 150",
+  "place": "앰코테크놀로지코리아 K5송도사업장",
+  "date": "2026-12-22",
+  "first": "2026-12-22",
+  "precise": true,
+  "links": [
+   {
+    "title": "동부건설, 앰코테크놀로지 송도사업장 준공…13개월 만에 완공",
+    "url": "https://news.google.com/articles/CBMiU0FVX3lxTE1PNE1rbktoSmJyUV9hdU9DbzhpeGFSWmhnZjdtcFFXYTFCcWNWTnVDMTY4M3NMc0VWTFVWWEtSQVdNb2RSR2hkLVVXbmZKaGVBa2VF?oc=5",
+    "date": "2026-12-22"
+   }
+  ]
+ },
+ {
   "id": "d4bb5f102f",
   "name": "애플 강남 빌딩",
   "type": "deal",
@@ -57,7 +290,7 @@
   "addr": "서울 강남구 강남대로 464",
   "place": "Apple 강남",
   "date": "2026-12-21",
-  "first": "2026-12-04",
+  "first": "2026-12-21",
   "precise": true,
   "links": [
    {
@@ -69,21 +302,6 @@
     "title": "‘애플 강남’ 빌딩 2550억에 산 넥슨 창업주 20대 두 딸…전액 현금 매입",
     "url": "https://news.google.com/articles/CBMiVkFVX3lxTFBacU9NSUFxX3otZV8tWThPSFVWbThkLTlpVHVTa3JqUnVPQUdNb0VKNU1NUzMxSlpEelk3c1haTTFRT09LOTdCMllFMEdoM1VKMXRiZzJ3?oc=5",
     "date": "2026-12-21"
-   },
-   {
-    "title": "넥슨 창업주 20대 두 딸, 대출 없이 2550억 강남 빌딩 매입",
-    "url": "https://news.google.com/articles/CBMia0FVX3lxTE1Vc1BuaFctZWdLdkdLazZiek1ISEZmWk80OF9xOXpZdzRSU05oNTd0MnNlMXZJTE95TmtaZXJqUzZJTC1pbTZXSkV3OGVwS01VcTNzZGZySTF0T05DTjRVOEp6akZxS2xsa3JB?oc=5",
-    "date": "2026-12-21"
-   },
-   {
-    "title": "넥슨 유정현 오너일가 NXC 지분 팔아 1조 현금화, 오너2세 회사는 2550억 서울 강남 빌딩 매입",
-    "url": "https://news.google.com/articles/CBMic0FVX3lxTE5kVXkzOFZFcjJ2dEtGTVplcVM5ODAxMW1veFdFQkU3b2c1OEpDdEdXSW9MQlJHYTBBT1k3T1pja0pvNDBnRjAtZUpRWGZFd1pnSVpSOXBCcVMyM1NqaTFQZjZNVXRIaFpQTjQ5SmM4cVFQRTA?oc=5",
-    "date": "2026-12-08"
-   },
-   {
-    "title": "넥슨 오너 2세, 개인회사 활용 강남대로 빌딩 2500억에 매입",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWlh6X2xwYU50NVRzYTM0QmVTczhtYmxxME9hNWtBeU9SODR4ejFyVi1uT09wNkN4TllmNUh0UEpSMEV0anVZRUtSQlVKdjA4ZDhXUjV4N1hMVkRITzM3dGc1ajduSFFrWDBNMXVMdlZHLXlaTDg3enRxR1Z1OVdRdA?oc=5",
-    "date": "2026-12-07"
    }
   ]
  },
@@ -286,6 +504,30 @@
    {
     "title": "‘죽전 물류센터 복합개발’ 공약 이행 요원한 용인시",
     "url": "https://news.google.com/articles/CBMiUkFVX3lxTFBiYVNzRzNaRHNjTFZ2YmZCQ2ZPRE80UDNZTXExMjM4ajlRaFNybGxvcXNaYzN6MFJibTdJTGRkYzZabHg5eVcxWU5hRnh4UWpBdmc?oc=5",
+    "date": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "id": "411636f1f8",
+  "name": "용산전자상가 4개 구역",
+  "type": "dev",
+  "status": "착공",
+  "asset": "복합",
+  "amt": 0,
+  "buyer": "",
+  "seller": "",
+  "lat": 37.533849,
+  "lng": 126.965345,
+  "addr": "서울 용산구 청파로 125",
+  "place": "용산전자상가",
+  "date": "2026-12-21",
+  "first": "2026-12-21",
+  "precise": true,
+  "links": [
+   {
+    "title": "내년 상반기 용산전자상가 4개 구역 잇따라 PF 조달 후 착공",
+    "url": "https://news.google.com/articles/CBMiUEFVX3lxTFBjY3VWQ1hkUVhXSWkyUkRUMmMyN3liY0RVZ1prZmltQmhZUThBam5JN1N3OEg4TFB0TEFSdVh3NXctVEo0MTdRaFdqZEFaQVEy?oc=5",
     "date": "2026-12-21"
    }
   ]
@@ -557,59 +799,6 @@
     "title": "홈플러스 매각 논의에 개인이 산 전단채 1777억 회수 빨라질까",
     "url": "https://news.google.com/articles/CBMiXEFVX3lxTE1qSkJBazRuVmdkM01CSXpxaVhJZFkzcVV1WkRETXA2ZC1ETFRqSEJidzd1UzdtNXRCeXNQYWNYaHU1bXROeVhhTEx2d2ZyVnJ1ejRsbGhJOTBvRzF0?oc=5",
     "date": "2026-12-18"
-   }
-  ]
- },
- {
-  "id": "80a2688f38",
-  "name": "송산2일반산업단지 AI 데이터센터",
-  "type": "dev",
-  "status": "착공",
-  "asset": "데이터센터",
-  "amt": 0,
-  "buyer": "",
-  "seller": "",
-  "lat": 36.973256,
-  "lng": 126.694884,
-  "addr": "충남 당진시 송산면 동곡리 470",
-  "place": "송산2일반산업단지",
-  "date": "2026-12-18",
-  "first": "2026-12-18",
-  "precise": true,
-  "links": [
-   {
-    "title": "당진시, 송산2일반산업단지에 첫 AI 데이터센터 착공",
-    "url": "https://news.google.com/articles/CBMiaEFVX3lxTE41M2JpU0ZXeEpxd0tDQ0ZySkkzQ1Znc3d4SzNJakNJOWVaNjg3UFVpQmFmbGxWcmRNSWp5M01ETm05SjNYNHFyU3hPRnBWZjF4cFpyaHA0ZW1IQTJTSlRNQ092R3RLbzZC?oc=5",
-    "date": "2026-12-18"
-   }
-  ]
- },
- {
-  "id": "b2b0820e56",
-  "name": "송산2산단 AI 데이터센터",
-  "type": "dev",
-  "status": "착공",
-  "asset": "데이터센터",
-  "amt": 0,
-  "buyer": "",
-  "seller": "",
-  "lat": 36.973256,
-  "lng": 126.694884,
-  "addr": "충남 당진시 송산면 동곡리 470",
-  "place": "송산2일반산업단지",
-  "date": "2026-12-18",
-  "first": "2026-12-16",
-  "precise": true,
-  "links": [
-   {
-    "title": "당진시, 송산2산단 첫 AI 데이터센터 착공…100MW급 우선 조성",
-    "url": "https://news.google.com/articles/CBMicEFVX3lxTE5XYkJJcEtwZjRoTkR4Yld6MFFLR05Od3ozTmF1LW1CY2U3SlVVNXYyVlZCSlZOdUx2MUxNWFMxQWZkaEZramlHLXVGU3J2U3k0dUU5NjJxQzI1eXY4S09BUUNGRFVTcTZvSER6dHlwMWjSAXRBVV95cUxNZElWUklUaTRiWXRDZndkTFJtNnBlMXZhZE0yd1ZLdW95aFhQMkpwamc4RE83bmxYY1RVZFBNRk0yaE5iRHBvUXhtZU5GV2NjWTd6ajhEQnJHTkpoTkt6MFA4eVAyMFBPendQWDRUZ29FVzNpMA?oc=5",
-    "date": "2026-12-18"
-   },
-   {
-    "title": "당진환경운동연합 “송산2산단 AI 데이터센터 착공 반대한다”",
-    "url": "https://news.google.com/articles/CBMib0FVX3lxTE5mdFRmX1JwaUpka015akZ1OU9nc3JnUGc5RW9INkdwaTZuVEJnUW1mUmtnUV9HRmlfRUphQ0gyYTVxZVBGeDFmMDB6c0I3dnFnNFpOVG1lcE9LRmZUV09rRmE2amtrS245OEs5SWY3c9IBc0FVX3lxTE10RVlCSDB5Zjc3YWEyWWFXOVUxMlpheENoY1BrNm5JSGNHVUhZYWljQWg1VThsTHlZSXhhaHdFUk1KZEd2d3piT3JKNmlUcFIyZURhTldiUmRST3oxOVVGWHFUbmhwa2NFUUgxVWRvblJ6Z1U?oc=5",
-    "date": "2026-12-16"
    }
   ]
  },
@@ -1429,30 +1618,6 @@
   ]
  },
  {
-  "id": "5bf04ff633",
-  "name": "비제바노 빌딩",
-  "type": "deal",
-  "status": "매입",
-  "asset": "오피스",
-  "amt": 0,
-  "buyer": "넥슨 2세",
-  "seller": "비제바노",
-  "lat": 37.503705,
-  "lng": 127.02532,
-  "addr": "서울 강남구 강남대로 464",
-  "place": "비제바노빌딩",
-  "date": "2026-12-11",
-  "first": "2026-12-11",
-  "precise": true,
-  "links": [
-   {
-    "title": "비제바노 강남 빌딩, 넥슨 2세에 매각",
-    "url": "https://news.google.com/articles/CBMidkFVX3lxTFBKUG5FcG9rNUxSTTNtMVM5M0JIYVBWMl9MTmJRNEtZV1VQQ003VFBVZ0xCWER6NzQxalN3SmlVU2F2WGJxaXlwd3dKXzRGbU50NzRna0FEcnRFRm5POEg0TS1pN3drbE0wRFRuZDAwNFNGRlNQQ3c?oc=5",
-    "date": "2026-12-11"
-   }
-  ]
- },
- {
   "id": "4fe5860ce7",
   "name": "마이티빌딩",
   "type": "deal",
@@ -1598,40 +1763,6 @@
     "title": "DL이앤씨, 여의도 글래드 호텔 2305억에 계열사 매각…재무 개선",
     "url": "https://news.google.com/articles/CBMiRkFVX3lxTE1Fa2xGT1R3N2g4RXFwMXJCUm5OSS14OTBtR2ZQS2NSTnVXUDFnZ0stVFF2b3BNcm1NYXc3amgweDk5SUpYc1E?oc=5",
     "date": "2026-12-10"
-   }
-  ]
- },
- {
-  "id": "02bc3a5d57",
-  "name": "울산 미포산단 AI 데이터센터",
-  "type": "dev",
-  "status": "인허가",
-  "asset": "데이터센터",
-  "amt": 70000,
-  "buyer": "",
-  "seller": "",
-  "lat": 35.536902,
-  "lng": 129.433621,
-  "addr": "울산 동구 동부동 산 197-2",
-  "place": "울산미포국가산업단지",
-  "date": "2026-12-10",
-  "first": "2026-12-09",
-  "precise": true,
-  "links": [
-   {
-    "title": "7조 투자 울산AI데이터센터 인허가 빨라진다",
-    "url": "https://news.google.com/articles/CBMibEFVX3lxTE1qeGU0QkRLWGZncXdtRUZLVFZ1Ny1zd0oxWjVXR1dSVmdNd0x6TGZFUnEtcWFFaDFGeHkzc1pYQWhLTTkwcjlzblRxelVEOGNSTVNnV0x4OWhhUDFhN1dlTnh0bklKR3d0S0xpOQ?oc=5",
-    "date": "2026-12-10"
-   },
-   {
-    "title": "정부, 울산 미포산단 7조원 AI 데이터센터 인허가 신속 처리 지원",
-    "url": "https://news.google.com/articles/CBMic0FVX3lxTE5oMDRXaXVhNjZUQnVZZVJUcGpJNmpwQkg4dmFEN0NoOEpiR0dtakdEQkhVdDhZX1hPU2drd2k1MHM1RHJYclRFck5lQVZzaEkzc3hnby1QNExzWVUtb2ptVndJTl93dGRjLXNrTXVuWEZuWXc?oc=5",
-    "date": "2026-12-09"
-   },
-   {
-    "title": "7조 투자유치 울산 AI데이터센터, 인허가 대폭 줄인다(종합)",
-    "url": "https://news.google.com/articles/CBMijgFBVV95cUxNbmNEcjlqMmpVZnRBS0VfU2VSQzFZbFBhVEhHc3dBcTNPTVo0NHNLZWJUQkdESkZiZ1BwUnlsRUR4RnZlVHFubnE1RkZwcFJHUFVFMG1Sandndkx3NVVOMkpqb0tkM0lhLWdRUmFYVVN4aXBjUEhkWklQQ1JLQ1JxMWUtVjJMdjc2SVpXbFdn?oc=5",
-    "date": "2026-12-09"
    }
   ]
  },
@@ -2144,30 +2275,6 @@
     "title": "쿠시먼, 청라 복합 상업시설 '힐링웨이' 개발자문 완료",
     "url": "https://news.google.com/articles/CBMiWkFVX3lxTFBRY25JYmIwMDJYaThVRjVMZU1FenlNak1MR3JGelNTOGtNTjBSeXViOFRSR3hjcW9GMm5QYUZwMHVHZ1lJMWdHeEoxc21VY19pTEV1b3RSU0pfdw?oc=5",
     "date": "2026-12-04"
-   }
-  ]
- },
- {
-  "id": "2f2a14f512",
-  "name": "삼성SDS 구미 AI 데이터센터",
-  "type": "dev",
-  "status": "착공",
-  "asset": "데이터센터",
-  "amt": 0,
-  "buyer": "삼성SDS",
-  "seller": "",
-  "lat": 36.109601,
-  "lng": 128.415802,
-  "addr": "경북 구미시 3공단3로 302",
-  "place": "(출입제한)삼성SDS 데이터센터(구미) 전기차충전소",
-  "date": "2026-12-06",
-  "first": "2026-12-06",
-  "precise": true,
-  "links": [
-   {
-    "title": "삼성SDS 구미 AI 데이터센터 착공…20",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ZY0Qxa1YtaEFvd29DV3lUT2xZTFVQQ1JwXzI3VVJ1OXNYQzlYcS1lUGFjc3NSVGdXY2xvSzFrejNDVS1OcWhoeEZyd2RjMXdLT1ZnTE1tSXpJZWJrekdPQ3hzUlBlN0Nw?oc=5",
-    "date": "2026-12-06"
    }
   ]
  },
