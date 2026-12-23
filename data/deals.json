@@ -1,5 +1,247 @@
 [
  {
+  "id": "5ebe3ef987",
+  "name": "원베이스 양주 물류센터",
+  "type": "dev",
+  "status": "준공",
+  "asset": "물류",
+  "amt": 3318,
+  "buyer": "와이드크릭자산운용",
+  "seller": "",
+  "lat": 37.836561,
+  "lng": 127.078908,
+  "addr": "경기 양주시 화합로 1544",
+  "place": "원베이스 양주옥정복합물류센터",
+  "date": "2026-12-23",
+  "first": "2026-12-23",
+  "precise": true,
+  "links": [
+   {
+    "title": "와이드크릭운용 ‘원베이스 양주 물류센터’, 3318억원 준공 후 담보대출 조달",
+    "url": "https://news.google.com/articles/CBMiqwFBVV95cUxQVkEzN2ljelVrNjJCQ2dMUEJKbWIyUkJmck5Db0M1WS1mbDBFakVNZXhTdXNTS0lMWFM4cjE2WlJUcXhyLWk1N2VlcExfay1ETXVJazVoTUJ1X0VwTkNXV1M3VUlrbGNFcXE4VEhRazVzdk5Pc2NCRWczZ18yS0JpeTl5Q2NUY2FVdl9LVU1TM0dWel94b1MxanRQUDBiajJiZUpEWHlmWGZLeVk?oc=5",
+    "date": "2026-12-23"
+   }
+  ]
+ },
+ {
+  "id": "d96b5b4b0b",
+  "name": "송도 롯데몰",
+  "type": "dev",
+  "status": "착공",
+  "asset": "리테일",
+  "amt": 0,
+  "buyer": "롯데쇼핑",
+  "seller": "",
+  "lat": 37.385189,
+  "lng": 126.641555,
+  "addr": "인천 연수구 인천타워대로132번길 9",
+  "place": "롯데몰송도캐슬파크오피스텔",
+  "date": "2026-12-23",
+  "first": "2026-12-23",
+  "precise": true,
+  "links": [
+   {
+    "title": "인천 송도 ‘신세계·이랜드’ 빨라야 2028년 착공··· 롯데몰은 기초공사 재개",
+    "url": "https://news.google.com/articles/CBMicEFVX3lxTE8zNkFxZWlvQnEzeFNrTnBmaGtXSWgwcUVJaFBiX2VpLWMzMkhGN1hkcGMxaTlUeE1QYUVLb284V1ozWjVWd0dJMXJhVk9nWUxmLVktd1RlQVBIM2tsWXdfZkdwcEQtUzNZeWY3U1dXSXQ?oc=5",
+    "date": "2026-12-23"
+   }
+  ]
+ },
+ {
+  "id": "510dd733e6",
+  "name": "SK핀크스 제주 리조트",
+  "type": "dev",
+  "status": "준공",
+  "asset": "호텔",
+  "amt": 0,
+  "buyer": "",
+  "seller": "",
+  "lat": 33.315328,
+  "lng": 126.388628,
+  "addr": "제주특별자치도 서귀포시 안덕면 산록남로 863",
+  "place": "핀크스GC",
+  "date": "2026-12-23",
+  "first": "2026-12-23",
+  "precise": true,
+  "links": [
+   {
+    "title": "'취소 경고' 무색한 SK핀크스 제주 리조트…준공 기한 5번째 연장",
+    "url": "https://news.google.com/articles/CBMia0FVX3lxTE9Lc3pzNWtxODRmbHNfTjBURUJjT1FtX1dXak53UjNLdUI3QUZxd1hSMlJ1QzZaTm0zTWZ6SnFoNE9MVGFndVpiWm8wUjh5V3lSS1E3Yk1yMXBXRFNMLXVidTd5dm0zc2l1azZF?oc=5",
+    "date": "2026-12-23"
+   }
+  ]
+ },
+ {
+  "id": "b823fa791e",
+  "name": "진흥기업",
+  "type": "deal",
+  "status": "매각 추진",
+  "asset": "기타",
+  "amt": 0,
+  "buyer": "",
+  "seller": "효성",
+  "lat": 37.514375,
+  "lng": 126.902557,
+  "addr": "서울 영등포구 경인로94길 6",
+  "place": "진흥기업",
+  "date": "2026-12-23",
+  "first": "2026-12-23",
+  "precise": true,
+  "links": [
+   {
+    "title": "[단독] 효성, 알짜 건설 자회사 진흥기업 매각 본격화 [시그널]",
+    "url": "https://news.google.com/articles/CBMiVkFVX3lxTFBVNFRIMFl6RWw0LWdMeGR6SWZtSExZTFplWUlqNjBZZl9VcUUtVGk0MEZqRHdfWUFCZmM3U0tSU2xMWldHSDVoUzJicVdtUFBrbFZmM3FR?oc=5",
+    "date": "2026-12-23"
+   }
+  ]
+ },
+ {
+  "id": "945156ddce",
+  "name": "SK인천석유화학",
+  "type": "deal",
+  "status": "매각 추진",
+  "asset": "기타",
+  "amt": 9185,
+  "buyer": "비톨",
+  "seller": "SK",
+  "lat": 37.513247,
+  "lng": 126.660735,
+  "addr": "인천 서해구 봉수대로 415",
+  "place": "SK인천석유화학",
+  "date": "2026-12-23",
+  "first": "2026-12-09",
+  "precise": true,
+  "links": [
+   {
+    "title": "[기업家] SK그룹 ㉜ㅣ SK하이닉스 실리콘밸리 AI 메모리 테스트베드 구축…SK이노·SKIET 합병 승인·SK인천석유화학 지분 9천185억원 매각",
+    "url": "https://news.google.com/articles/CBMiaEFVX3lxTFBfQ0U5ekNEUV9OWHlZdS1IbjlZSnBqTzIyX0tPS25DTmRnejVRd1pmWlpKa3ZSY1FoZUdVeGp2eDFhYnJ3Nm5Kd1U1Y2lGR29nZlV0YlIwZnZ0Qk5rM0JNUUFSQzI5ZmZO?oc=5",
+    "date": "2026-12-23"
+   },
+   {
+    "title": "SK이노베이션, SK인천석유화학 50% 지분 매각 9185억원 확보",
+    "url": "https://news.google.com/articles/CBMiZkFVX3lxTE54R0RwUHp0ZHpiaVNKQ2ZzSzZlMFRuUlF0NVVjWDJ0b3hHLWJ1dkdiTGRIRkVTZEVieDBBMVl6SGJXZmtMcU1hc3dycEVCR1JvQzVkak1RYWU0NGRwdE1yWlhLUlFyUQ?oc=5",
+    "date": "2026-12-18"
+   },
+   {
+    "title": "SK이노베이션, 인천석화 지분 50% 매각…9000억 확보",
+    "url": "https://news.google.com/articles/CBMia0FVX3lxTE5kTVRUUFh3TXV3clFIMDZyS2R2NDFMV2FZUXl6WV9PQzZLa1h5RU5wTmlFSzJNeVRCUFNCamdjSmt2d0lkaHZyakNKT3BxSFY2QW5mVk1GZWZ1d1BBdGR4Q1pXUFR0NmEzUThv?oc=5",
+    "date": "2026-12-18"
+   },
+   {
+    "title": "[SK이노 리밸런싱] 인천석화 지분 50% 비톨에 매각…반등한 정유 자산도 절반 내줬다",
+    "url": "https://news.google.com/articles/CBMiWEFVX3lxTE5rR1R3b01DRlprb2NTOXU2c29XcXhOYWY0TEZfUmV6YW9wV1kyVjNaRnl0dnp4QmJhY3B0UWJfeE1YMDdPQjhHb3NpSjBMc0o4RkJZa3BjUHY?oc=5",
+    "date": "2026-12-18"
+   },
+   {
+    "title": "SK이노, 비톨에 인천석화 지분 절반 9200억원 매각",
+    "url": "https://news.google.com/articles/CBMiXkFVX3lxTFBGdE5ldEVCajNHaG9jTjliMmg4TU1ZRXd4TXh3TTFMZDV5QnU0TVIzZ2RKeFJqM252cGt1ZFA0bUVEbkV1NW1Kb0Y5S2xfODZpOTZFYTZzWFN0UDhXOWc?oc=5",
+    "date": "2026-12-17"
+   }
+  ]
+ },
+ {
+  "id": "e39e189bae",
+  "name": "수열클러스터 AIDC 용지",
+  "type": "dev",
+  "status": "우선협상자 선정",
+  "asset": "데이터센터",
+  "amt": 300,
+  "buyer": "코람코자산신탁",
+  "seller": "",
+  "lat": 37.924701,
+  "lng": 127.781344,
+  "addr": "강원특별자치도 춘천시 동면 지내리 907",
+  "place": "강원특별자치도수열에너지융복합클러스터 (2027년예정)",
+  "date": "2026-12-23",
+  "first": "2026-12-21",
+  "precise": true,
+  "links": [
+   {
+    "title": "수열클러스터 AIDC 용지 우선협상대상자에 '코람코'",
+    "url": "https://news.google.com/articles/CBMiekFVX3lxTE9GVjRlYTlLUzdYaF9zWEpSV1JQUEozMVRPWFl2RWd3UnE5ZTBCS2FEZDJpYk9DWEZVbVBsRmdrTHh2eGFudGNxbk83V2dzcVFwQlM5NzFPZlNaSXJDdFRHUDNKMHFnOTNWc0VfZF9XTk9fNVljNlpka0pn?oc=5",
+    "date": "2026-12-23"
+   },
+   {
+    "title": "코람코자산신탁, '개발앵커리츠' 1호 투자처 확정…마포 상수동에 300억",
+    "url": "https://news.google.com/articles/CBMiXEFVX3lxTE9DcmNyNDR1X1FMNEY4S3dfS3Y4djFETmR3XzJCaUJIWGk1MlY4clY5bjRiYnc4YUdWWVR4NVA3QUdNdlVqeHA3VzJwZ2lzbnBLczNhREhUNEMyY2dP?oc=5",
+    "date": "2026-12-21"
+   }
+  ]
+ },
+ {
+  "id": "3cc0bcc364",
+  "name": "부산역 주차빌딩",
+  "type": "dev",
+  "status": "개발 추진",
+  "asset": "기타",
+  "amt": 0,
+  "buyer": "",
+  "seller": "코레일",
+  "lat": 35.113484,
+  "lng": 129.040046,
+  "addr": "부산 동구 중앙대로196번길 12-12",
+  "place": "동구공영주차빌딩",
+  "date": "2026-12-23",
+  "first": "2026-12-22",
+  "precise": true,
+  "links": [
+   {
+    "title": "부산역 주차빌딩 개발사업 민간사업자 공모…최대 50년 부지 임대",
+    "url": "https://news.google.com/articles/CBMia0FVX3lxTFBLT0hjclhFVDJCZmZMMkF2c0tMWkVneHFBSFBSaGwzNmxRZzNtUnY2SUNnQ0ZSMTJTN28zZG5Ed0ZLOXpyZXJCbUgxMEY3X25OWUt5YlZ6MWsxS0Z4ekFMQXZaT2tGVEVoWmFJ?oc=5",
+    "date": "2026-12-23"
+   },
+   {
+    "title": "코레일·국가철도공단, 철도부지 공동개발 첫발…부산역 주차빌딩 민간사업자 공모",
+    "url": "https://news.google.com/articles/CBMifEFVX3lxTE9ydE5RQi1wTE5PRXloYy0yZHVGb2pnNzJaMlVtZG5BMklSM3FfVERqSjlZMmRYYmRjeWRyWk43bVBjZEtyQUlXMWZGTy1tQVBKRGpNTkg2d1hBSWhkVU9IQlREWkNRTHVrdEtSdzd4djFmcmxjLV9tenkyTEM?oc=5",
+    "date": "2026-12-22"
+   },
+   {
+    "title": "코레일, 부산역 주차빌딩 개발 민간사업자 공모",
+    "url": "https://news.google.com/articles/CBMia0FVX3lxTE9lVm1uNjB4N2tBQTRET0d5QXdXUGlKZEdBY250VEcycmZ1TlNDdmdDTl9HVmlGQV85R1hCdVRPaXA1UGluZnJCLUdMaUUyTmRJMWxmNnRZX21SZ0N2OVZrU05zMzRlMTJEd1U0?oc=5",
+    "date": "2026-12-22"
+   },
+   {
+    "title": "코레일, '부산역 주차빌딩' 개발사업 민간사업자 공모",
+    "url": "https://news.google.com/articles/CBMiowJBVV95cUxPdVpBZ3B5UmNGeUdVaGJUVXp1N0l2UU9uemQ5em5Zc1lCak9RZnQyY2VqMDhsS1hZMzBPTjEyWlFDZFRKSmxKWlhETzA0bnBmZ0JYU3BhSl95MUFaZkNKMDdiWnlZRGh6TUpVdFVlMDd0VExmVGNnUDhvYzA3eFFvNm9lb2xXMmZ5V0d4MXJHZWpiVDdzeGRDdlRoOXA2LURPQlgtLVFQODZESDlJNTRXa1pJSkxYbWZ6azU5VDNYRTktSHNNYmZlMkxJNGlYU0xpYmNyNGw4MWlqVUpUbEVsVmd5Q244TGE4OWdKajM5VXRwVmplY1BOODVzMXNYdXdaNk9uX00yVzVuUHJHZmVMdmNRLUFOQ3dFc2pzY0ZOajQtQzQ?oc=5",
+    "date": "2026-12-22"
+   },
+   {
+    "title": "코레일, 부산역 주차빌딩 개발 민간사업자 공모…주차면 550면 이상 확보",
+    "url": "https://news.google.com/articles/CBMiakFVX3lxTE4tV0ZoTkMxSWVXZm43TFhlb2ZwWXk1OENYM0ZBdDQxR1JFTV8xc1hhclRhRFRUV3NyWnJNUi1nYUJlNF9SM08ydXlYeHhraUlaRk91bHFpalJjX2Rhc2RISDRDZzJZRmszcWc?oc=5",
+    "date": "2026-12-22"
+   }
+  ]
+ },
+ {
+  "id": "61c686fc45",
+  "name": "안녕 인사동",
+  "type": "deal",
+  "status": "입찰",
+  "asset": "복합",
+  "amt": 0,
+  "buyer": "블루코브, 퍼시픽",
+  "seller": "대주단",
+  "lat": 37.574522,
+  "lng": 126.983512,
+  "addr": "서울 종로구 인사동길 49",
+  "place": "안녕인사동",
+  "date": "2026-12-23",
+  "first": "2026-12-16",
+  "precise": true,
+  "links": [
+   {
+    "title": "코람코도 가세한 ‘안녕 인사동’ 인수전, 블루코브·퍼시픽과 경쟁 - SPI",
+    "url": "https://news.google.com/articles/CBMiW0FVX3lxTE5mdE5SWEhfd2pTblRqbjRQV2d3ZzJzZUZmQUtocnpLR2VrN3JIQ04wU3F1OFNzVDJld1pydUUwckVOOGdBY25VWU05bzR4N3pCNXJCdUVUcUJFNE0?oc=5",
+    "date": "2026-12-23"
+   },
+   {
+    "title": "우선매각권 쥔 대주단 주도로 매수자 찾는 ‘안녕 인사동’, 블루코브·퍼시픽 등 인수 타진 - SPI",
+    "url": "https://news.google.com/articles/CBMiW0FVX3lxTE45dlliZkVoZDRjRnlqNlhJbjVvUXE1U1lPNWczRUtWUmptTHBZTnhTZC1oRGpHeE8wdTlCRWRvSUxFT0tsMU5SY2pCcmw1ekhLWFg5NWwxVUJGRWc?oc=5",
+    "date": "2026-12-16"
+   }
+  ]
+ },
+ {
   "id": "d4bb5f102f",
   "name": "애플 강남 빌딩",
   "type": "deal",
@@ -79,7 +321,7 @@
   "status": "매각 추진",
   "asset": "호텔",
   "amt": 1000,
-  "buyer": "",
+  "buyer": "더휴식",
   "seller": "",
   "lat": 37.564156,
   "lng": 126.998662,
@@ -92,6 +334,11 @@
    {
     "title": "1000억 몸값 ‘뉴블랑 센트럴 명동’ 매물로…주관사에 CBRE·딜로이트 [시그널]",
     "url": "https://news.google.com/articles/CBMiUkFVX3lxTFBqMVprSHhSTVV1SFFCLUV1SnFsNUpsOGRpOUc0WFlhejNEVW1XWGVFclF0ZGZuYTlselo0UjF3QjM2cnRfRHNub0RzRG81ZFQzV0HSAVNBVV95cUxQblNGNHV3Z1hiM2lmV1BJenhDMmpsSllpc3NEdWJMTWZmeWdSWkZvak9JNFZ2dUtfcXN6c0xTRnF4LXkxWXd3RGl5MTRkREYyVzhGcw?oc=5",
+    "date": "2026-12-22"
+   },
+   {
+    "title": "더휴식, 매물로 나온 ‘뉴블랑 센트럴 명동’ 바로 옆 120실 규모 호텔 개발 부지 410억에 매매계약 - SPI",
+    "url": "https://news.google.com/articles/CBMiW0FVX3lxTE8wWE9RY283MzdtU3FRelBOUng4RHY4YzZteDZoTG5xeUw2SW82dTFGaHZZUDJiTFdaenFyOXVmTWdjUVItNVR4QXBRSy1CTFJ4eUkxa2pyOXVwZXc?oc=5",
     "date": "2026-12-22"
    }
   ]
@@ -137,6 +384,35 @@
     "title": "'광천터미널 복합화' 지구계획 고시…착공 전 인허가 초읽기",
     "url": "https://news.google.com/articles/CBMiYEFVX3lxTE1FcjZabEN5eEJ4Y1BXYzNxUUhzbjUyNTdjdWdLNjFTZk0yRUhpU0NrT3JYQzNhMnBzeVM1cDd6Q2FWX01fZDJDSm1VM2VmRVY3TmpMbE11R204Z2dYYnhqTtIBeEFVX3lxTE0zRlp3MnRwQ3A0bXZPekZrLWVCUFhfb2xSZUNOU0RjMTl1M041YzZnSGVrVlNEQWVvSHFWVVJsek1KUEtVcGhyQ2twYUZ6Q2lTZFIyWVVjTks2Y3UwczE0YW02NW9McFFzY3RpNU5vQ1BVbEhPZFJKaw?oc=5",
     "date": "2026-12-22"
+   }
+  ]
+ },
+ {
+  "id": "2d3486d3ca",
+  "name": "더플레이어스CC",
+  "type": "deal",
+  "status": "딜클로징",
+  "asset": "기타",
+  "amt": 2040,
+  "buyer": "조와텍",
+  "seller": "",
+  "lat": 37.777435,
+  "lng": 127.750701,
+  "addr": "강원특별자치도 춘천시 동산면 새술막길 438",
+  "place": "클럽디 더플레이어스",
+  "date": "2026-12-22",
+  "first": "2026-12-17",
+  "precise": true,
+  "links": [
+   {
+    "title": "더플레이어스CC 2040억 매각…조와텍 품으로",
+    "url": "https://news.google.com/articles/CBMiS0FVX3lxTE04Q0lzY1dxVXRqbjJfcERadVFSWGM2THc2ZE1YYlNiWFo2eWozakhVZ1ROZ1FzMFdvcjRlcEgxVVNsZDhhQXA1VGJuMA?oc=5",
+    "date": "2026-12-22"
+   },
+   {
+    "title": "춘천 ‘더플레이어스CC’ 2040억원에 매각… 홀당 75억원대",
+    "url": "https://news.google.com/articles/CBMihwFBVV95cUxNeVdtMTB2ZFhQWnB1WDVnbzZuZ25yT3R6N0h5YTZvLUZxQmZNVGItTmdrZVdsU0FBSGl3OWE5THVMUmpTbEFPUXMyVUEydHJXZExENlNnUlBzYXJYY3NoM2lTeHpOZDdWbmpnSkFiaFlCTVd2TXhvdG1Vd2p2WU5Lb09BWlFibGfSAZsBQVVfeXFMUEpCelNTdjZpNlBfTzlnQURBM0JqNkRxUFp6SUZxOHNONm1KZXJFb2JYNUc1eEFBYWtGd3l6LWRDTnNNbThkS2dHcDZIaUxFZXU0ZUVoYVNxdlh0NG5sTmF2QklmVTMzTllYZGVoOExkcnQxT0wtdl9Td3hvVUZkT2UxZVpCNHUxVzR0cFM0c0ZEb1lhVi1lbkZyaE0?oc=5",
+    "date": "2026-12-17"
    }
   ]
  },
@@ -205,50 +481,6 @@
     "title": "넥슨 창업주 20대 두 딸, 대출 없이 2550억 강남 빌딩 매입",
     "url": "https://news.google.com/articles/CBMia0FVX3lxTE1Vc1BuaFctZWdLdkdLazZiek1ISEZmWk80OF9xOXpZdzRSU05oNTd0MnNlMXZJTE95TmtaZXJqUzZJTC1pbTZXSkV3OGVwS01VcTNzZGZySTF0T05DTjRVOEp6akZxS2xsa3JB?oc=5",
     "date": "2026-12-21"
-   }
-  ]
- },
- {
-  "id": "3cc0bcc364",
-  "name": "부산역 주차빌딩",
-  "type": "dev",
-  "status": "개발 추진",
-  "asset": "복합",
-  "amt": 0,
-  "buyer": "",
-  "seller": "코레일",
-  "lat": 35.115203,
-  "lng": 129.04155,
-  "addr": "부산 동구 중앙대로 206",
-  "place": "부산역",
-  "date": "2026-12-22",
-  "first": "2026-12-22",
-  "precise": true,
-  "links": [
-   {
-    "title": "코레일·국가철도공단, 철도부지 공동개발 첫발…부산역 주차빌딩 민간사업자 공모",
-    "url": "https://news.google.com/articles/CBMifEFVX3lxTE9ydE5RQi1wTE5PRXloYy0yZHVGb2pnNzJaMlVtZG5BMklSM3FfVERqSjlZMmRYYmRjeWRyWk43bVBjZEtyQUlXMWZGTy1tQVBKRGpNTkg2d1hBSWhkVU9IQlREWkNRTHVrdEtSdzd4djFmcmxjLV9tenkyTEM?oc=5",
-    "date": "2026-12-22"
-   },
-   {
-    "title": "코레일, 부산역 주차빌딩 개발 민간사업자 공모",
-    "url": "https://news.google.com/articles/CBMia0FVX3lxTE9lVm1uNjB4N2tBQTRET0d5QXdXUGlKZEdBY250VEcycmZ1TlNDdmdDTl9HVmlGQV85R1hCdVRPaXA1UGluZnJCLUdMaUUyTmRJMWxmNnRZX21SZ0N2OVZrU05zMzRlMTJEd1U0?oc=5",
-    "date": "2026-12-22"
-   },
-   {
-    "title": "코레일, '부산역 주차빌딩' 개발사업 민간사업자 공모",
-    "url": "https://news.google.com/articles/CBMiowJBVV95cUxPdVpBZ3B5UmNGeUdVaGJUVXp1N0l2UU9uemQ5em5Zc1lCak9RZnQyY2VqMDhsS1hZMzBPTjEyWlFDZFRKSmxKWlhETzA0bnBmZ0JYU3BhSl95MUFaZkNKMDdiWnlZRGh6TUpVdFVlMDd0VExmVGNnUDhvYzA3eFFvNm9lb2xXMmZ5V0d4MXJHZWpiVDdzeGRDdlRoOXA2LURPQlgtLVFQODZESDlJNTRXa1pJSkxYbWZ6azU5VDNYRTktSHNNYmZlMkxJNGlYU0xpYmNyNGw4MWlqVUpUbEVsVmd5Q244TGE4OWdKajM5VXRwVmplY1BOODVzMXNYdXdaNk9uX00yVzVuUHJHZmVMdmNRLUFOQ3dFc2pzY0ZOajQtQzQ?oc=5",
-    "date": "2026-12-22"
-   },
-   {
-    "title": "코레일, 부산역 주차빌딩 개발 민간사업자 공모…주차면 550면 이상 확보",
-    "url": "https://news.google.com/articles/CBMiakFVX3lxTE4tV0ZoTkMxSWVXZm43TFhlb2ZwWXk1OENYM0ZBdDQxR1JFTV8xc1hhclRhRFRUV3NyWnJNUi1nYUJlNF9SM08ydXlYeHhraUlaRk91bHFpalJjX2Rhc2RISDRDZzJZRmszcWc?oc=5",
-    "date": "2026-12-22"
-   },
-   {
-    "title": "코레일, 부산역 인근 주차빌딩·승무원 숙사 개발…민간사업자 공모",
-    "url": "https://news.google.com/articles/CBMiXEFVX3lxTE1xVXNvY0NsdHF6a3NXcWdYN3F1YlZRcnNCeHc5SDZiZHgtczk5dUpNWEVPSU9TVkJYYTBKWjUwOTFrak1xVEpDc3lnZXVLcUZCMVhUOS1BejJJay1a?oc=5",
-    "date": "2026-12-22"
    }
   ]
  },
@@ -735,50 +967,6 @@
   ]
  },
  {
-  "id": "945156ddce",
-  "name": "SK인천석유화학",
-  "type": "deal",
-  "status": "딜클로징",
-  "asset": "기타",
-  "amt": 9185,
-  "buyer": "비톨",
-  "seller": "SK이노베이션",
-  "lat": 37.513247,
-  "lng": 126.660735,
-  "addr": "인천 서해구 봉수대로 415",
-  "place": "SK인천석유화학",
-  "date": "2026-12-18",
-  "first": "2026-12-09",
-  "precise": true,
-  "links": [
-   {
-    "title": "SK이노베이션, SK인천석유화학 50% 지분 매각 9185억원 확보",
-    "url": "https://news.google.com/articles/CBMiZkFVX3lxTE54R0RwUHp0ZHpiaVNKQ2ZzSzZlMFRuUlF0NVVjWDJ0b3hHLWJ1dkdiTGRIRkVTZEVieDBBMVl6SGJXZmtMcU1hc3dycEVCR1JvQzVkak1RYWU0NGRwdE1yWlhLUlFyUQ?oc=5",
-    "date": "2026-12-18"
-   },
-   {
-    "title": "SK이노베이션, 인천석화 지분 50% 매각…9000억 확보",
-    "url": "https://news.google.com/articles/CBMia0FVX3lxTE5kTVRUUFh3TXV3clFIMDZyS2R2NDFMV2FZUXl6WV9PQzZLa1h5RU5wTmlFSzJNeVRCUFNCamdjSmt2d0lkaHZyakNKT3BxSFY2QW5mVk1GZWZ1d1BBdGR4Q1pXUFR0NmEzUThv?oc=5",
-    "date": "2026-12-18"
-   },
-   {
-    "title": "[SK이노 리밸런싱] 인천석화 지분 50% 비톨에 매각…반등한 정유 자산도 절반 내줬다",
-    "url": "https://news.google.com/articles/CBMiWEFVX3lxTE5rR1R3b01DRlprb2NTOXU2c29XcXhOYWY0TEZfUmV6YW9wV1kyVjNaRnl0dnp4QmJhY3B0UWJfeE1YMDdPQjhHb3NpSjBMc0o4RkJZa3BjUHY?oc=5",
-    "date": "2026-12-18"
-   },
-   {
-    "title": "SK이노, 비톨에 인천석화 지분 절반 9200억원 매각",
-    "url": "https://news.google.com/articles/CBMiXkFVX3lxTFBGdE5ldEVCajNHaG9jTjliMmg4TU1ZRXd4TXh3TTFMZDV5QnU0TVIzZ2RKeFJqM252cGt1ZFA0bUVEbkV1NW1Kb0Y5S2xfODZpOTZFYTZzWFN0UDhXOWc?oc=5",
-    "date": "2026-12-17"
-   },
-   {
-    "title": "SK이노베이션, SK인천석유화학 지분 절반 비톨에 매각…공동경영 추진",
-    "url": "https://news.google.com/articles/CBMiaEFVX3lxTFBVX2RuWlJKLTF5Q0ZCVVM2WElrdnB6c05yZnduWXhsT0ZUTFREMFlNS0lsM196SVplVk93cHY2eTlaOHpIakxyVDFRM1dJb3Q0aUFISjhEWlNyeEdaSmg1c0xqNDRlWDdW?oc=5",
-    "date": "2026-12-17"
-   }
-  ]
- },
- {
   "id": "b237657e5c",
   "name": "홈플러스",
   "type": "deal",
@@ -1034,30 +1222,6 @@
   ]
  },
  {
-  "id": "2d3486d3ca",
-  "name": "더플레이어스CC",
-  "type": "deal",
-  "status": "딜클로징",
-  "asset": "레저",
-  "amt": 2040,
-  "buyer": "",
-  "seller": "",
-  "lat": 37.777435,
-  "lng": 127.750701,
-  "addr": "강원특별자치도 춘천시 동산면 새술막길 438",
-  "place": "클럽디 더플레이어스",
-  "date": "2026-12-17",
-  "first": "2026-12-17",
-  "precise": true,
-  "links": [
-   {
-    "title": "춘천 ‘더플레이어스CC’ 2040억원에 매각… 홀당 75억원대",
-    "url": "https://news.google.com/articles/CBMihwFBVV95cUxNeVdtMTB2ZFhQWnB1WDVnbzZuZ25yT3R6N0h5YTZvLUZxQmZNVGItTmdrZVdsU0FBSGl3OWE5THVMUmpTbEFPUXMyVUEydHJXZExENlNnUlBzYXJYY3NoM2lTeHpOZDdWbmpnSkFiaFlCTVd2TXhvdG1Vd2p2WU5Lb09BWlFibGfSAZsBQVVfeXFMUEpCelNTdjZpNlBfTzlnQURBM0JqNkRxUFp6SUZxOHNONm1KZXJFb2JYNUc1eEFBYWtGd3l6LWRDTnNNbThkS2dHcDZIaUxFZXU0ZUVoYVNxdlh0NG5sTmF2QklmVTMzTllYZGVoOExkcnQxT0wtdl9Td3hvVUZkT2UxZVpCNHUxVzR0cFM0c0ZEb1lhVi1lbkZyaE0?oc=5",
-    "date": "2026-12-17"
-   }
-  ]
- },
- {
   "id": "2c086f6692",
   "name": "울산 자동차 일반산업단지",
   "type": "dev",
@@ -1101,30 +1265,6 @@
    {
     "title": "매물로 나온 ‘AK타워’, 우선매수권 쥔 ‘조선호텔앤리조트’ 주목 - SPI",
     "url": "https://news.google.com/articles/CBMiW0FVX3lxTE93TFd1bWY0SWVEU1BMNXQxMkFPalFjRURhWnhiZC1VZkVnMlRUeDBWanRHTTVTemhua1BMd016TWpXWUpVcVRoRUNYbVJCMGd1VVhPRmJVbldNb2M?oc=5",
-    "date": "2026-12-16"
-   }
-  ]
- },
- {
-  "id": "61c686fc45",
-  "name": "안녕 인사동",
-  "type": "deal",
-  "status": "매각 추진",
-  "asset": "복합",
-  "amt": 0,
-  "buyer": "블루코브, 퍼시픽",
-  "seller": "대주단",
-  "lat": 37.574522,
-  "lng": 126.983512,
-  "addr": "서울 종로구 인사동길 49",
-  "place": "안녕인사동",
-  "date": "2026-12-16",
-  "first": "2026-12-16",
-  "precise": true,
-  "links": [
-   {
-    "title": "우선매각권 쥔 대주단 주도로 매수자 찾는 ‘안녕 인사동’, 블루코브·퍼시픽 등 인수 타진 - SPI",
-    "url": "https://news.google.com/articles/CBMiW0FVX3lxTE45dlliZkVoZDRjRnlqNlhJbjVvUXE1U1lPNWczRUtWUmptTHBZTnhTZC1oRGpHeE8wdTlCRWRvSUxFT0tsMU5SY2pCcmw1ekhLWFg5NWwxVUJGRWc?oc=5",
     "date": "2026-12-16"
    }
   ]
