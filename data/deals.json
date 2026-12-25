@@ -1,5 +1,39 @@
 [
  {
+  "id": "b823fa791e",
+  "name": "진흥기업",
+  "type": "deal",
+  "status": "매각 추진",
+  "asset": "기타",
+  "amt": 0,
+  "buyer": "",
+  "seller": "효성",
+  "lat": 37.514375,
+  "lng": 126.902557,
+  "addr": "서울 영등포구 경인로94길 6",
+  "place": "진흥기업",
+  "date": "2026-12-26",
+  "first": "2026-12-23",
+  "precise": true,
+  "links": [
+   {
+    "title": "비주력 덜고 본업으로…효성 진흥기업 매각, 변화하는 건설 M&A",
+    "url": "https://news.google.com/articles/CBMidEFVX3lxTE9sZUFETFdwam41ZDN6WjA3VE1scmxYSzhtOHBsRWFnd1BwX2dkVlZkWTIzTlNkY0FnRlNRbjVmX0dOdFYwQ0dBTk8yN3AzM19oY0xJTExKVjBXcldYVExNVm9HaTJTY0laWDY0NEUyRDRkOVla?oc=5",
+    "date": "2026-12-26"
+   },
+   {
+    "title": "효성, 18년 만에 진흥기업 매각…조현준 '전력기기 올인'",
+    "url": "https://news.google.com/articles/CBMiXkFVX3lxTE5KM2xHWTVQTWpmblN2TjhjODN3RFZYQlRzVHpEeU4zRklRdHZ4S2tLVHZQRloxZ2U4Qi1GNHhYZ3VYWVdwSXNzeldjSGhwTmw3cTVpSjZ5eURwVUVNM3c?oc=5",
+    "date": "2026-12-24"
+   },
+   {
+    "title": "[단독] 효성, 알짜 건설 자회사 진흥기업 매각 본격화 [시그널]",
+    "url": "https://news.google.com/articles/CBMiVkFVX3lxTFBVNFRIMFl6RWw0LWdMeGR6SWZtSExZTFplWUlqNjBZZl9VcUUtVGk0MEZqRHdfWUFCZmM3U0tSU2xMWldHSDVoUzJicVdtUFBrbFZmM3FR?oc=5",
+    "date": "2026-12-23"
+   }
+  ]
+ },
+ {
   "id": "e2c5735d0f",
   "name": "동서울터미널",
   "type": "deal",
@@ -64,35 +98,6 @@
     "title": "부안군, 격포 대규모 관광개발사업 부지 매매계약 체결…1221억 원 민간투자 본격화 !",
     "url": "https://news.google.com/articles/CBMiW0FVX3lxTE9pTjRqNXRUSWNqaVZHWTZoQVljNEFjUU16TXd4dWZ0dzNQcEFJcmtaNFFaMnBaMkZFYXkzbEtMOUJyTmlyZWFTcDBJVWJCVnRpVUI1anZPWWo4U0U?oc=5",
     "date": "2026-12-24"
-   }
-  ]
- },
- {
-  "id": "b823fa791e",
-  "name": "진흥기업",
-  "type": "deal",
-  "status": "매각 추진",
-  "asset": "기타",
-  "amt": 0,
-  "buyer": "",
-  "seller": "효성",
-  "lat": 37.514375,
-  "lng": 126.902557,
-  "addr": "서울 영등포구 경인로94길 6",
-  "place": "진흥기업",
-  "date": "2026-12-24",
-  "first": "2026-12-23",
-  "precise": true,
-  "links": [
-   {
-    "title": "효성, 18년 만에 진흥기업 매각…조현준 '전력기기 올인'",
-    "url": "https://news.google.com/articles/CBMiXkFVX3lxTE5KM2xHWTVQTWpmblN2TjhjODN3RFZYQlRzVHpEeU4zRklRdHZ4S2tLVHZQRloxZ2U4Qi1GNHhYZ3VYWVdwSXNzeldjSGhwTmw3cTVpSjZ5eURwVUVNM3c?oc=5",
-    "date": "2026-12-24"
-   },
-   {
-    "title": "[단독] 효성, 알짜 건설 자회사 진흥기업 매각 본격화 [시그널]",
-    "url": "https://news.google.com/articles/CBMiVkFVX3lxTFBVNFRIMFl6RWw0LWdMeGR6SWZtSExZTFplWUlqNjBZZl9VcUUtVGk0MEZqRHdfWUFCZmM3U0tSU2xMWldHSDVoUzJicVdtUFBrbFZmM3FR?oc=5",
-    "date": "2026-12-23"
    }
   ]
  },
@@ -203,6 +208,30 @@
    {
     "title": "동인천역사 주변 노후시설 정비 착수… 내년 3월 복합개발 재공모 돌입",
     "url": "https://news.google.com/articles/CBMiVkFVX3lxTE5wdER0ZThXWHNSWlpwRHRpLWhSb1MyY1BDTXV3Ul9RQjBrWFh1YkpNUElQZGk1MEF2ZlJfN05JemFxRXVUN3YwWEd1YjBXT1dKVDhpM0pR?oc=5",
+    "date": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "id": "9bcc625795",
+  "name": "여주 걸은리 물류센터",
+  "type": "deal",
+  "status": "매각 추진",
+  "asset": "물류",
+  "amt": 0,
+  "buyer": "",
+  "seller": "",
+  "lat": 37.264848,
+  "lng": 127.625924,
+  "addr": "경기 여주시 웅골로 161",
+  "place": "이마트 여주물류센터",
+  "date": "2026-12-24",
+  "first": "2026-12-24",
+  "precise": true,
+  "links": [
+   {
+    "title": "K뷰티(더파운더즈)가 임차한 여주 걸은리 1만 5,000평 규모 물류센터 매물로 - SPI",
+    "url": "https://news.google.com/articles/CBMiW0FVX3lxTFBnVzh0ZWtlbUY5aDZ5Z2ZzaDdsUU1oRWtCSlU4TFlleVYwV204aXpJTUV6emh3VWQyTVpFMlN6Zlp3eng0UkRLZjZ0cmIwXzNLbWhBV1RaZ2lWN0U?oc=5",
     "date": "2026-12-24"
    }
   ]
