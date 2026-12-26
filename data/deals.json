@@ -34,6 +34,74 @@
   ]
  },
  {
+  "id": "7a0ada7bb6",
+  "name": "옛 라마다 서울 호텔 부지",
+  "type": "deal",
+  "status": "매각 추진",
+  "asset": "호텔",
+  "amt": 0,
+  "buyer": "",
+  "seller": "라미드그룹",
+  "lat": 37.506238,
+  "lng": 126.885392,
+  "addr": "서울 구로구 경인로 624",
+  "place": "라마다서울신도림호텔",
+  "date": "2026-12-26",
+  "first": "2026-12-26",
+  "precise": true,
+  "links": [
+   {
+    "title": "골프장 사고 호텔 파는 라미드그룹, 서울 삼성동 옛 라마다 서울 호텔 부지 매각 추진 - SPI",
+    "url": "https://news.google.com/articles/CBMiW0FVX3lxTE1zNFFwTzN1WWN3bm1NQUdRREw2cEJXc2UxX1lSMEpXaFZLMDVKNHAya04zU0tBMXo2OE9Ha1kwbGpLUlBuX0NMd0EteXFGV3AyT0U3QWQ5aFZMWTg?oc=5",
+    "date": "2026-12-26"
+   }
+  ]
+ },
+ {
+  "id": "bd47de0edd",
+  "name": "르메르디앙호텔 부지",
+  "type": "dev",
+  "status": "매입",
+  "asset": "오피스",
+  "amt": 0,
+  "buyer": "SK하이닉스",
+  "seller": "",
+  "lat": 37.561662,
+  "lng": 126.982683,
+  "addr": "서울 중구 명동8나길 38",
+  "place": "르메르디앙 서울명동",
+  "date": "2026-12-25",
+  "first": "2026-12-24",
+  "precise": true,
+  "links": [
+   {
+    "title": "SK하이닉스 ‘강남 시대’ 연다…신사옥 추진, 르메르디앙호텔 부지 매입",
+    "url": "https://news.google.com/articles/CBMiUEFVX3lxTFBIem1VckpPdFllY29HRy1yQktISGVnZXdaMDlQVHNqU2VSU0RhcHBTUGpSdFJNUFpwVklNSmFWa2NFcGZjY1VpeGFsZDZzamUz?oc=5",
+    "date": "2026-12-25"
+   },
+   {
+    "title": "SK하이닉스, 르메르디앙호텔 부지 매입…강남 신사옥 짓는다",
+    "url": "https://news.google.com/articles/CBMicEFVX3lxTFBUb3JyZ1dmU043ZUZsWWZOazlFdUhibFZ2Z2dlV2xuZ19PYUQ2SlFxTzZwYUpNYnBQOFJwNFU5T2tLb3ZKZkZKZUpoQkpSNjJ5b0NNWHIzT2VaMlFkcFZWbWswb21IMDBsbGNzdTMxdVk?oc=5",
+    "date": "2026-12-24"
+   },
+   {
+    "title": "SK하이닉스, 강남 신사옥 추진…옛 르메르디앙호텔 부지 매입",
+    "url": "https://news.google.com/articles/CBMiWkFVX3lxTE1GYzhfMVR4NlpWS0s4U0MyYjA5MzllNkJiMU5mbjdUMVZQRTkteVpscWFabmx0ZjFFOUtrdG9Eal9yVUszMzZzaUVnc3pIMFNxanVWV3h0WFVNQQ?oc=5",
+    "date": "2026-12-24"
+   },
+   {
+    "title": "SK하이닉스, 강남 옛 르메르디앙호텔 부지 매입…서울 신사옥 건립 추진",
+    "url": "https://news.google.com/articles/CBMiVkFVX3lxTFBab0RGbktZUi1hdi1razBndUNoLTNMOTQxSEMzclEtVXhyX3BEMHJKejFiT1NoT1BYRzZfSkFzMFBKcFIycHpBU3BHVHZsSVJOeW5oV1RB?oc=5",
+    "date": "2026-12-24"
+   },
+   {
+    "title": "SK하이닉스, 강남에 신사옥 짓는다⋯옛 르메르디앙호텔 부지 매입",
+    "url": "https://news.google.com/articles/CBMiS0FVX3lxTE1VUmhTY3kyZ0FMOWhaQnBoRTE4cnYtR01fZE5iYzEyRGVNVm50cm5xX1NGNEFYaDg3UGxkZktaajlidWYxMWtIYjFTNA?oc=5",
+    "date": "2026-12-24"
+   }
+  ]
+ },
+ {
   "id": "e2c5735d0f",
   "name": "동서울터미널",
   "type": "deal",

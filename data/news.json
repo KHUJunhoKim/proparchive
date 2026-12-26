@@ -76,6 +76,36 @@
  },
  {
   "tag": "매매",
+  "title": "코람코운용이 매각하는 400억대 청담동 ‘휴젤빌딩’, 유튜브 채널 운영사가 인수 - SPI",
+  "url": "https://news.google.com/articles/CBMiW0FVX3lxTE9zTF9ZOUl4amdzZnNpZGlDZWFwQ295UWh3ano5YTE3d2Zpc0ljZXFRenBQTFAydUwybF91bWNhdUxjNG1JbTh3TEJOZGE4cmlYekd3ZlYxSGRpU1k?oc=5",
+  "press": "SPI - 상업용 부동산 콘텐츠 & 데이터 애널리틱스",
+  "date": "2026-12-26",
+  "dealId": null,
+  "n": 1,
+  "amt": 400,
+  "asset": "오피스",
+  "buyer": "유튜브 채널 운영사",
+  "seller": "코람코자산운용",
+  "why": "코람코운용 빌딩 딜",
+  "sum": ""
+ },
+ {
+  "tag": "매매",
+  "title": "골프장 사고 호텔 파는 라미드그룹, 서울 삼성동 옛 라마다 서울 호텔 부지 매각 추진 - SPI",
+  "url": "https://news.google.com/articles/CBMiW0FVX3lxTE1zNFFwTzN1WWN3bm1NQUdRREw2cEJXc2UxX1lSMEpXaFZLMDVKNHAya04zU0tBMXo2OE9Ha1kwbGpLUlBuX0NMd0EteXFGV3AyT0U3QWQ5aFZMWTg?oc=5",
+  "press": "SPI - 상업용 부동산 콘텐츠 & 데이터 애널리틱스",
+  "date": "2026-12-26",
+  "dealId": "7a0ada7bb6",
+  "n": 1,
+  "amt": 0,
+  "asset": "호텔",
+  "buyer": "",
+  "seller": "라미드그룹",
+  "why": "대형 호텔 부지 매각",
+  "sum": ""
+ },
+ {
+  "tag": "매매",
   "title": "결국 해 넘기는 오피스 매각전…스테이트남산·르네스퀘어 새해엔 결실 맺을까 [M&A복덕방]",
   "url": "https://news.google.com/articles/CBMiWEFVX3lxTE1pSmJUSEJXNW5oQTZuaWc0ckNjRUtEOXc5dGxxdHZ5SWthelRjekx5Vm1KQ3VfNXZlOXRMbGtBVnAzT2NkdnVPTklONVZiUjZ1NDJGQVhzSE8?oc=5",
   "press": "매일경제",
@@ -102,6 +132,21 @@
   "buyer": "SK하이닉스",
   "seller": "",
   "why": "대기업의 대형 부지 매입",
+  "sum": ""
+ },
+ {
+  "tag": "개발",
+  "title": "SK하이닉스 ‘강남 시대’ 연다…신사옥 추진, 르메르디앙호텔 부지 매입",
+  "url": "https://news.google.com/articles/CBMiUEFVX3lxTFBIem1VckpPdFllY29HRy1yQktISGVnZXdaMDlQVHNqU2VSU0RhcHBTUGpSdFJNUFpwVklNSmFWa2NFcGZjY1VpeGFsZDZzamUz?oc=5",
+  "press": "문화일보",
+  "date": "2026-12-25",
+  "dealId": "bd47de0edd",
+  "n": 11,
+  "amt": 0,
+  "asset": "오피스",
+  "buyer": "SK하이닉스",
+  "seller": "",
+  "why": "SK하이닉스 대형 사옥 개발",
   "sum": ""
  },
  {
@@ -147,21 +192,6 @@
   "buyer": "",
   "seller": "",
   "why": "대규모 관광단지 부지 매매",
-  "sum": ""
- },
- {
-  "tag": "개발",
-  "title": "SK하이닉스, 르메르디앙호텔 부지 매입…강남 신사옥 짓는다",
-  "url": "https://news.google.com/articles/CBMicEFVX3lxTFBUb3JyZ1dmU043ZUZsWWZOazlFdUhibFZ2Z2dlV2xuZ19PYUQ2SlFxTzZwYUpNYnBQOFJwNFU5T2tLb3ZKZkZKZUpoQkpSNjJ5b0NNWHIzT2VaMlFkcFZWbWswb21IMDBsbGNzdTMxdVk?oc=5",
-  "press": "연합인포맥스",
-  "date": "2026-12-24",
-  "dealId": null,
-  "n": 10,
-  "amt": 0,
-  "asset": "오피스",
-  "buyer": "SK하이닉스",
-  "seller": "",
-  "why": "대기업의 대규모 사옥 개발 목적 부지 매입",
   "sum": ""
  },
  {
@@ -1167,36 +1197,6 @@
   "buyer": "앰코테크놀로지코리아",
   "seller": "",
   "why": "공장 테스트동 준공",
-  "sum": ""
- },
- {
-  "tag": "개발",
-  "title": "포스트운용, 영등포 오피스 포니링크타워 인수해 호텔로 전환",
-  "url": "https://news.google.com/articles/CBMipwFBVV95cUxOWHYzc3czN0RpUlJ4RzRxS3FLemhGMll1d0tQNG9DbFE5RkplQjlDMFFFc0ItdHJNd1FFLUpOQzcyZWFYOXQ2cFd3anV2NXZrdWk0RGlneW4xQ0FNZmRScmx6VG0wUjg0VkhWR1dqcWRqN2NRakJpWURtRU5aMnlTSll5S2U2U3dzMDYwcG5iaEJWVDdGUmJyVloxb2FmVThwU090S2V0OA?oc=5",
-  "press": "딜북뉴스",
-  "date": "2026-12-20",
-  "dealId": null,
-  "n": 1,
-  "amt": 0,
-  "asset": "호텔",
-  "buyer": "포스트운용",
-  "seller": "",
-  "why": "오피스 인수 후 호텔 전환",
-  "sum": ""
- },
- {
-  "tag": "매매",
-  "title": "이마트, 신세계프라퍼티 부동산 자산 1조572억원 인수",
-  "url": "https://news.google.com/articles/CBMiS0FVX3lxTE0tZ3lBWGtKUTBJSDdiTUFBT1BVOGNKY3pjSERZZ1ozclRtalEway12TTU3cWc1bDVkVFZ1VHFwMllGdFpDLVdqNkdUVQ?oc=5",
-  "press": "재경일보",
-  "date": "2026-12-20",
-  "dealId": null,
-  "n": 1,
-  "amt": 10572,
-  "asset": "리테일",
-  "buyer": "이마트",
-  "seller": "신세계프라퍼티",
-  "why": "계열사 간 대규모 부동산 양수도",
   "sum": ""
  }
 ]
