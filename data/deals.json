@@ -1,5 +1,77 @@
 [
  {
+  "id": "17148717a3",
+  "name": "판교수질복원센터 하수 찌꺼기 밀폐 저장시설",
+  "type": "dev",
+  "status": "착공",
+  "asset": "기타",
+  "amt": 0,
+  "buyer": "성남시",
+  "seller": "",
+  "lat": 37.398176,
+  "lng": 127.102596,
+  "addr": "경기 성남시 분당구 판교로228번길 51",
+  "place": "판교수질복원센터",
+  "date": "2026-12-28",
+  "first": "2026-12-28",
+  "precise": true,
+  "links": [
+   {
+    "title": "성남시, 판교수질복원센터 하수 찌꺼기 밀폐 저장시설 착공",
+    "url": "https://news.google.com/articles/CBMibkFVX3lxTE1VSlA1SXFpUUx4VE01bF9jZkhWQWdmNEw4dzJtb0ZFME1fQTZWQlVTakpZRUhOTnVsWjhTVmRtSlU5U0J2aHlFbkF2WGZ1Y2Z6TFpCV3JVWmNWcHRramhGdnBfS2dudWU4X1dHSG13?oc=5",
+    "date": "2026-12-28"
+   }
+  ]
+ },
+ {
+  "id": "4f62613ed2",
+  "name": "남산 사옥",
+  "type": "deal",
+  "status": "매각 추진",
+  "asset": "오피스",
+  "amt": 8000,
+  "buyer": "",
+  "seller": "KIC",
+  "lat": 37.560628,
+  "lng": 126.985997,
+  "addr": "서울 중구 퇴계로 128",
+  "place": "영원무역 명동사옥",
+  "date": "2026-12-27",
+  "first": "2026-12-27",
+  "precise": true,
+  "links": [
+   {
+    "title": "전북 가는 KIC, 남산 사옥 인수 가능성 낮아져…8000억대 매각 변수",
+    "url": "https://news.google.com/articles/CBMidEFVX3lxTE1sekNCRTh1VHNjbjdDV3h2bzJZdUtPV254cGc0cmZwUk80REZmakVxLU1DS0ZMbGo4NTV3X0cwcnFHRWpwMlNESl9JX0NReWVyM1dnekpYNmV6VkEzUkluS3BzUG45LTlmUnNqRkRNd0J3OFZK?oc=5",
+    "date": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": "337ec688ed",
+  "name": "잠실운동장",
+  "type": "dev",
+  "status": "개발 추진",
+  "asset": "복합",
+  "amt": 37000,
+  "buyer": "아이파크현대, 금호건설",
+  "seller": "",
+  "lat": 37.514591,
+  "lng": 127.073025,
+  "addr": "서울 송파구 올림픽로 25",
+  "place": "잠실종합운동장",
+  "date": "2026-12-27",
+  "first": "2026-12-27",
+  "precise": true,
+  "links": [
+   {
+    "title": "3조7천억 규모 잠실운동장 개발 본격화⋯아이파크현대 1조·금호건설 3690억 수주",
+    "url": "https://news.google.com/articles/CBMib0FVX3lxTE1IMVlVX2hWNHpZc3hsTXpOamtOMVlYZHdZQ3ZraEY1RG9oT2NmamJDT3VzUEJRYjFXZkh3TUljRFhZdHg5dUVmV0dqYldST2QwUGJXTFhtQ3RuTXZra2dOb1YyX1dKbFpWc2FZbVFPMA?oc=5",
+    "date": "2026-12-27"
+   }
+  ]
+ },
+ {
   "id": "b823fa791e",
   "name": "진흥기업",
   "type": "deal",
