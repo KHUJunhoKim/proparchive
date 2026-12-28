@@ -24,6 +24,155 @@
   ]
  },
  {
+  "id": "d3f5c7aaa3",
+  "name": "센터플레이스",
+  "type": "deal",
+  "status": "매각 추진",
+  "asset": "오피스",
+  "amt": 0,
+  "buyer": "",
+  "seller": "HL리츠운용",
+  "lat": 37.56714,
+  "lng": 126.980341,
+  "addr": "서울 중구 남대문로9길 40",
+  "place": "센터플레이스",
+  "date": "2026-12-28",
+  "first": "2026-12-28",
+  "precise": true,
+  "links": [
+   {
+    "title": "HL리츠운용, 서울 시내 알짜 오피스 센터플레이스 매각 추진",
+    "url": "https://news.google.com/articles/CBMidkFVX3lxTE9OelFMUmk0VDlRTHJtb0k3RkVVZmU3ZmtJMWJ6UXJrS0ZKd3llRlVHUEdhYVNfRl9pemRRT0ZqbkFDaHZhSjFhTTJfZ0NSTjZaMzhRZXpwNjNJc1RWRjl1TlJtd2ZVeFBQaVZ4MWJoa2Z3a09pUGfSAYoBQVVfeXFMTVFvZzAxTF9pdlZSanVlTHZvVDJkSTUxTnpPX3gzbFNHX3JHakNBMTltQVlnOWEyUmJha2VVUWs2Y1ZQNWhXakFNNER2ME1nYkQ4Z3JrbHk3Y0FVcHkyOUplWnAzbzFKMG0zN0JCLWpjNU80YXZjeU9haHc5aDBSTUVSa1I2aGp6NW5n?oc=5",
+    "date": "2026-12-28"
+   }
+  ]
+ },
+ {
+  "id": "417687f4b1",
+  "name": "상암DMC 랜드마크부지",
+  "type": "dev",
+  "status": "개발 추진",
+  "asset": "복합",
+  "amt": 0,
+  "buyer": "",
+  "seller": "",
+  "lat": 37.576774,
+  "lng": 126.897934,
+  "addr": "서울 마포구 성암로 189",
+  "place": "DMC타워웨딩",
+  "date": "2026-12-28",
+  "first": "2026-12-28",
+  "precise": true,
+  "links": [
+   {
+    "title": "[단독]'초고층의 저주' 20년 표류 상암DMC..133층서 49층으로 낮춰 개발",
+    "url": "https://news.google.com/articles/CBMif0FVX3lxTE5wSkFqdk51SUs0NUN2bTZmcmRZeTdnZ3hvd1NqV2hkOWYxRG1vRGQ2TElUOTRXdmxZbEJRYWVrQWhySUthV3NPZnd4M2RNLWtWUTVVQ3hrUGVMWTlYWjZvUnJEd21YNXpGOUNzcXhvdXpxajhzSFhNZ3dselA3NlHSAXNBVV95cUxQc2FINnRVMkVXRUVBRDdkUWUtTUtaekQyRTFna2xPZXlQX2lJeXJacGlvam90N1ZHV0tRQm1YWTd3OUZrRlNKVmpiUUc2YlEtTGdhWDhUdE9XUW42MGowdzFpcXl6TDg3TkFObVQ3TmlURlhN?oc=5",
+    "date": "2026-12-28"
+   }
+  ]
+ },
+ {
+  "id": "370255175a",
+  "name": "스타필드 청라",
+  "type": "dev",
+  "status": "준공",
+  "asset": "리테일",
+  "amt": 0,
+  "buyer": "신세계프라퍼티",
+  "seller": "",
+  "lat": 37.549088,
+  "lng": 126.617974,
+  "addr": "인천 서해구 청라동 6-16",
+  "place": "스타필드 청라 (2027년12월 예정)",
+  "date": "2026-12-28",
+  "first": "2026-12-05",
+  "precise": true,
+  "links": [
+   {
+    "title": "내년 스타필드 청라 준공 …\"본업 경쟁력 강화\"",
+    "url": "https://news.google.com/articles/CBMiVkFVX3lxTFB3QVhSdE5jTTNRcThCQXpNQUJwblBTTk01a19Ga1NiUFJpWi1RdHNXaElrWlM1NGR4ZG1ycFJzMGQxZkJ2N1BMVEJUZ3NSVzRpSzFuTW1R?oc=5",
+    "date": "2026-12-28"
+   },
+   {
+    "title": "스타필드 청라 교통 대책 마련 시급…내년 준공인데 지하철은 2033년",
+    "url": "https://news.google.com/articles/CBMif0FVX3lxTE82SUZnZDYwc0pyS0g4VnoxenFfYWp1d0d6TmJGM05ZbllrUzNDR2hYWTl2MkRnWlpIRUNGNGNvX3ZHQUYwVUxydDlIRzJfTXdmT0swOERUNWJoQkhKRXhZaDA2c0EtVXM1alhFMVZETEJvb3kwcVkzaldjd2lfN3PSAXNBVV95cUxQMnFTUFNJTW5HN1FqN3cwMnlza2pna3prX3djLUNtUFVSOVRpd25iM0hnNGxxS1ltdW00dkRzSy03dGo5UDEtWC1pS1hUZ3Y5TGc1WnZFb1hGM3FsbEJRay1jSDdxRGN4a1FYMEF3WE1ZTVpZ?oc=5",
+    "date": "2026-12-05"
+   }
+  ]
+ },
+ {
+  "id": "57f2542621",
+  "name": "고덕역 일대",
+  "type": "dev",
+  "status": "인허가",
+  "asset": "복합",
+  "amt": 0,
+  "buyer": "",
+  "seller": "",
+  "lat": 37.555048,
+  "lng": 127.154165,
+  "addr": "서울 강동구 고덕로 지하 253",
+  "place": "고덕역 5호선",
+  "date": "2026-12-28",
+  "first": "2026-12-28",
+  "precise": true,
+  "links": [
+   {
+    "title": "강동구, 고덕역 일대 개발규제 11년 만에 완화…대규모 복합개발 길 열려",
+    "url": "https://news.google.com/articles/CBMiX0FVX3lxTE9vTHhfekY0djdTU1hFVDJPMl9UUWpCX0s4elJnWHlqR1k4Y0JHVUNROS1DRVdzY2VCNTVha1ZEZDN1RTVPYlJIY1VzUDZ0RW8xN1NoLUdET29fSDdyTHVN0gFuQVVfeXFMTWRoWkRRWmtCSGtfVFBFXzZzUUlUUDFMVXIzcGxaR2kyU2lNUUhETEkycWx3TDNjbVBUMV9JMzNiTzU5bU81SFprYmhCUzdXbEZxQkxCSWFjMm9wOUwwTXZNRHdRWEVLajZSZms1RlE?oc=5",
+    "date": "2026-12-28"
+   }
+  ]
+ },
+ {
+  "id": "cf9de0bffb",
+  "name": "전주 마이스복합단지",
+  "type": "dev",
+  "status": "개발 추진",
+  "asset": "복합",
+  "amt": 0,
+  "buyer": "",
+  "seller": "",
+  "lat": 35.841064,
+  "lng": 127.12618,
+  "addr": "전북특별자치도 전주시 덕진구 들사평로 62",
+  "place": "전주종합경기장 전라북도체육회관",
+  "date": "2026-12-28",
+  "first": "2026-12-28",
+  "precise": true,
+  "links": [
+   {
+    "title": "전주 마이스복합단지 개발 탄력",
+    "url": "https://news.google.com/articles/CBMibEFVX3lxTE1nMHlQNmh2M1FaZGdhLUhZLUZlMmgtNlJDQVlKQnFIU3UtYnhTVG1fUGJ5MHJlMzhNT0JMM0p0VXhnTWJpVWJYU3NYMWw4aFh4b0t6bTN5TUNCeWIzX3h1US1zakNoTnlXOFhGOQ?oc=5",
+    "date": "2026-12-28"
+   }
+  ]
+ },
+ {
+  "id": "35629bbc9c",
+  "name": "잠실종합운동장",
+  "type": "dev",
+  "status": "개발 추진",
+  "asset": "복합",
+  "amt": 10000,
+  "buyer": "HDC현대산업개발",
+  "seller": "",
+  "lat": 37.514591,
+  "lng": 127.073025,
+  "addr": "서울 송파구 올림픽로 25",
+  "place": "잠실종합운동장",
+  "date": "2026-12-28",
+  "first": "2026-12-28",
+  "precise": true,
+  "links": [
+   {
+    "title": "IPARK현대산업개발, 잠실종합운동장 복합개발 1조원대 수주",
+    "url": "https://news.google.com/articles/CBMidEFVX3lxTE5JVm41anJFYlJZRDdUX2ZzNWtaNTYyb29DQlh1SXB2OEJsQ2NMREVobnlueVQydXNKeUxuS3BCdnoxa2FmSFNIWjVfMzZ6b1cyRlNOVWRhbWQ5OW03eVlnNkRkU2c3ZEd3LTlVd2xDd3N1bUFG?oc=5",
+    "date": "2026-12-28"
+   }
+  ]
+ },
+ {
   "id": "4f62613ed2",
   "name": "남산 사옥",
   "type": "deal",
@@ -2840,30 +2989,6 @@
     "title": "쿠시먼, 청라 복합 상업시설 '힐링웨이' 개발자문 완료",
     "url": "https://news.google.com/articles/CBMiWkFVX3lxTFBRY25JYmIwMDJYaThVRjVMZU1FenlNak1MR3JGelNTOGtNTjBSeXViOFRSR3hjcW9GMm5QYUZwMHVHZ1lJMWdHeEoxc21VY19pTEV1b3RSU0pfdw?oc=5",
     "date": "2026-12-04"
-   }
-  ]
- },
- {
-  "id": "370255175a",
-  "name": "스타필드 청라",
-  "type": "dev",
-  "status": "준공",
-  "asset": "리테일",
-  "amt": 0,
-  "buyer": "신세계프라퍼티",
-  "seller": "",
-  "lat": 37.549088,
-  "lng": 126.617974,
-  "addr": "인천 서해구 청라동 6-16",
-  "place": "스타필드 청라 (2027년12월 예정)",
-  "date": "2026-12-05",
-  "first": "2026-12-05",
-  "precise": true,
-  "links": [
-   {
-    "title": "스타필드 청라 교통 대책 마련 시급…내년 준공인데 지하철은 2033년",
-    "url": "https://news.google.com/articles/CBMif0FVX3lxTE82SUZnZDYwc0pyS0g4VnoxenFfYWp1d0d6TmJGM05ZbllrUzNDR2hYWTl2MkRnWlpIRUNGNGNvX3ZHQUYwVUxydDlIRzJfTXdmT0swOERUNWJoQkhKRXhZaDA2c0EtVXM1alhFMVZETEJvb3kwcVkzaldjd2lfN3PSAXNBVV95cUxQMnFTUFNJTW5HN1FqN3cwMnlza2pna3prX3djLUNtUFVSOVRpd25iM0hnNGxxS1ltdW00dkRzSy03dGo5UDEtWC1pS1hUZ3Y5TGc1WnZFb1hGM3FsbEJRay1jSDdxRGN4a1FYMEF3WE1ZTVpZ?oc=5",
-    "date": "2026-12-05"
    }
   ]
  },
