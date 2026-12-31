@@ -1,5 +1,49 @@
 [
  {
+  "id": "0b6c3e45fa",
+  "name": "SGC그린파워",
+  "type": "deal",
+  "status": "딜클로징",
+  "asset": "기타",
+  "amt": 2000,
+  "buyer": "노앤파트너스",
+  "seller": "SGC에너지",
+  "lat": 35.948625,
+  "lng": 126.529056,
+  "addr": "전북특별자치도 군산시 외항로 1331",
+  "place": "SGC그린파워",
+  "date": "2026-12-30",
+  "first": "2026-12-15",
+  "precise": true,
+  "links": [
+   {
+    "title": "SGC에너지, 그린파워 지분 매각으로 2000억 확보…AI데이터센터 ‘실탄’",
+    "url": "https://news.google.com/articles/CBMiZEFVX3lxTFBncTNkR2Rqblg4SmhpNWFkMHE1dTJBcXBqTmN1NWFrSm5iUEUxN0dfWmNMR0UxTE5PV2J4ZHV6QXVQcl9BYTJPbUlaaUNGN0M5ekZScGRhLWliU3dLc0c5QjREYmo?oc=5",
+    "date": "2026-12-30"
+   },
+   {
+    "title": "SGC에너지, 그린파워 지분 매각 완료…AI 데이터센터 사업 속도",
+    "url": "https://news.google.com/articles/CBMigAFBVV95cUxQODAwbDN0UmxPeDd4Ym9PZjZ5R2Jwa19LeC1qeHo4MHAxZi00TDVQdG5oaEdRNGlsc1ZXblZ6cy1iak1sTEZhbzAzREhKOXhSMVVYREZqM21xeHlEeDBMTGg3NmVpNFBfdzBTcUYxN1VtRkttWGxyVUw0dWtVY0M2Zg?oc=5",
+    "date": "2026-12-30"
+   },
+   {
+    "title": "SGC에너지, SGC그린파워 지분 매각 완료…AIDC 사업 확대 나서",
+    "url": "https://news.google.com/articles/CBMiYEFVX3lxTE1ZOV9mbkpSVDBnMjA5VXg2cWthN2xlcGQxc19XQ1BPTDl1VWsyQmNzcmRKZXEzMWRqSzJEb1pTQ25pdU1GN1c5M2c5RjJzbks2WXY5Ty1abGdSTUg4dXNWbQ?oc=5",
+    "date": "2026-12-30"
+   },
+   {
+    "title": "SGC에너지, 자회사 소수지분 매각 완료… AIDC 사업 박차",
+    "url": "https://news.google.com/articles/CBMibkFVX3lxTE04T1pYb3hERVowbWl0MnViMzlFLTk0a0VQRG9wYjZaYjU0VHBwc2Z1WUNGdHN1UGcyX0ExcXJidXhVdzVsMHhFN2hZc19jRms4c0NFR2FaQVY4SXF5RmQ5OUtqU3ZRLVlEeDhILUZR?oc=5",
+    "date": "2026-12-30"
+   },
+   {
+    "title": "SGC에너지, 자회사 지분 매각으로 2000억원 확보…AIDC 사업 기반 강화",
+    "url": "https://news.google.com/articles/CBMiY0FVX3lxTE9Eb1BaWG1LTEtIaUp5NmhFVm5XbnRJT2E3bkc0OXEtWkpoVFdRNHZQVlF2NEJyRUxwSk9seFlFUkN3TXlxSXM0YWdVVHZ3XzJwTTU1Q2FTY3N5N1NsNzRwUzVoSQ?oc=5",
+    "date": "2026-12-30"
+   }
+  ]
+ },
+ {
   "id": "4fe5860ce7",
   "name": "마이티빌딩",
   "type": "deal",
@@ -2042,50 +2086,6 @@
    {
     "title": "목동 삼성화재서비스빌딩, 재수학원 강자 ‘시대인재’ 운영사-하우자산운용이 학원 건물로 개발 - SPI",
     "url": "https://news.google.com/articles/CBMiW0FVX3lxTE9lSTJKX2dPa1R0SXJ0TVdQdHNxaFRCMGE5QmIwend5SXp6dlFTZUQ0RHJUQkNWT3Zwam1iV1RnVHBydHFBbHBmNHFIRE1DME5neEpHLXloSWM2dWs?oc=5",
-    "date": "2026-12-15"
-   }
-  ]
- },
- {
-  "id": "0b6c3e45fa",
-  "name": "SGC그린파워",
-  "type": "deal",
-  "status": "매각 추진",
-  "asset": "기타",
-  "amt": 2000,
-  "buyer": "노앤파트너스",
-  "seller": "SGC에너지",
-  "lat": 35.948625,
-  "lng": 126.529056,
-  "addr": "전북특별자치도 군산시 외항로 1331",
-  "place": "SGC그린파워",
-  "date": "2026-12-15",
-  "first": "2026-12-15",
-  "precise": true,
-  "links": [
-   {
-    "title": "SGC에너지, SGC그린파워 지분 매각…AI 데이터센터 사업 속도",
-    "url": "https://news.google.com/articles/CBMiZEFVX3lxTE0xMHE4dk8yajdzOGF1bnA4c25PNk52Y1pzWFB0NjNYaUxGTG03RlJ1TnBDLU14T19YYVRnR3N3eGpRbmFia3FCbVhZT3o5LURYX1FfaURIYklxSUVwUGpEdlhMRTg?oc=5",
-    "date": "2026-12-15"
-   },
-   {
-    "title": "SGC에너지, 2000억 지분 매각…AI데이터센터 ‘실탄’ 확보",
-    "url": "https://news.google.com/articles/CBMiZEFVX3lxTFBYcUw0X29rcmF0UEl4akFyaFZJbEIwcUdlVlVQMDhQSUs4RFBPRWhHdHltLUszclM3a09rZU9mdHpXTkZqRjRXa0V3VkI0MkQtS3k1NTZKR2NqbnBjc2Z5aUdJMEI?oc=5",
-    "date": "2026-12-15"
-   },
-   {
-    "title": "SGC에너지, SGC그린파워 지분 매각…\"AI데이터센터 확장\"",
-    "url": "https://news.google.com/articles/CBMieEFVX3lxTE9hd0o3M0t6SHc5MWV5MVdEYWU1M0t3TEgtYzNaWG5lbXh3T3pJMUNTdnY1TW4yc0FRWXR2TGNGZkFJVGlvUGc0d2lMRk42el9UMXk0Zk1pdVFQTU1FaVktcVlOQ3RWb3ltd3hqOWRING55ejNKUDQ1U9IBeEFVX3lxTE9hd0o3M0t6SHc5MWV5MVdEYWU1M0t3TEgtYzNaWG5lbXh3T3pJMUNTdnY1TW4yc0FRWXR2TGNGZkFJVGlvUGc0d2lMRk42el9UMXk0Zk1pdVFQTU1FaVktcVlOQ3RWb3ltd3hqOWRING55ejNKUDQ1Uw?oc=5",
-    "date": "2026-12-15"
-   },
-   {
-    "title": "SGC에너지, SGC그린파워 지분 2000억원에 매각…AI 데이터센터 투자 확대",
-    "url": "https://news.google.com/articles/CBMiXEFVX3lxTFBQcHFVVGZ1OW5iYmdFc2dNMEpTZE93RmZSSl9EX3UxMGh4cmlKQ3dCSEc1ZFM1YmFfZmd5X2NQNFVOVkhVbUFpejJ6dmVVZU9pdTVpSElHMEkwUWg5?oc=5",
-    "date": "2026-12-15"
-   },
-   {
-    "title": "SGC에너지, 그린파워 지분 매각…AI 데이터센터 사업 속도",
-    "url": "https://news.google.com/articles/CBMigAFBVV95cUxQSms3S3lheFg5ME5fOTg1UVo2UzFPdXpHMTNqeExTUVJnUnFMRHcydFVNZnFtRDhJeEZTYUVGRTVuUFRVS1A4OUFYWU9nZGt5U1M0bU10OVc3LWJZZ3pTdlVQcGFFMVhVeXlyNm1JRVRYbkFTR3ljd01ULW0weDdtYg?oc=5",
     "date": "2026-12-15"
    }
   ]
