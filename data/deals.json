@@ -1,5 +1,145 @@
 [
  {
+  "id": "17c2dba670",
+  "name": "호텔 카푸치노",
+  "type": "deal",
+  "status": "딜클로징",
+  "asset": "호텔",
+  "amt": 763,
+  "buyer": "싱가포르계 자산운용사",
+  "seller": "코오롱그룹",
+  "lat": 37.506832,
+  "lng": 127.031509,
+  "addr": "서울 강남구 봉은사로 155",
+  "place": "호텔카푸치노",
+  "date": "2026-12-31",
+  "first": "2026-12-31",
+  "precise": true,
+  "links": [
+   {
+    "title": "코오롱그룹, 강남 '호텔 카푸치노' 763억에 매각…싱가포르계 자산운용사가 인수",
+    "url": "https://news.google.com/articles/CBMiYEFVX3lxTE5nUnQ3d1lmX3dtQ2lmLXBDNzgzenhKYXA1WXJlV3RuM0tSQUlnN3ppcTFjcUVxZm1DUFFFU3NJdHZFV0NFS3YtX3lYREtyUlNaSE5HbDR2TzA3RzZ3OHd5T9IBeEFVX3lxTFBVeldxaGEzMWFrNTJ0MGU0aWNnbE9WX2oxdU5lWjdFbjNxbzBjZENXWGdMTG9aRWQ5LXg3Uml1dHBIMDZXVVY1emY3THpORUZtLXBCS0Y4bmhNM3V5akd3QVNkTEktS01aMmV4WlRscFBPMlotdXBsZg?oc=5",
+    "date": "2026-12-31"
+   }
+  ]
+ },
+ {
+  "id": "bbdee1b5ef",
+  "name": "북항 돔 아레나",
+  "type": "dev",
+  "status": "개발 추진",
+  "asset": "복합",
+  "amt": 0,
+  "buyer": "부산시",
+  "seller": "",
+  "lat": 35.114404,
+  "lng": 129.046419,
+  "addr": "부산 동구 이순신대로 164",
+  "place": "북항친수공원",
+  "date": "2026-12-31",
+  "first": "2026-12-31",
+  "precise": true,
+  "links": [
+   {
+    "title": "부지 매입은 ‘도시공사’ 시설 건립은 ‘국비+민간 투자’ [북항 돔 아레나 유치]",
+    "url": "https://news.google.com/articles/CBMidEFVX3lxTE92OHcyX2w3NFNxV3pFYnhVdjB2amtLMmEzRV81dkEzbHAwUzdMUUEtRVBoUUFGekJtM3hRUjBZV1NGQ3dNcm9xdmItblFXQjNmMkhhVDBsdE9zMDNFWnRtaHRucDZZUlJHc2kzRG5nWndVMUdX?oc=5",
+    "date": "2026-12-31"
+   }
+  ]
+ },
+ {
+  "id": "d4f4dc062c",
+  "name": "파이브가이즈",
+  "type": "deal",
+  "status": "딜클로징",
+  "asset": "리테일",
+  "amt": 350,
+  "buyer": "H&Q",
+  "seller": "한화갤러리아",
+  "lat": 37.501177,
+  "lng": 127.025561,
+  "addr": "서울 서초구 강남대로 435",
+  "place": "파이브가이즈 강남",
+  "date": "2026-12-31",
+  "first": "2026-12-12",
+  "precise": true,
+  "links": [
+   {
+    "title": "H&Q, 파이브가이즈 딜 클로징…한화갤러리아 협력관계로[fn마켓워치]",
+    "url": "https://news.google.com/articles/CBMiWkFVX3lxTE1oRGtMd0NiUW41TmlwQW8wa25pNDN0R3dZQmJVaGNkXzVpbk1NYkFOVGRnQk1md1AySnNmUGhCTHBkRUcxclhvdjA2QnlhOVJLZEtDZXAtMzMtdw?oc=5",
+    "date": "2026-12-31"
+   },
+   {
+    "title": "한화갤러리아, 3년 만에 파이브가이즈 국내 경영권 매각",
+    "url": "https://news.google.com/articles/CBMibEFVX3lxTE1xWmdBX3lrNHg1YS1BM1FFWlEwa3FZOFExVGw3cTh4djFvYTVVYVdfRnRjMFJwWGRqNGpnNE13ZGM2ekRHQ1dUbkZrRWpMWWwyXzFJbVBITEx3Qi01M0w2YTVfcVFEUWZWcmhJQw?oc=5",
+    "date": "2026-12-12"
+   },
+   {
+    "title": "한화갤러리아, ‘파이브가이즈’ 운영사 경영권 약 350억 원에 H&Q코리아 매각",
+    "url": "https://news.google.com/articles/CBMiZEFVX3lxTFBzRlFTMkl2VkxFOTFINTE4Z3RBbDdGVWpLdVgtMGJNRG1WZ0VPTVpwWTcxb1dKZUE0dVp6Smx5YnllbUh5dmFOZ29ycGh6LW91T0pTbEJvMXdIZXBZN0hBcTNaelo?oc=5",
+    "date": "2026-12-12"
+   }
+  ]
+ },
+ {
+  "id": "4fe5860ce7",
+  "name": "마이티빌딩",
+  "type": "deal",
+  "status": "딜클로징",
+  "asset": "오피스",
+  "amt": 700,
+  "buyer": "",
+  "seller": "마스턴투자운용 TPG",
+  "lat": 37.498257,
+  "lng": 127.060113,
+  "addr": "서울 강남구 도곡로 454",
+  "place": "알파마이티 대치빌딩",
+  "date": "2026-12-31",
+  "first": "2026-12-11",
+  "precise": true,
+  "links": [
+   {
+    "title": "마스턴·TPG, 명동 마이티빌딩 700억에 매각...40대 개인 매수",
+    "url": "https://news.google.com/articles/CBMimAFBVV95cUxOSkJ5MnpXMy1kOVFFLWdHZzlGbHBDRmwtOGlRUTBMNnQzc2ZuRl9zSzluT1NmMFoyVTJHOGQ2YnhhSWY2cHdERjFMSzJuYWZvV0RDbjVVR1JIWTRSNUQ5SEJBV3VRN245bTZWeXpVU0lsbmRhdnliMldpZ0pCRU5UU29LbG5td0JKenF6Y1l2R1Y1aW9SZFRGNg?oc=5",
+    "date": "2026-12-31"
+   },
+   {
+    "title": "마스턴투자운용, 명동 마이티빌딩 700억원에 매각…구로 호텔은 859억원에 인수",
+    "url": "https://news.google.com/articles/CBMidkFVX3lxTE54OURqMG1LcWQwNThER19VSVBnMmJFa3FOZzFMOWhKeDBVZmYwcF9YZHBMalpxR256LTZUcHJtbjlObmx3UUMwaFE5b2tKbVdoMVVfbFVFNk9EMWROdXM1Uk56SEZpb25qbDk3ekFKMGVQdEs4WWfSAWZBVV95cUxNcFA4VUpPbTBlUExyT0xfU0xob0dvVFpFWUdicUxYZnhZcjhuaVJWRzBKT1VOUkJnTEZtRjNhT3NYbU8yZ3dWMGNPNWpnWDJuanVqallfU0gzM0pRM1lDa3B4SzVDRnc?oc=5",
+    "date": "2026-12-29"
+   },
+   {
+    "title": "TPG안젤로고든-마스턴, 10일 명동 ‘마이티빌딩’ 700억에 매각 완료 .. 펀드레이징에 긍정적 영향 - SPI",
+    "url": "https://news.google.com/articles/CBMiW0FVX3lxTE1vdEx0OUQ5dG9zUHFpMmhhcEpWS1hCYkMtOHpOZUN0OVFGdGJzVGg4ZzhUbk5ZQy1rZUZ6TWFGTTVmREE0OC1kVHlKRHlwRVJFcDYwdTE4cWVxNHM?oc=5",
+    "date": "2026-12-11"
+   }
+  ]
+ },
+ {
+  "id": "971117af83",
+  "name": "문학경기장",
+  "type": "dev",
+  "status": "개발 추진",
+  "asset": "복합",
+  "amt": 0,
+  "buyer": "인천시",
+  "seller": "",
+  "lat": 37.436152,
+  "lng": 126.690651,
+  "addr": "인천 미추홀구 매소홀로 618",
+  "place": "인천문학경기장",
+  "date": "2026-12-31",
+  "first": "2026-12-31",
+  "precise": true,
+  "links": [
+   {
+    "title": "인천시, 문학경기장 복합돔 후보지 선정…2034년 준공 목표",
+    "url": "https://news.google.com/articles/CBMiZEFVX3lxTFAtTzRJdEw4R3RweXJkMVRDOXhYZnFWc0FlTF9qLTdVekY5UmMzdk1TNXJhOEQxRjc1Qmx1R1pUOU9FbWtiNktWOFVuNVBvaVNyZ3pGRWFSZUFuem42aHNaWUZ3Vjg?oc=5",
+    "date": "2026-12-31"
+   }
+  ]
+ },
+ {
   "id": "0b6c3e45fa",
   "name": "SGC그린파워",
   "type": "deal",
@@ -40,35 +180,6 @@
     "title": "SGC에너지, 자회사 지분 매각으로 2000억원 확보…AIDC 사업 기반 강화",
     "url": "https://news.google.com/articles/CBMiY0FVX3lxTE9Eb1BaWG1LTEtIaUp5NmhFVm5XbnRJT2E3bkc0OXEtWkpoVFdRNHZQVlF2NEJyRUxwSk9seFlFUkN3TXlxSXM0YWdVVHZ3XzJwTTU1Q2FTY3N5N1NsNzRwUzVoSQ?oc=5",
     "date": "2026-12-30"
-   }
-  ]
- },
- {
-  "id": "4fe5860ce7",
-  "name": "마이티빌딩",
-  "type": "deal",
-  "status": "딜클로징",
-  "asset": "오피스",
-  "amt": 700,
-  "buyer": "",
-  "seller": "마스턴투자운용",
-  "lat": 37.498257,
-  "lng": 127.060113,
-  "addr": "서울 강남구 도곡로 454",
-  "place": "알파마이티 대치빌딩",
-  "date": "2026-12-29",
-  "first": "2026-12-11",
-  "precise": true,
-  "links": [
-   {
-    "title": "마스턴투자운용, 명동 마이티빌딩 700억원에 매각…구로 호텔은 859억원에 인수",
-    "url": "https://news.google.com/articles/CBMidkFVX3lxTE54OURqMG1LcWQwNThER19VSVBnMmJFa3FOZzFMOWhKeDBVZmYwcF9YZHBMalpxR256LTZUcHJtbjlObmx3UUMwaFE5b2tKbVdoMVVfbFVFNk9EMWROdXM1Uk56SEZpb25qbDk3ekFKMGVQdEs4WWfSAWZBVV95cUxNcFA4VUpPbTBlUExyT0xfU0xob0dvVFpFWUdicUxYZnhZcjhuaVJWRzBKT1VOUkJnTEZtRjNhT3NYbU8yZ3dWMGNPNWpnWDJuanVqallfU0gzM0pRM1lDa3B4SzVDRnc?oc=5",
-    "date": "2026-12-29"
-   },
-   {
-    "title": "TPG안젤로고든-마스턴, 10일 명동 ‘마이티빌딩’ 700억에 매각 완료 .. 펀드레이징에 긍정적 영향 - SPI",
-    "url": "https://news.google.com/articles/CBMiW0FVX3lxTE1vdEx0OUQ5dG9zUHFpMmhhcEpWS1hCYkMtOHpOZUN0OVFGdGJzVGg4ZzhUbk5ZQy1rZUZ6TWFGTTVmREE0OC1kVHlKRHlwRVJFcDYwdTE4cWVxNHM?oc=5",
-    "date": "2026-12-11"
    }
   ]
  },
@@ -2274,54 +2385,6 @@
    {
     "title": "JDC·녹지 투자협약…제주 헬스케어타운 '2027년 재착공' 시동",
     "url": "https://news.google.com/articles/CBMia0FVX3lxTE95c0JreWVIM2h2VnA3WkY2TDhxZ05uMWNIcWNsQmVlYkY1ME9velg2VEdrTm9wVUlFS280MjVNLWRlcmRRQnl2akNZNzFGbDBPM0NkMTNTa0tvRzhPMmk1VVBGR25jRWgxdDlB?oc=5",
-    "date": "2026-12-12"
-   }
-  ]
- },
- {
-  "id": "fa011e64f8",
-  "name": "파이브가이즈 국내 사업",
-  "type": "deal",
-  "status": "딜클로징",
-  "asset": "리테일",
-  "amt": 0,
-  "buyer": "",
-  "seller": "한화갤러리아",
-  "lat": 37.501177,
-  "lng": 127.025561,
-  "addr": "서울 서초구 강남대로 435",
-  "place": "파이브가이즈 강남",
-  "date": "2026-12-12",
-  "first": "2026-12-12",
-  "precise": true,
-  "links": [
-   {
-    "title": "한화갤러리아, 3년 만에 파이브가이즈 국내 경영권 매각",
-    "url": "https://news.google.com/articles/CBMibEFVX3lxTE1xWmdBX3lrNHg1YS1BM1FFWlEwa3FZOFExVGw3cTh4djFvYTVVYVdfRnRjMFJwWGRqNGpnNE13ZGM2ekRHQ1dUbkZrRWpMWWwyXzFJbVBITEx3Qi01M0w2YTVfcVFEUWZWcmhJQw?oc=5",
-    "date": "2026-12-12"
-   }
-  ]
- },
- {
-  "id": "170a3b0783",
-  "name": "파이브가이즈 운영사",
-  "type": "deal",
-  "status": "딜클로징",
-  "asset": "리테일",
-  "amt": 350,
-  "buyer": "H&Q코리아",
-  "seller": "한화갤러리아",
-  "lat": 37.501177,
-  "lng": 127.025561,
-  "addr": "서울 서초구 강남대로 435",
-  "place": "파이브가이즈 강남",
-  "date": "2026-12-12",
-  "first": "2026-12-12",
-  "precise": true,
-  "links": [
-   {
-    "title": "한화갤러리아, ‘파이브가이즈’ 운영사 경영권 약 350억 원에 H&Q코리아 매각",
-    "url": "https://news.google.com/articles/CBMiZEFVX3lxTFBzRlFTMkl2VkxFOTFINTE4Z3RBbDdGVWpLdVgtMGJNRG1WZ0VPTVpwWTcxb1dKZUE0dVp6Smx5YnllbUh5dmFOZ29ycGh6LW91T0pTbEJvMXdIZXBZN0hBcTNaelo?oc=5",
     "date": "2026-12-12"
    }
   ]
