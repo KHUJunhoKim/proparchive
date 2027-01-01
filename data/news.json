@@ -1,5 +1,35 @@
 [
  {
+  "tag": "매매",
+  "title": "하나자산신탁 리츠, '케이카 오산동탄 직영센터' 매각 착수",
+  "url": "https://news.google.com/articles/CBMimwFBVV95cUxOYWdodndjSXJOb3dVYS1DMHk4WEUyblNfR0xIMGs4dC1WRE10QkJ1LWFOWDMwVDd0ZmtQQkNXMkttQzI5bjB4OWJVSTd3SEhrOWJQdXR4VjNiQ3B3QTNBNWNrVnNPTHhSeVkwT2gzTlh1ZTk5amFaUFlpMHJRcEtPZ2JwOE5sSC1hUjBkUXgwbjFCenA0enBlYk1fSQ?oc=5",
+  "press": "딜북뉴스",
+  "date": "2027-01-01",
+  "dealId": null,
+  "n": 1,
+  "amt": 0,
+  "asset": "물류",
+  "buyer": "",
+  "seller": "하나자산신탁",
+  "why": "리츠 자산 매각 착수",
+  "sum": ""
+ },
+ {
+  "tag": "매매",
+  "title": "코오롱그룹, 강남 '호텔 카푸치노' 763억에 매각…유동성 확보",
+  "url": "https://news.google.com/articles/CBMibEFVX3lxTFBnc3psZUY0WVRqRVlldFZKMVFQN1pxRDcwZFRDRm5qdWtUcnRhMHM0eEQ1TmFQeWgyN21kdmtvYlJWRVdQTmFyNVgzOEJOMkJzODdDNXhtN1JqaU5yX0xjeGtweFRtS2k5Qm55Ug?oc=5",
+  "press": "스페셜경제",
+  "date": "2027-01-01",
+  "dealId": "17c2dba670",
+  "n": 2,
+  "amt": 763,
+  "asset": "호텔",
+  "buyer": "싱가포르계 자산운용사",
+  "seller": "코오롱그룹",
+  "why": "대기업 계열 호텔 자산 763억 매각",
+  "sum": ""
+ },
+ {
   "tag": "개발",
   "title": "대우건설, 6500억 북천안 AI데이터센터 수주…2028년 11월 준공",
   "url": "https://news.google.com/articles/CBMiaEFVX3lxTE1JWFhKdzJ6bGFINmhxLTdiaW1wcTdndFZ6ZldMQm1hMDZPcGJKNTZzeGxlODNfUThPVXRfMG9NeVJCQjRSTTlwbENoSjc1WUg3NlF6aGo5eFl6clc3c2VnWXM2M1A3QjZ4?oc=5",
@@ -42,21 +72,6 @@
   "buyer": "",
   "seller": "",
   "why": "국가 AI 컴퓨팅센터 착공",
-  "sum": ""
- },
- {
-  "tag": "매매",
-  "title": "코오롱그룹, 강남 '호텔 카푸치노' 763억에 매각…싱가포르계 자산운용사가 인수",
-  "url": "https://news.google.com/articles/CBMiYEFVX3lxTE5nUnQ3d1lmX3dtQ2lmLXBDNzgzenhKYXA1WXJlV3RuM0tSQUlnN3ppcTFjcUVxZm1DUFFFU3NJdHZFV0NFS3YtX3lYREtyUlNaSE5HbDR2TzA3RzZ3OHd5T9IBeEFVX3lxTFBVeldxaGEzMWFrNTJ0MGU0aWNnbE9WX2oxdU5lWjdFbjNxbzBjZENXWGdMTG9aRWQ5LXg3Uml1dHBIMDZXVVY1emY3THpORUZtLXBCS0Y4bmhNM3V5akd3QVNkTEktS01aMmV4WlRscFBPMlotdXBsZg?oc=5",
-  "press": "뉴시스",
-  "date": "2026-12-31",
-  "dealId": "17c2dba670",
-  "n": 1,
-  "amt": 763,
-  "asset": "호텔",
-  "buyer": "싱가포르계 자산운용사",
-  "seller": "코오롱그룹",
-  "why": "호텔 매각 및 기관 간 거래",
   "sum": ""
  },
  {
@@ -165,6 +180,36 @@
   "sum": ""
  },
  {
+  "tag": "매매",
+  "title": "그래비티, 멜론운용(현 하우운용)의 여주·이천 물류 선순위 대출채권 700억 인수 - SPI",
+  "url": "https://news.google.com/articles/CBMiW0FVX3lxTE5UQkRSTGd5NzhtV3VsYVJId1puQi1ld3IwREsyNFhWWEpBdXBtb3h4aHQtRUFjSndIZWtyV2lxXzN1ZkU3bjYyVWo3RS1ZRzRROTNIbTVHUXZwd0E?oc=5",
+  "press": "SPI - 상업용 부동산 콘텐츠 & 데이터 애널리틱스",
+  "date": "2026-12-31",
+  "dealId": null,
+  "n": 1,
+  "amt": 700,
+  "asset": "물류",
+  "buyer": "그래비티",
+  "seller": "하우운용",
+  "why": "물류센터 대출채권 700억 인수 딜",
+  "sum": ""
+ },
+ {
+  "tag": "개발",
+  "title": "맥쿼리인프라, 잠실 스포츠·MICE 복합개발에 8000억 투자",
+  "url": "https://news.google.com/articles/CBMieEFVX3lxTE9YY1pPRmJVbUtRSzEybm1qcDllcy1RT0xRYzhyb2FiMFE5WXVkQ1RJMXdxazAxU1hpbC1LdHRZQlh4SFRrUEROZGQycVhQcDRYbG9mWUtYZ3l0ZXpDYjdNQXNaeUhxejY3UHB4cmNZMzNqeHFwWUdhRtIBeEFVX3lxTE9YY1pPRmJVbUtRSzEybm1qcDllcy1RT0xRYzhyb2FiMFE5WXVkQ1RJMXdxazAxU1hpbC1LdHRZQlh4SFRrUEROZGQycVhQcDRYbG9mWUtYZ3l0ZXpDYjdNQXNaeUhxejY3UHB4cmNZMzNqeHFwWUdhRg?oc=5",
+  "press": "뉴시스",
+  "date": "2026-12-31",
+  "dealId": null,
+  "n": 2,
+  "amt": 8000,
+  "asset": "복합",
+  "buyer": "맥쿼리인프라",
+  "seller": "",
+  "why": "조 단위 복합개발 대규모 투자",
+  "sum": ""
+ },
+ {
   "tag": "개발",
   "title": "본격화되는 KT에스테이트의 테헤란로 사옥 통합 개발, 덴마크 ‘3XN’이 설계 맡는다 - SPI",
   "url": "https://news.google.com/articles/CBMiW0FVX3lxTE9PMnpZVnRmUjdxX19pNk9adTRyNU5udnVzV1lEYmpxdmdkVktkdkw3REVUVkdFT1pOWmwwZnE0d21oQjJ2WDhHSzdEaFZjMklfNjhSTHpZWUZ2Qjg?oc=5",
@@ -222,21 +267,6 @@
   "buyer": "",
   "seller": "",
   "why": "대규모 관광단지 조성 착공",
-  "sum": ""
- },
- {
-  "tag": "개발",
-  "title": "잠실 스포츠·MICE 2027년 착공…맥쿼리 8천억원 약정",
-  "url": "https://news.google.com/articles/CBMiS0FVX3lxTE9vSTNOekJNRkQ4V2FqNUxHN2EyaWdOYTRyZE1rOVpCTV9NdDBJbFFvQWVoWmhaSmltTDVBYWxyQkhwR2w4dlFrX3JWRQ?oc=5",
-  "press": "재경일보",
-  "date": "2026-12-30",
-  "dealId": null,
-  "n": 1,
-  "amt": 8000,
-  "asset": "복합",
-  "buyer": "맥쿼리",
-  "seller": "",
-  "why": "대규모 복합개발 민간 투자 착공",
   "sum": ""
  },
  {
@@ -306,7 +336,7 @@
   "press": "뉴스포스트",
   "date": "2026-12-30",
   "dealId": null,
-  "n": 4,
+  "n": 5,
   "amt": 0,
   "asset": "복합",
   "buyer": "한투부동산신탁",
@@ -1167,36 +1197,6 @@
   "buyer": "한국남부발전",
   "seller": "",
   "why": "대규모 복합개발 사업 점검",
-  "sum": ""
- },
- {
-  "tag": "개발",
-  "title": "17년째 방치 인천 동인천 민자역사 노후시설 정비…내년 3번째 복합개발 공모",
-  "url": "https://news.google.com/articles/CBMiW0FVX3lxTE14MDVRaVRiVjZpbUZKSUw2QjlGVkk3YnktcU92OFU4WUFIelVYZlZFb0p2Uk82dGMxZVpQczktT3BpX2NMeGFDUjlyQ1IzQXlxVEFsekxWbTdOZ0E?oc=5",
-  "press": "경기일보",
-  "date": "2026-12-24",
-  "dealId": "01e58708ef",
-  "n": 1,
-  "amt": 0,
-  "asset": "복합",
-  "buyer": "",
-  "seller": "",
-  "why": "대규모 복합역사 개발 공모 재개",
-  "sum": ""
- },
- {
-  "tag": "개발",
-  "title": "고속터미널역 인근 반포동에 20층 업무복합시설…내년 하반기 착공 목표",
-  "url": "https://news.google.com/articles/CBMibEFVX3lxTE1Eb1lrZkJyRjhvd2Z0RXNCTHJRTi1aMERPRXlBUHU2SmV3SFNnTVJMOG54SjJSejBySEM3TjdkRnV3aU5DTFh2YUNqS1VweFRxTWlVSllheHhTbHBJVlNqdGFnZVdCc2pvT2ZZYQ?oc=5",
-  "press": "기계설비신문",
-  "date": "2026-12-24",
-  "dealId": null,
-  "n": 1,
-  "amt": 0,
-  "asset": "복합",
-  "buyer": "",
-  "seller": "",
-  "why": "반포동 업무복합시설 착공 목표 개발",
   "sum": ""
  }
 ]
